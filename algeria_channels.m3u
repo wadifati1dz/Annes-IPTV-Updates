@@ -34,8 +34,8 @@ https://alwanlive.stream/?channel=bein6
 #EXTINF:-1 tvg-id="beINSPORTS7.bein" tvg-country="" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 7 HD
 https://alwanlive.stream/?channel=bein7
 
-#EXTINF:-1 tvg-id="beINSPORTS8.bein" tvg-country="" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 8 HD
-https://alwanlive.stream/?channel=bein8
+#EXTINF:-1 tvg-id="beINSPORTS8.bein" tvg-country="QA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_8.png" group-title="beIN Sports",beIN SPORTS 8 HD
+https://sup7.superdatanet.cfd/hd/njxijmrchvel/index.html
 
 #EXTINF:-1 tvg-id="beINSPORTS9.bein" tvg-country="" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 9 HD
 https://alwanlive.stream/?channel=bein9
