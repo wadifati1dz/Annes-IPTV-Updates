@@ -736,14 +736,14 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aljazeeradoc1
 #EXTINF:-1 tvg-id="AlWathaeqya.eg" tvg-country="EG" tvg-language="ar" tvg-logo="alwathaeqya.png" group-title="Documentary",Al Wathaeqya - قناة الوثائقية
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alwathaeqya
 
-#EXTINF:-1 tvg-id="NationalGeographicAbuDhabi.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary",National Geographic Abu Dhabi HD - ناشيونال جيوغرافيك أبوظبي
-https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/national_geo/national_geo_hls_nd/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicAbuDhabi.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_abu_dhabi.png" group-title="Documentary",National Geographic Abu Dhabi HD - ناشيونال جيوغرافيك أبوظبي
+https://max11.maxcontentpcios.shop/adashnorm2/lwziifkseesf/index.html
 
 #EXTINF:-1 tvg-id="NationalGeographic.cz" tvg-country="US" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentary",National Geographic HD
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographicWild.cz" tvg-country="US" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Documentary",National Geographic Wild HD
-http://88.212.15.50/live/test_ngw/playlist.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.cz" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_wild.png" group-title="Documentary",National Geographic Wild HD - ناشيونال جيوغرافيك البرية
+https://max11.maxwordsdataandroid.shop/nextprem/uiwelmerfuzq/index.html
 
 #EXTINF:-1 tvg-id="Animaux.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png" group-title="Documentary",Animaux FR HD (Pluto Animaux)
 https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
@@ -989,8 +989,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b2
 # ==============================================================================
 # باقة beIN الترفيهية (beIN Entertainment) (19 قناة)
 # ==============================================================================
-#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="" tvg-language="ar" tvg-logo="fatafeat.jpg" group-title="beIN Entertainment",Fatafeat HD - فتافيت
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=fatafeat
+#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fatafeat.png" group-title="beIN Entertainment",Fatafeat HD - فتافيت
+https://max11.maxwordsdataandroid.shop/nextprem/bklfoidpnfth/index.html
 
 #EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="beIN Entertainment",Be Junior HD - بي جونيور
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=be_junior
@@ -1428,19 +1428,37 @@ https://www.elahmad.ru/tv/hlsjs-jwplayer.php?id=telemaroc
 # ==============================================================================
 
 # ==============================================================================
-# باقة القنوات الإماراتية (UAE) (11 قناة)
+# باقة القنوات الإماراتية (UAE) (17 قناة)
 # ==============================================================================
-#EXTINF:-1 tvg-id="DubaiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_tv.jpg" group-title="General",Dubai TV - قناة دبي
+#EXTINF:-1 tvg-id="NationalGeographicAbuDhabi.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_abu_dhabi.png" group-title="General",National Geographic Abu Dhabi HD - ناشيونال جيوغرافيك أبوظبي
+https://max11.maxcontentpcios.shop/adashnorm2/lwziifkseesf/index.html
+
+#EXTINF:-1 tvg-id="NationalGeographicWild.cz" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_wild.png" group-title="General",National Geographic Wild HD - ناشيونال جيوغرافيك البرية
+https://max11.maxwordsdataandroid.shop/nextprem/uiwelmerfuzq/index.html
+
+#EXTINF:-1 tvg-id="DubaiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_tv.png" group-title="General",Dubai TV - تلفزيون دبي
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaitv
 
-#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_one.jpg" group-title="Movies",Dubai One - دبي ون
+#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_one.png" group-title="Movies",Dubai One - دبي وان
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaione
+
+#EXTINF:-1 tvg-id="SamaDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/sama_dubai.png" group-title="General",Sama Dubai - سما دبي
+https://max11.maxcontentpcios.shop/adashnorm2/ywfedooxncuu/index.html
+
+#EXTINF:-1 tvg-id="DubaiRacing1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_1.png" group-title="Sports",Dubai Racing 1 HD - دبي ريسينغ 1
+https://max11.maxcontentpcios.shop/adashnorm2/cmkbwthcpzov/index.html
+
+#EXTINF:-1 tvg-id="DubaiRacing2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_2.png" group-title="Sports",Dubai Racing 2 HD - دبي ريسينغ 2
+https://max11.maxcontentpcios.shop/adashnorm2/tidkwohxaflo/index.html
+
+#EXTINF:-1 tvg-id="MixAraby.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_araby.png" group-title="General",Mix Araby HD - ميكس بالعربي
+https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8
+
+#EXTINF:-1 tvg-id="MixOne.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_one.png" group-title="General",Mix One HD - ميكس وان
+https://ml-pull-hwc.myco.io/MixONE/hls/index.m3u8
 
 #EXTINF:-1 tvg-id="NoorDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/noor_dubai.jpg" group-title="Religious",Noor Dubai - نور دبي
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=noordubai
-
-#EXTINF:-1 tvg-id="SamaDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/sama_dubai.jpg" group-title="General",Sama Dubai - سما دبي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=samadubai
 
 #EXTINF:-1 tvg-id="DubaiZaman.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubaizaman.jpg" group-title="General",Dubai Zaman - دبي زمان
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaizaman
@@ -1462,7 +1480,6 @@ https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/emarat_tv/emarat_tv_
 
 #EXTINF:-1 tvg-id="AjmanTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ajman_tv.jpg" group-title="AE",Ajman TV HD - قناة عجمان
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
-
 
 # ==============================================================================
 # Bouquet: 20_qatar.m3u
@@ -1693,11 +1710,14 @@ https://4f2d358e390a41cd8e87e74a954d9624.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="SamiraTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/samira_tv.jpg" group-title="Cooking",Samira TV - سميرة تي في (الطبخ والحلويات الجزائرية والمغاربية)
 https://www.elahmad.ru/tv/arabic-tv-online.php?id=samiratv
 
-#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/fatafeat.jpg" group-title="Cooking",Fatafeat HD - قناة فتافيت (الحياة حلوة - فن الطهي العربي والعالمي)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=fatafeat
+#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fatafeat.png" group-title="Cooking",Fatafeat HD - قناة فتافيت (الحياة حلوة - فن الطهي العربي والعالمي)
+https://max11.maxwordsdataandroid.shop/nextprem/bklfoidpnfth/index.html
 
-#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/cbc_sofra.jpg" group-title="Cooking",CBC Sofra HD - سي بي سي سفرة (المطبخ المصري والشرقي الأصيل)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_sofra
+#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cbc_sofra.png" group-title="Cooking",CBC Sofra HD - سي بي سي سفرة (المطبخ المصري والشرقي الأصيل)
+https://api10.apiforyourbusiness.cfd/sokanorm/zsmsvchbffmy/index.html
+
+#EXTINF:-1 tvg-id="RoyaKitchen.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/roya_kitchen.png" group-title="Cooking",Roya Kitchen HD - رؤيا مطبخ (أشهى الأطباق والوصفات)
+https://fast.kwikmotion.com/roya/kitchen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PNCFood.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/panorama_food.jpg" group-title="Cooking",PNC Food HD - بانوراما فود (أشهى الوصفات وأسرار الطبخ المنزلي)
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_food

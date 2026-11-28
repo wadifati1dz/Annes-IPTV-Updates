@@ -1,19 +1,37 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة القنوات الإماراتية (UAE) (11 قناة)
+# باقة القنوات الإماراتية (UAE) (17 قناة)
 # ==============================================================================
-#EXTINF:-1 tvg-id="DubaiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_tv.jpg" group-title="General",Dubai TV - قناة دبي
+#EXTINF:-1 tvg-id="NationalGeographicAbuDhabi.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_abu_dhabi.png" group-title="General",National Geographic Abu Dhabi HD - ناشيونال جيوغرافيك أبوظبي
+https://max11.maxcontentpcios.shop/adashnorm2/lwziifkseesf/index.html
+
+#EXTINF:-1 tvg-id="NationalGeographicWild.cz" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_wild.png" group-title="General",National Geographic Wild HD - ناشيونال جيوغرافيك البرية
+https://max11.maxwordsdataandroid.shop/nextprem/uiwelmerfuzq/index.html
+
+#EXTINF:-1 tvg-id="DubaiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_tv.png" group-title="General",Dubai TV - تلفزيون دبي
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaitv
 
-#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_one.jpg" group-title="Movies",Dubai One - دبي ون
+#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_one.png" group-title="Movies",Dubai One - دبي وان
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaione
+
+#EXTINF:-1 tvg-id="SamaDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/sama_dubai.png" group-title="General",Sama Dubai - سما دبي
+https://max11.maxcontentpcios.shop/adashnorm2/ywfedooxncuu/index.html
+
+#EXTINF:-1 tvg-id="DubaiRacing1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_1.png" group-title="Sports",Dubai Racing 1 HD - دبي ريسينغ 1
+https://max11.maxcontentpcios.shop/adashnorm2/cmkbwthcpzov/index.html
+
+#EXTINF:-1 tvg-id="DubaiRacing2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_2.png" group-title="Sports",Dubai Racing 2 HD - دبي ريسينغ 2
+https://max11.maxcontentpcios.shop/adashnorm2/tidkwohxaflo/index.html
+
+#EXTINF:-1 tvg-id="MixAraby.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_araby.png" group-title="General",Mix Araby HD - ميكس بالعربي
+https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8
+
+#EXTINF:-1 tvg-id="MixOne.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_one.png" group-title="General",Mix One HD - ميكس وان
+https://ml-pull-hwc.myco.io/MixONE/hls/index.m3u8
 
 #EXTINF:-1 tvg-id="NoorDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/noor_dubai.jpg" group-title="Religious",Noor Dubai - نور دبي
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=noordubai
-
-#EXTINF:-1 tvg-id="SamaDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/sama_dubai.jpg" group-title="General",Sama Dubai - سما دبي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=samadubai
 
 #EXTINF:-1 tvg-id="DubaiZaman.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubaizaman.jpg" group-title="General",Dubai Zaman - دبي زمان
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaizaman
@@ -35,4 +53,3 @@ https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/emarat_tv/emarat_tv_
 
 #EXTINF:-1 tvg-id="AjmanTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ajman_tv.jpg" group-title="AE",Ajman TV HD - قناة عجمان
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
-

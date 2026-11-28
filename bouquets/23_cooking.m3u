@@ -10,11 +10,14 @@
 #EXTINF:-1 tvg-id="SamiraTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/samira_tv.jpg" group-title="Cooking",Samira TV - سميرة تي في (الطبخ والحلويات الجزائرية والمغاربية)
 https://www.elahmad.ru/tv/arabic-tv-online.php?id=samiratv
 
-#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/fatafeat.jpg" group-title="Cooking",Fatafeat HD - قناة فتافيت (الحياة حلوة - فن الطهي العربي والعالمي)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=fatafeat
+#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fatafeat.png" group-title="Cooking",Fatafeat HD - قناة فتافيت (الحياة حلوة - فن الطهي العربي والعالمي)
+https://max11.maxwordsdataandroid.shop/nextprem/bklfoidpnfth/index.html
 
-#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/cbc_sofra.jpg" group-title="Cooking",CBC Sofra HD - سي بي سي سفرة (المطبخ المصري والشرقي الأصيل)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_sofra
+#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cbc_sofra.png" group-title="Cooking",CBC Sofra HD - سي بي سي سفرة (المطبخ المصري والشرقي الأصيل)
+https://api10.apiforyourbusiness.cfd/sokanorm/zsmsvchbffmy/index.html
+
+#EXTINF:-1 tvg-id="RoyaKitchen.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/roya_kitchen.png" group-title="Cooking",Roya Kitchen HD - رؤيا مطبخ (أشهى الأطباق والوصفات)
+https://fast.kwikmotion.com/roya/kitchen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PNCFood.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/panorama_food.jpg" group-title="Cooking",PNC Food HD - بانوراما فود (أشهى الوصفات وأسرار الطبخ المنزلي)
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_food
