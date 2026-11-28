@@ -1336,8 +1336,8 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_tv
 #EXTINF:-1 tvg-id="CBCDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/CBCDrama.jpg" group-title="Entertainment",CBC Drama - سي بي سي دراما
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_drama
 
-#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/cbc_sofra.jpg" group-title="Lifestyle",CBC Sofra - سي بي سي سفرة
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_sofra
+#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cbc_sofra.png" group-title="Lifestyle",CBC Sofra HD - سي بي سي سفرة
+https://api10.apiforyourbusiness.cfd/sokanorm/zsmsvchbffmy/index.html
 
 #EXTINF:-1 tvg-id="AlHayatTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alhayat_tv.jpg" group-title="General",Al Hayat TV Egypt - الحياة المصرية
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alhayat_1
