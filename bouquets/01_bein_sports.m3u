@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة قنوات beIN Sports (17 قناة)
+# باقة قنوات beIN Sports (19 قناة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="beinsportsnews.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_news.png" group-title="beIN Sports",beIN SPORTS News HD - بي إن سبورتس الإخبارية
 https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sports_news/tracks-v1a1/mono.ts.m3u8
@@ -53,3 +53,9 @@ https://zoo9.zoombright.shop/malasp2/iussoqivtdad/index.html
 
 #EXTINF:-1 tvg-id="beINSPORTS2FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr2.png" group-title="beIN Sports",beIN SPORTS 2 FR HD - بي إن سبورتس الفرنسية 2
 https://zoo9.zoombright.shop/malasp2/zyujjmipxgyt/index.html
+
+#EXTINF:-1 tvg-id="beINSPORTS1EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en1.png" group-title="beIN Sports",beIN SPORTS 1 EN HD - بي إن سبورتس الإنجليزية 1
+https://zoo9.zoombright.shop/malasp2/pcifxgxixvvs/index.html
+
+#EXTINF:-1 tvg-id="beINSPORTS2EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en2.png" group-title="beIN Sports",beIN SPORTS 2 EN HD - بي إن سبورتس الإنجليزية 2
+https://zoo9.zoombright.shop/malasp2/mrbhvpmdervl/index.html
