@@ -1,17 +1,87 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة قنوات الأطفال (Kids) (4 قناة)
+# باقة قنوات الأطفال (Kids & Animation) (26 قناة مؤكدة ومحدثة)
+# تشمل اللغات: العربية (7) · الفرنسية (7) · الإنجليزية (12)
 # ==============================================================================
-#EXTINF:-1 tvg-id="Spacetoon.ae" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/spacetoon.jpg" group-title="Kids",SpaceToon HD - قناة سبيس تون
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=spacetoon_live
 
-#EXTINF:-1 tvg-id="MoonbugKids.ae" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/moonbug_kids.jpg" group-title="Kids",Moonbug Kids - قناة مون باج للأطفال
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=moonbug_kids
+# --- القنوات العربية (Arabic) ---
+#EXTINF:-1 tvg-id="Spacetoon.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/spacetoon-ae.png" group-title="Kids",SpaceToon HD - قناة سبيس تون
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 
-#EXTINF:-1 tvg-id="ToyorAlJanah.jo" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/toyoraljanah.jpg" group-title="Kids",Toyor Al Janah - قناة طيور الجنة
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=toyoraljanah
+#EXTINF:-1 tvg-id="CartoonNetworkAr.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/cartoon-network-arabic-ae.png" group-title="Kids",Cartoon Network Arabic HD - كرتون نتورك بالعربية
+http://149.100.11.252:8000/play/a056/index.m3u8
 
-#EXTINF:-1 tvg-id="Karameesh.jo" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/karameesh.jpg" group-title="Kids",Karameesh - قناة كراميش
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=karameesh
+#EXTINF:-1 tvg-id="NickelodeonAr.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/nickelodeon-arabia-ae.png" group-title="Kids",Nickelodeon Arabia HD - نيكلوديون العربية
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 
+#EXTINF:-1 tvg-id="MBC3.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/saudi-arabia/mbc-3-sa.png" group-title="Kids",MBC 3 HD - إم بي سي 3 للأطفال
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+
+#EXTINF:-1 tvg-id="AmouYazid.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amou_yazid.png" group-title="Kids",Amou Yazid HD - قناة عمو يزيد للأطفال
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AtfalMawaheb.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/8QG9vJ6.png" group-title="Kids",Atfal & Mawaheb HD - قناة أطفال ومواهب
+https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TahaTV.lb" tvg-country="LB" tvg-language="ar" tvg-logo="https://i.imgur.com/e2YqN6k.png" group-title="Kids",Taha TV - قناة طه للأطفال
+https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
+
+# --- القنوات الفرنسية (French) ---
+#EXTINF:-1 tvg-id="Gulli.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/gulli.png" group-title="Kids",Gulli Kids FR HD - غولي للأطفال
+http://99.27.51.147:8080/Gulli/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusKids.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Kids_color.png?h=100" group-title="Kids",Canal+ Kids HD - كنال بلوس كيدز
+https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
+
+#EXTINF:-1 tvg-id="Boomerang.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/boomerang-fr.png" group-title="Kids",Boomerang France HD - بوميرانغ فرنسا
+http://41.205.93.154/BOOMERANG/index.m3u8
+
+#EXTINF:-1 tvg-id="Nickelodeon.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/nickelodeon-fr.png" group-title="Kids",Nickelodeon France HD - نيكلوديون فرنسا
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NickelodeonJunior.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/nickelodeon-junior-fr.png" group-title="Kids",Nickelodeon Junior France HD - نيكلوديون جونيور
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SpongeBob.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/spongebob-squarepants-us.png" group-title="Kids",Bob l'éponge FR HD - سبونج بوب الفرنسي
+https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
+
+#EXTINF:-1 tvg-id="GulliPlus.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/gulli.png" group-title="Kids",Gulli Plus FR HD - غولي بلوس
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
+
+# --- القنوات الإنجليزية (English) ---
+#EXTINF:-1 tvg-id="DisneyChannel.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png" group-title="Kids",Disney Channel USA HD - قناة ديزني
+http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
+
+#EXTINF:-1 tvg-id="Boomerang.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/boomerang-us.png" group-title="Kids",Boomerang USA HD - بوميرانغ الأمريكية
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+
+#EXTINF:-1 tvg-id="SpongeBob.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/spongebob-squarepants-us.png" group-title="Kids",SpongeBob SquarePants HD - سبونج بوب
+https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8
+
+#EXTINF:-1 tvg-id="NickelodeonToons.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nicktoons-us.png" group-title="Kids",Nickelodeon Toons HD - نيكلوديون تونز
+https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
+
+#EXTINF:-1 tvg-id="NickelodeonTeen.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/teennick-us.png" group-title="Kids",Nickelodeon Teen HD - نيكلوديون مراهقين
+https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
+
+#EXTINF:-1 tvg-id="TMNT.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/fM9b5gB.png" group-title="Kids",Totally Turtles (TMNT) HD - سلاحف النينجا
+https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
+
+#EXTINF:-1 tvg-id="BabySharkTV.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/kQO3c7h.png" group-title="Kids",Baby Shark TV HD - بيبي شارك تي في
+https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuperSimpleSongs.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/kX2J2i6.png" group-title="Kids",Super Simple Songs HD - سوبر سمبل سونغز
+https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ABCKids.au" tvg-country="AU" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-kids-au.png" group-title="Kids",ABC Kids Live HD - إي بي سي كيدز
+https://c.mjh.nz/abc-kids.m3u8
+
+#EXTINF:-1 tvg-id="Teletubbies.uk" tvg-country="UK" tvg-language="en" tvg-logo="https://i.imgur.com/mOqXo7G.png" group-title="Kids",Teletubbies HD - تيلتابيز كيدز
+https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
+
+#EXTINF:-1 tvg-id="SmurfTV.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/z0wE11q.png" group-title="Kids",Smurf TV HD - قناة السنافر
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
+
+#EXTINF:-1 tvg-id="ZooMoo.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/zoomoo-us.png" group-title="Kids",ZooMoo Animals & Nature HD - عالم الحيوان للأطفال
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
