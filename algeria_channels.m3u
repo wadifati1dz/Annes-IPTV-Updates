@@ -1926,3 +1926,25 @@ https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u
 
 #EXTINF:-1 tvg-id="QelloConcerts.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/qello.png" group-title="Music",Qello Concerts HD - كيلو كونسيرتس (حفلات موسيقية حية لكبار النجوم)
 https://jmp2.uk/plu-64240d3d466225000827412b.m3u8
+
+# ==============================================================================
+# Bouquet: 26_netflix.m3u
+# ==============================================================================
+
+# ==============================================================================
+# باقة قنوات نتفليكس (Netflix) (5 قنوات)
+# ==============================================================================
+#EXTINF:-1 tvg-id="NetflixAction.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF ACTION 1 HD - نتفليكس أكشن
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:1080
+
+#EXTINF:-1 tvg-id="NetflixHorror1.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF HORROR 1 HD - نتفليكس رعب 1
+https://dat3.datahostingapisystems.monster/miranorm/vddbtmebwewp/index.html
+
+#EXTINF:-1 tvg-id="NetflixHorror2.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF HORROR 2 HD - نتفليكس رعب 2
+https://dat3.datahostingapisystems.monster/miranorm/pejzyxjkkrea/index.html
+
+#EXTINF:-1 tvg-id="NetflixMovies.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF MOVIES HD - نتفليكس موفيز
+https://dat3.datahostingapisystems.monster/miranorm/kkeiysoopciv/index.html
+
+#EXTINF:-1 tvg-id="NetflixThriller.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF Thriller HD - نتفليكس إثارة
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:1080
