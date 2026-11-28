@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة القنوات الرياضية العربية (Arab Sports) (23 قناة)
+# باقة القنوات الرياضية العربية (Arab Sports) (37 قناة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="KSASports1.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ksa_sport_1.jpg" group-title="Sports",KSA Sports 1 - السعودية الرياضية 1
 https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport
@@ -60,15 +60,57 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=libya_sport
 #EXTINF:-1 tvg-id="MauritaniaSport.mr" tvg-country="MR" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mauritania_sport.jpg" group-title="Sports",Mauritania Sport - الموريتانية الرياضية
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mauritanie_sport
 
-#EXTINF:-1 tvg-id="DubaiSports1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_sports.jpg" group-title="Sports",Dubai Sports 1 - دبي الرياضية 1
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaisport1
+#EXTINF:-1 tvg-id="DubaiSports1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_1.png" group-title="Sports",Dubai Sports 1 HD - دبي الرياضية 1
+https://dat3.datahostingapiplatform.monster/mirsp/werzsqrkjwds/index.html
 
-#EXTINF:-1 tvg-id="DubaiSports2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_sports.jpg" group-title="Sports",Dubai Sports 2 - دبي الرياضية 2
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaisport2
+#EXTINF:-1 tvg-id="DubaiSports2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_2.png" group-title="Sports",Dubai Sports 2 HD - دبي الرياضية 2
+https://dat3.datahostingapiportal.monster/mirsp/ocdzcfooazph/index.html
 
 #EXTINF:-1 tvg-id="DubaiRacing.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_racing.jpg" group-title="Sports",Dubai Racing - دبي ريسينغ
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing1
 
 #EXTINF:-1 tvg-id="YasSports.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/yas_sport.jpg" group-title="Sports",Yas Sports HD - قناة ياس الرياضية
 https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/yas_1/yas_1_dash_enc/index.mpd
+
+#EXTINF:-1 tvg-id="ADSport1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_1.png" group-title="Sports",AD Sport 1 HD - أبوظبي الرياضية 1
+https://api10.apiforyourproduct.cfd/sokaspr/yziifojriwzo/index.html
+
+#EXTINF:-1 tvg-id="ADSport2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_2.png" group-title="Sports",AD Sport 2 HD - أبوظبي الرياضية 2
+https://dat3.datahostingapiportal.monster/mirsp/tffrleyhkvcf/index.html
+
+#EXTINF:-1 tvg-id="ADSportPremium1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_premium_1.png" group-title="Sports",AD Sport Premium 1 HD - أبوظبي الرياضية بريميوم 1
+https://dat3.datahostingapiportal.monster/mirsp/hqzcektttvds/index.html
+
+#EXTINF:-1 tvg-id="ADSportPremium2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_premium_2.png" group-title="Sports",AD Sport Premium 2 HD - أبوظبي الرياضية بريميوم 2
+https://dat3.datahostingapiplatform.monster/mirsp/jfkwsptrktvw/index.html
+
+#EXTINF:-1 tvg-id="Thmanyah1.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/thmanyah_1.png" group-title="Sports",Thmanyah 1 HD - ثمانية 1
+https://dat3.datahostingapiplatform.monster/mirsp/snauriqjlbns/index.html
+
+#EXTINF:-1 tvg-id="Thmanyah2.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/thmanyah_2.png" group-title="Sports",Thmanyah 2 HD - ثمانية 2
+https://dat3.datahostingapiportal.monster/mirsp/judtiocipmvl/index.html
+
+#EXTINF:-1 tvg-id="STCTV1.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/stc_1.png" group-title="Sports",STC TV 1 HD - إس تي سي 1
+https://dat3.datahostingapimanagement.monster/mirsp/novzinyestjs/index.html
+
+#EXTINF:-1 tvg-id="STCTV2.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/stc_2.png" group-title="Sports",STC TV 2 HD - إس تي سي 2
+https://dat3.datahostingapimanagement.monster/mirsp/bqqporxsnppf/index.html
+
+#EXTINF:-1 tvg-id="Shasha1.kw" tvg-country="KW" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/shasha_1.png" group-title="Sports",Shasha 1 HD - شاشا 1
+https://dat3.datahostingapimanagement.monster/mirsp/mnmcdivffoeo/index.html
+
+#EXTINF:-1 tvg-id="Shasha2.kw" tvg-country="KW" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/shasha_2.png" group-title="Sports",Shasha 2 HD - شاشا 2
+https://dat3.datahostingapiportal.monster/mirsp/ybgnopsryurq/index.html
+
+#EXTINF:-1 tvg-id="AzamSports1.tz" tvg-country="TZ" tvg-language="sw;en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/azam_sports_1.png" group-title="Sports",Azam Sports 1 HD - عزام سبورت 1
+https://clo11.cloudapidatahostingservices.shop/adashnorm/msqounptoket/index.html
+
+#EXTINF:-1 tvg-id="AzamSports2.tz" tvg-country="TZ" tvg-language="sw;en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/azam_sports_2.png" group-title="Sports",Azam Sports 2 HD - عزام سبورت 2
+https://max11.maxdatawordsonline.shop/adashnorm/bbbpchfzooqm/index.html
+
+#EXTINF:-1 tvg-id="AzamSports3.tz" tvg-country="TZ" tvg-language="sw;en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/azam_sports_3.png" group-title="Sports",Azam Sports 3 HD - عزام سبورت 3
+https://clo11.cloudapidatahostingservices.shop/adashnorm/pbovjdbqfydt/index.html
+
+#EXTINF:-1 tvg-id="AzamSports4.tz" tvg-country="TZ" tvg-language="sw;en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/azam_sports_4.png" group-title="Sports",Azam Sports 4 HD - عزام سبورت 4
+https://max11.maxdatawordsonline.shop/adashnorm/kwtbieddzppb/index.html
 
