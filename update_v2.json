@@ -1,25 +1,25 @@
 {
-  "versionCode": 91,
-  "versionName": "2.3.3",
-  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.3.3.apk",
+  "versionCode": 92,
+  "versionName": "2.3.4",
+  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.3.4.apk",
   "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
   "downloaderCode": "3578493",
-  "sha256": "d7f1fbb6f132c0f4357c904b4e63ccb2f8a2f3e087761e95208c3b21dc1bd3c9",
+  "sha256": "1266ad238c6441087e5d0480cede6b4249302db3ba8c9d933566cb5afdafe82a",
   "mandatory": false,
   "announcement": {
-    "id": "notice-v233-none",
+    "id": "notice-v234-none",
     "enabled": false,
     "text": "",
     "type": "info"
   },
   "notes": {
-    "ar": "تحديث Annes V2 (الإصدار 2.3.3):\n📌 كود Downloader للتحميل والتثبيت المباشر: 3578493\n• إعادة تصميم بطاقة التنبيهات لتصبح بطاقة عائمة فاخرة ومحايدة لا تتداخل مع شريط الحالة.\n• مؤقت اختفاء تلقائي ذكي بعد 15 ثانية للبطاقات والتنبيهات.\n• دعم كامل لزر الرجوع والريموت كنترول لإغلاق البطاقات في أي لحظة.\n• ثبات فائق واستقرار كامل في المشغل والبث.",
-    "fr": "Mise à jour Annes V2 (v2.3.3) :\n📌 Code Downloader : 3578493\n• Redesign de la carte d'annonces en carte flottante élégante.\n• Disparition automatique intelligente après 15 secondes.\n• Support complet de la télécommande et du bouton retour pour fermer à tout moment.\n• Stabilité et fluidité optimales."
+    "ar": "تحديث Annes V2 (الإصدار 2.3.4):\n📌 كود Downloader للتحميل والتثبيت المباشر: 3578493\n• إضافة الشعارات الرسمية الفاخرة المدمجة لجميع الباقات الجديدة (الطبخ، السفر، السيارات، الأطفال، الموسيقى، والقرآن الكريم).\n• إصلاح واعتماد الشعار الذهبي للقنوات القرآنية والقراء بدون شعار.\n• إصلاح وتحديث مصادر قنوات beIN SPORTS الإخبارية والمفتوحة و NBA.\n• استقرار فائق وسلاسة تامة في التنقل والبث على أجهزة التلفاز.",
+    "fr": "Mise à jour Annes V2 (v2.3.4) :\n📌 Code Downloader : 3578493\n• Intégration des logos officiels luxueux pour tous les nouveaux bouquets (Cuisine, Voyages, Automobile, Enfants, Musique et Coran).\n• Correction et intégration du logo doré pour les récitateurs et chaînes coraniques.\n• Mise à jour et activation des flux beIN SPORTS News, Open et NBA.\n• Stabilité et fluidité optimales sur Android TV."
   },
-  "apkSize": 38550010,
-  "releaseDate": "2026-11-27",
+  "apkSize": 41661407,
+  "releaseDate": "2026-11-28",
   "releaseNotes": {
-    "ar": "تحديث Annes V2 (الإصدار 2.3.3):\n📌 كود Downloader للتحميل والتثبيت المباشر: 3578493\n• إعادة تصميم بطاقة التنبيهات لتصبح بطاقة عائمة فاخرة ومحايدة لا تتداخل مع شريط الحالة.\n• مؤقت اختفاء تلقائي ذكي بعد 15 ثانية للبطاقات والتنبيهات.\n• دعم كامل لزر الرجوع والريموت كنترول لإغلاق البطاقات في أي لحظة.\n• ثبات فائق واستقرار كامل في المشغل والبث.",
-    "fr": "Mise à jour Annes V2 (v2.3.3) :\n📌 Code Downloader : 3578493\n• Redesign de la carte d'annonces en carte flottante élégante.\n• Disparition automatique intelligente après 15 secondes.\n• Support complet de la télécommande et du bouton retour pour fermer à tout moment.\n• Stabilité et fluidité optimales."
+    "ar": "تحديث Annes V2 (الإصدار 2.3.4):\n📌 كود Downloader للتحميل والتثبيت المباشر: 3578493\n• إضافة الشعارات الرسمية الفاخرة المدمجة لجميع الباقات الجديدة (الطبخ، السفر، السيارات، الأطفال، الموسيقى، والقرآن الكريم).\n• إصلاح واعتماد الشعار الذهبي للقنوات القرآنية والقراء بدون شعار.\n• إصلاح وتحديث مصادر قنوات beIN SPORTS الإخبارية والمفتوحة و NBA.\n• استقرار فائق وسلاسة تامة في التنقل والبث على أجهزة التلفاز.",
+    "fr": "Mise à jour Annes V2 (v2.3.4) :\n📌 Code Downloader : 3578493\n• Intégration des logos officiels luxueux pour tous les nouveaux bouquets (Cuisine, Voyages, Automobile, Enfants, Musique et Coran).\n• Correction et intégration du logo doré pour les récitateurs et chaînes coraniques.\n• Mise à jour et activation des flux beIN SPORTS News, Open et NBA.\n• Stabilité et fluidité optimales sur Android TV."
   }
 }
