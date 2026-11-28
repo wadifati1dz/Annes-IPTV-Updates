@@ -1,25 +1,25 @@
 {
-  "versionCode": 92,
-  "versionName": "2.3.4",
-  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.3.4.apk",
+  "versionCode": 93,
+  "versionName": "2.3.5",
+  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.3.5.apk",
   "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
   "downloaderCode": "3578493",
-  "sha256": "1266ad238c6441087e5d0480cede6b4249302db3ba8c9d933566cb5afdafe82a",
+  "sha256": "f86cb892e7a21992064e27a53e75357c21a965a798ecf8cdf7f3fde7d0904f0c",
   "mandatory": false,
   "announcement": {
-    "id": "notice-v234-none",
+    "id": "notice-v235-none",
     "enabled": false,
     "text": "",
     "type": "info"
   },
   "notes": {
-    "ar": "تحديث Annes V2 (الإصدار 2.3.4):\n📌 كود Downloader للتحميل والتثبيت المباشر: 3578493\n• إضافة الشعارات الرسمية الفاخرة المدمجة لجميع الباقات الجديدة (الطبخ، السفر، السيارات، الأطفال، الموسيقى، والقرآن الكريم).\n• إصلاح واعتماد الشعار الذهبي للقنوات القرآنية والقراء بدون شعار.\n• إصلاح وتحديث مصادر قنوات beIN SPORTS الإخبارية والمفتوحة و NBA.\n• استقرار فائق وسلاسة تامة في التنقل والبث على أجهزة التلفاز.",
-    "fr": "Mise à jour Annes V2 (v2.3.4) :\n📌 Code Downloader : 3578493\n• Intégration des logos officiels luxueux pour tous les nouveaux bouquets (Cuisine, Voyages, Automobile, Enfants, Musique et Coran).\n• Correction et intégration du logo doré pour les récitateurs et chaînes coraniques.\n• Mise à jour et activation des flux beIN SPORTS News, Open et NBA.\n• Stabilité et fluidité optimales sur Android TV."
+    "ar": "تحديث شامل Annes V2 (الإصدار 2.3.5):\n📌 كود Downloader للتحميل المباشر: 3578493\n• إعادة تصميم فاخرة لنوافذ إشعارات الأهداف وتذكيرات المباريات بشعار التطبيق الملكي ودعم كامل للعربية والفرنسية.\n• اعتماد الشعارات الذهبية الصافية بدون نصوص لجميع الباقات الـ 6 الجديدة.\n• تصميم جديد مميز لمشغل القرآن الكريم بالشاشة الزمردية والشعار الذهبي.\n• إصلاح شامل لقنوات beIN SPORTS الإخبارية والمفتوحة و NBA، وتحديث قناة Arte France HD 1080p.\n• أداء فائق السرعة وثبات ممتاز.",
+    "fr": "Mise à jour majeure Annes V2 (v2.3.5) :\n📌 Code Downloader : 3578493\n• Nouveau design luxueux pour les alertes de buts et rappels de matchs avec logo officiel et bilingue (ar/fr).\n• Nouveaux emblèmes dorés épurés sans texte pour les 6 nouveaux bouquets.\n• Écran de lecture Coran sublimé avec médaillon doré royal.\n• Réparation complète des flux beIN SPORTS News, Open, NBA et Arte France HD 1080p.\n• Performance et fluidité exceptionnelles."
   },
-  "apkSize": 41661407,
+  "apkSize": 40230039,
   "releaseDate": "2026-11-28",
   "releaseNotes": {
-    "ar": "تحديث Annes V2 (الإصدار 2.3.4):\n📌 كود Downloader للتحميل والتثبيت المباشر: 3578493\n• إضافة الشعارات الرسمية الفاخرة المدمجة لجميع الباقات الجديدة (الطبخ، السفر، السيارات، الأطفال، الموسيقى، والقرآن الكريم).\n• إصلاح واعتماد الشعار الذهبي للقنوات القرآنية والقراء بدون شعار.\n• إصلاح وتحديث مصادر قنوات beIN SPORTS الإخبارية والمفتوحة و NBA.\n• استقرار فائق وسلاسة تامة في التنقل والبث على أجهزة التلفاز.",
-    "fr": "Mise à jour Annes V2 (v2.3.4) :\n📌 Code Downloader : 3578493\n• Intégration des logos officiels luxueux pour tous les nouveaux bouquets (Cuisine, Voyages, Automobile, Enfants, Musique et Coran).\n• Correction et intégration du logo doré pour les récitateurs et chaînes coraniques.\n• Mise à jour et activation des flux beIN SPORTS News, Open et NBA.\n• Stabilité et fluidité optimales sur Android TV."
+    "ar": "تحديث شامل Annes V2 (الإصدار 2.3.5):\n📌 كود Downloader للتحميل المباشر: 3578493\n• إعادة تصميم فاخرة لنوافذ إشعارات الأهداف وتذكيرات المباريات بشعار التطبيق الملكي ودعم كامل للعربية والفرنسية.\n• اعتماد الشعارات الذهبية الصافية بدون نصوص لجميع الباقات الـ 6 الجديدة.\n• تصميم جديد مميز لمشغل القرآن الكريم بالشاشة الزمردية والشعار الذهبي.\n• إصلاح شامل لقنوات beIN SPORTS الإخبارية والمفتوحة و NBA، وتحديث قناة Arte France HD 1080p.\n• أداء فائق السرعة وثبات ممتاز.",
+    "fr": "Mise à jour majeure Annes V2 (v2.3.5) :\n📌 Code Downloader : 3578493\n• Nouveau design luxueux pour les alertes de buts et rappels de matchs avec logo officiel et bilingue (ar/fr).\n• Nouveaux emblèmes dorés épurés sans texte pour les 6 nouveaux bouquets.\n• Écran de lecture Coran sublimé avec médaillon doré royal.\n• Réparation complète des flux beIN SPORTS News, Open, NBA et Arte France HD 1080p.\n• Performance et fluidité exceptionnelles."
   }
 }
