@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة القنوات الجزائرية الرسمية والخاصة (Algerian Channels - Drama Live Extraction) (25 قناة)
+# باقة القنوات الجزائرية الرسمية والخاصة (Algerian Channels - Drama Live Extraction) (26 قناة)
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
@@ -84,3 +84,6 @@ https://live.creacast.com/cna/stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="QudsunaTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/qudsuna_tv.png" group-title="DZ",Qudsuna TV - قناة قدسنا الفضائية
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
+
+#EXTINF:-1 tvg-id="ZahraTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/zahra_tv.jpg" group-title="DZ",Zahra TV - قناة الزهرة الجزائرية
+https://blcco.linkip.org/live/2244_.m3u8
