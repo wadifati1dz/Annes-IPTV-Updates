@@ -1,25 +1,25 @@
 {
-  "versionCode": 93,
-  "versionName": "2.3.5",
-  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.3.5.apk",
+  "versionCode": 96,
+  "versionName": "2.3.7",
+  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.3.7.apk",
   "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
   "downloaderCode": "3578493",
-  "sha256": "f86cb892e7a21992064e27a53e75357c21a965a798ecf8cdf7f3fde7d0904f0c",
+  "sha256": "718783ae7181b50adb4778218091ebb23f7c7cc9f0be629634da80eda3cbb695",
   "mandatory": false,
   "announcement": {
-    "id": "notice-v235-none",
+    "id": "notice-v237-release",
     "enabled": false,
     "text": "",
     "type": "info"
   },
   "notes": {
-    "ar": "تحديث شامل Annes V2 (الإصدار 2.3.5):\n📌 كود Downloader للتحميل المباشر: 3578493\n• إعادة تصميم فاخرة لنوافذ إشعارات الأهداف وتذكيرات المباريات بشعار التطبيق الملكي ودعم كامل للعربية والفرنسية.\n• اعتماد الشعارات الذهبية الصافية بدون نصوص لجميع الباقات الـ 6 الجديدة.\n• تصميم جديد مميز لمشغل القرآن الكريم بالشاشة الزمردية والشعار الذهبي.\n• إصلاح شامل لقنوات beIN SPORTS الإخبارية والمفتوحة و NBA، وتحديث قناة Arte France HD 1080p.\n• أداء فائق السرعة وثبات ممتاز.",
-    "fr": "Mise à jour majeure Annes V2 (v2.3.5) :\n📌 Code Downloader : 3578493\n• Nouveau design luxueux pour les alertes de buts et rappels de matchs avec logo officiel et bilingue (ar/fr).\n• Nouveaux emblèmes dorés épurés sans texte pour les 6 nouveaux bouquets.\n• Écran de lecture Coran sublimé avec médaillon doré royal.\n• Réparation complète des flux beIN SPORTS News, Open, NBA et Arte France HD 1080p.\n• Performance et fluidité exceptionnelles."
+    "ar": "تحديث شامل Annes V2 (الإصدار 2.3.7):\n📌 كود Downloader للتحميل المباشر: 3578493\n• إضافة قناة الزهرة الجزائرية (Zahra TV HD) بعد استخراج بثها الحصري فائق الجودة.\n• إصلاح قناة beIN SPORTS 8 HD ببث مباشر متواصل فائق الثبات.\n• إضافة قنوات beIN Sports الفرنسية والإنجليزية والتركية (FR 1-2, EN 1-4, TR 1-4).\n• إضافة قنوات أبوظبي الرياضية (1، 2، Premium)، دبي الرياضية (1، 2، 3)، ثمانية (1، 2)، STC، شاشة، وأزام سبورت.\n• تحديث باقة الإمارات (Dubai, Dubai One, Mix, Sama Dubai, Racing, Nat Geo).\n• إضافة باقة قنوات Netflix المتنوعة (Action, Horror, Movies, Thriller).\n• إضافة سي بي سي سفرة ورؤيا مطبخ لباقة الطبخ.\n• إجمالي 668 قناة مدمجة في 26 باقة منظمة بأعلى سرعة وأداء.",
+    "fr": "Mise à jour majeure Annes V2 (v2.3.7) :\n📌 Code Downloader : 3578493\n• Ajout de Zahra TV Algérie avec flux exclusif extrait et vérifié.\n• Réparation complète de beIN SPORTS 8 HD avec flux direct ultra stable.\n• Ajout des chaînes beIN Sports Françaises, Anglaises et Turques (FR 1-2, EN 1-4, TR 1-4).\n• Ajout d'Abu Dhabi Sports (1, 2, Premium), Dubai Sports (1, 2, 3), Thmanyah, STC, Shasha et Azam Sports.\n• Mise à jour du bouquet EAU (Dubai, Dubai One, Mix, Sama Dubai, Racing, Nat Geo).\n• Ajout du nouveau bouquet Netflix (Action, Horror, Movies, Thriller).\n• Ajout de CBC Sofra et Roya Kitchen au bouquet Cuisine.\n• 668 chaînes réparties sur 26 bouquets avec une fluidité exceptionnelle."
   },
-  "apkSize": 40230039,
-  "releaseDate": "2026-11-28",
+  "apkSize": 41005039,
+  "releaseDate": "2026-11-29",
   "releaseNotes": {
-    "ar": "تحديث شامل Annes V2 (الإصدار 2.3.5):\n📌 كود Downloader للتحميل المباشر: 3578493\n• إعادة تصميم فاخرة لنوافذ إشعارات الأهداف وتذكيرات المباريات بشعار التطبيق الملكي ودعم كامل للعربية والفرنسية.\n• اعتماد الشعارات الذهبية الصافية بدون نصوص لجميع الباقات الـ 6 الجديدة.\n• تصميم جديد مميز لمشغل القرآن الكريم بالشاشة الزمردية والشعار الذهبي.\n• إصلاح شامل لقنوات beIN SPORTS الإخبارية والمفتوحة و NBA، وتحديث قناة Arte France HD 1080p.\n• أداء فائق السرعة وثبات ممتاز.",
-    "fr": "Mise à jour majeure Annes V2 (v2.3.5) :\n📌 Code Downloader : 3578493\n• Nouveau design luxueux pour les alertes de buts et rappels de matchs avec logo officiel et bilingue (ar/fr).\n• Nouveaux emblèmes dorés épurés sans texte pour les 6 nouveaux bouquets.\n• Écran de lecture Coran sublimé avec médaillon doré royal.\n• Réparation complète des flux beIN SPORTS News, Open, NBA et Arte France HD 1080p.\n• Performance et fluidité exceptionnelles."
+    "ar": "تحديث شامل Annes V2 (الإصدار 2.3.7):\n📌 كود Downloader للتحميل المباشر: 3578493\n• إضافة قناة الزهرة الجزائرية (Zahra TV HD) بعد استخراج بثها الحصري فائق الجودة.\n• إصلاح قناة beIN SPORTS 8 HD ببث مباشر متواصل فائق الثبات.\n• إضافة قنوات beIN Sports الفرنسية والإنجليزية والتركية (FR 1-2, EN 1-4, TR 1-4).\n• إضافة قنوات أبوظبي الرياضية (1، 2، Premium)، دبي الرياضية (1، 2، 3)، ثمانية (1، 2)، STC، شاشة، وأزام سبورت.\n• تحديث باقة الإمارات (Dubai, Dubai One, Mix, Sama Dubai, Racing, Nat Geo).\n• إضافة باقة قنوات Netflix المتنوعة (Action, Horror, Movies, Thriller).\n• إضافة سي بي سي سفرة ورؤيا مطبخ لباقة الطبخ.\n• إجمالي 668 قناة مدمجة في 26 باقة منظمة بأعلى سرعة وأداء.",
+    "fr": "Mise à jour majeure Annes V2 (v2.3.7) :\n📌 Code Downloader : 3578493\n• Ajout de Zahra TV Algérie avec flux exclusif extrait et vérifié.\n• Réparation complète de beIN SPORTS 8 HD avec flux direct ultra stable.\n• Ajout des chaînes beIN Sports Françaises, Anglaises et Turques (FR 1-2, EN 1-4, TR 1-4).\n• Ajout d'Abu Dhabi Sports (1, 2, Premium), Dubai Sports (1, 2, 3), Thmanyah, STC, Shasha et Azam Sports.\n• Mise à jour du bouquet EAU (Dubai, Dubai One, Mix, Sama Dubai, Racing, Nat Geo).\n• Ajout du nouveau bouquet Netflix (Action, Horror, Movies, Thriller).\n• Ajout de CBC Sofra et Roya Kitchen au bouquet Cuisine.\n• 668 chaînes réparties sur 26 bouquets avec une fluidité exceptionnelle."
   }
 }
