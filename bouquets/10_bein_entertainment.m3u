@@ -6,10 +6,10 @@
 
 # --- قنوات beIN للأفلام والمسلسلات والدراما والطبخ ---
 #EXTINF:-1 tvg-id="beINSeries1.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-series-1-qa.png" group-title="beIN Entertainment",beIN Series 1 HD - بي إن سيريز 1
-dramalive://live_tv_beinseries?server=0;;dramalive://live_tv_beinseries?server=1;;dramalive://live_tv_beinseries?server=2;;http://ar.ycncdn.online/live/081/index.m3u8
+http://ar.ycncdn.online/live/081/index.m3u8;;dramalive://live_tv_beinseries?server=0;;dramalive://live_tv_beinseries?server=1;;dramalive://live_tv_beinseries?server=2
 
 #EXTINF:-1 tvg-id="beINSeries2.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-series-2-qa.png" group-title="beIN Entertainment",beIN Series 2 HD - بي إن سيريز 2
-dramalive://live_tv_beinseries2?server=0;;dramalive://live_tv_beinseries2?server=1;;dramalive://live_tv_beinseries2?server=2;;http://ar.ycncdn.online/live/081/index.m3u8
+http://ar.ycncdn.online/live/081/index.m3u8;;dramalive://live_tv_beinseries2?server=0;;dramalive://live_tv_beinseries2?server=1;;dramalive://live_tv_beinseries2?server=2
 
 #EXTINF:-1 tvg-id="beINDrama1.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-drama-1-qa.png" group-title="beIN Entertainment",beIN Drama HD - بي إن دراما
 http://ar.ycncdn.online/live/072/index.m3u8;;dramalive://live_tv_beindrama?server=0;;dramalive://live_tv_beindrama?server=1
