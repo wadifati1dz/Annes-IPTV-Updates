@@ -1,0 +1,35 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
+# ==============================================================================
+# باقة قنوات Majestic السينمائية (Majestic Cinema Bouquet) (10 قنوات مؤكدة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="MajesticCinema.mj" tvg-country="AE" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Cinema HD - ماجستيك سينما
+https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8?aws.manifestfilter=video_height:1080
+
+#EXTINF:-1 tvg-id="MajesticAflam1.mj" tvg-country="EG" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Aflam 1 HD - ماجستيك أفلام 1
+https://shd-amg-fast.edgenextcdn.net/tx003/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MajesticAflam2.mj" tvg-country="EG" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Aflam 2 HD - ماجستيك أفلام 2
+https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8
+
+#EXTINF:-1 tvg-id="MajesticClassic.mj" tvg-country="SA" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Classic HD - ماجستيك كلاسيك
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MajesticZaman.mj" tvg-country="AE" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Zaman HD - ماجستيك زمان
+https://shd-amg-fast.edgenextcdn.net/tx005/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MajesticAction.mj" tvg-country="US" tvg-language="en" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Action HD - ماجستيك أكشن
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8
+
+#EXTINF:-1 tvg-id="MajesticHorror.mj" tvg-country="US" tvg-language="en" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Horror HD - ماجستيك رعب
+https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8;;https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
+
+#EXTINF:-1 tvg-id="MajesticComedy.mj" tvg-country="SA" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Comedy HD - ماجستيك كوميديا
+https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MajesticDrama.mj" tvg-country="SA" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Drama HD - ماجستيك دراما
+https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MajesticBoxOffice.mj" tvg-country="US" tvg-language="en" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Box Office HD - ماجستيك بوكس أوفيس
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8

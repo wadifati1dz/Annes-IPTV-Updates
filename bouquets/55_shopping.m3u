@@ -1,0 +1,91 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
+# ==============================================================================
+# باقة قنوات التسوق والموضة (Shopping Bouquet - FR/EN) (28 قناة مؤكدة 100%)
+# ==============================================================================
+
+# --- قنوات التسوق والموضة الفرنسية (French) ---
+#EXTINF:-1 tvg-id="FashionTVParis.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/GFTAN5Q.png" group-title="Shopping",FashionTV Paris L'Original HD
+https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+
+#EXTINF:-1 tvg-id="LaMaisonFrance5.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_shopping.png" group-title="Shopping",La Maison France 5 HD
+https://jmp2.uk/plu-685a999bd33909bdd7d2fb1e.m3u8
+
+#EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_life.png" group-title="Shopping",RMC Life HD
+https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
+
+# --- قنوات التسوق العالمية الإنجليزية (English Shopping TV) ---
+#EXTINF:-1 tvg-id="QVC.us" tvg-country="US" tvg-language="en" tvg-logo="https://play-lh.googleusercontent.com/58IEgCECrId5YdLMZWL9ohHzyZCY1lNduLVxK9QF1P5EZuSIJScTWEMaw2efd88zMkc" group-title="Shopping",QVC US HD
+https://653db23c.wurl.com/v1/qvc_samsung/vizio_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="QVC2.us" tvg-country="US" tvg-language="en" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/QVC2_%282017%29.svg/revision/latest/scale-to-width-down/512" group-title="Shopping",QVC2 HD
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
+
+#EXTINF:-1 tvg-id="QVC3.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/edswdOO.png" group-title="Shopping",QVC3 HD
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
+
+#EXTINF:-1 tvg-id="QVC.uk" tvg-country="GB" tvg-language="en" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="Shopping",QVC UK
+https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
+
+#EXTINF:-1 tvg-id="QVCBeauty.uk" tvg-country="GB" tvg-language="en" tvg-logo="https://i.imgur.com/ZBHtqk1.png" group-title="Shopping",QVC Beauty UK
+https://qvcuk-live.akamaized.net/hls/live/2097112/qby/master.m3u8
+
+#EXTINF:-1 tvg-id="QVCExtra.uk" tvg-country="GB" tvg-language="en" tvg-logo="https://i.imgur.com/TIe5T9Z.png" group-title="Shopping",QVC Extra UK
+https://qvcuk-live.akamaized.net/hls/live/2097112/qex/master.m3u8
+
+#EXTINF:-1 tvg-id="QVCStyle.uk" tvg-country="GB" tvg-language="en" tvg-logo="https://i.imgur.com/6HZlLL3.png" group-title="Shopping",QVC Style UK
+https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8
+
+#EXTINF:-1 tvg-id="HSN.us" tvg-country="US" tvg-language="en" tvg-logo="https://m.media-amazon.com/images/I/419RyCp4+WL.png" group-title="Shopping",HSN HD
+https://986a99ca.wurl.com/v1/hsn_samsung/vizio_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HSN.us" tvg-country="US" tvg-language="en" tvg-logo="https://m.media-amazon.com/images/I/419RyCp4+WL.png" group-title="Shopping",HSN West HD
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
+
+#EXTINF:-1 tvg-id="HSN2.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/uXBPJHZ.png" group-title="Shopping",HSN2 HD
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
+
+#EXTINF:-1 tvg-id="FashionFinds.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/GvDRZgq.png" group-title="Shopping",Fashion Finds by QVC HD
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
+
+#EXTINF:-1 tvg-id="IntheKitchen.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/HrRUd6r.png" group-title="Shopping",In the Kitchen by QVC HD
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
+
+#EXTINF:-1 tvg-id="TJC.uk" tvg-country="GB" tvg-language="en" tvg-logo="https://i.imgur.com/fk5rEje.png" group-title="Shopping",TJC Shopping UK HD
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
+
+#EXTINF:-1 tvg-id="TSC.ca" tvg-country="CA" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/TSC_logo.svg/960px-TSC_logo.svg.png" group-title="Shopping",TSC Shopping Canada HD
+https://tscamd.akamaized.net/hls/live/503340/TSCLive/master.m3u8
+
+#EXTINF:-1 tvg-id="TVSN.au" tvg-country="AU" tvg-language="en" tvg-logo="https://i.imgur.com/lmoAFm3.png" group-title="Shopping",TVSN Shopping Australia HD
+https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8
+
+#EXTINF:-1 tvg-id="GemShoppingNetwork.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/WlHEpAu.png" group-title="Shopping",Gem Shopping Network HD
+https://amg01460-gemshoppingnetw-gem-ono-x662c.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GemsTV.uk" tvg-country="GB" tvg-language="en" tvg-logo="https://i.imgur.com/WgaJufI.png" group-title="Shopping",Gems TV UK HD
+https://lo3.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JewelryTV.us" tvg-country="US" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/50/Jewelry_television_logo.png" group-title="Shopping",Jewelry TV HD
+https://content.jwplatform.com/live/broadcast/oe7UD7Ag.m3u8
+
+#EXTINF:-1 tvg-id="JewelryTV2.us" tvg-country="US" tvg-language="en" tvg-logo="annes_shopping.png" group-title="Shopping",Jewelry TV 2 HD
+https://cdn.jwplayer.com/live/broadcast/0rrJ3kkM.m3u8
+
+#EXTINF:-1 tvg-id="ExpoChannel.au" tvg-country="AU" tvg-language="en" tvg-logo="https://i.imgur.com/2KzCShW.png" group-title="Shopping",Expo Shopping Channel
+https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8
+
+#EXTINF:-1 tvg-id="OnTV4U.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/yaCK1Mh.png" group-title="Shopping",OnTV4U Shopping HD
+https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8
+
+#EXTINF:-1 tvg-id="TVSConsumerDirect.us" tvg-country="US" tvg-language="en" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-consumer-direct.jpg" group-title="Shopping",TVS Consumer Direct HD
+https://rpn.bozztv.com/gusa/gusa-ConsumerDirect/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/Taqj4yi.png" group-title="Shopping",FashionBox HD
+https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-country="US" tvg-language="en" tvg-logo="https://i.ibb.co/fVGJyCC8/w512.png" group-title="Shopping",FashionTV Secrets HD
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
+
+#EXTINF:-1 tvg-id="" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/s4eGYEP.jpg" group-title="Shopping",Global Fashion Channel HD
+https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8

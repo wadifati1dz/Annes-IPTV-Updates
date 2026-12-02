@@ -4,7 +4,7 @@
 # باقة beIN الترفيهية (beIN Entertainment) (19 قناة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fatafeat.png" group-title="beIN Entertainment",Fatafeat HD - فتافيت
-https://max11.maxwordsdataandroid.shop/nextprem/bklfoidpnfth/index.html
+dramalive://live_tv_fatafeet?server=0;;dramalive://live_tv_fatafeet?server=1;;dramalive://live_tv_fatafeet?server=2;;dramalive://live_tv_fatafeet?server=3
 
 #EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="beIN Entertainment",Be Junior HD - بي جونيور
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=be_junior

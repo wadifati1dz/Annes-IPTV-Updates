@@ -14,7 +14,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0a
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
 
 #EXTINF:-1 tvg-id="CBCSofra.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cbc_sofra.png" group-title="Lifestyle",CBC Sofra HD - سي بي سي سفرة
-https://zoo12.zoommeadow.shop/miranorm2/bdjjmgvejyeu/index.html;;dramalive://live_tv_cbcsofra?server=0;;dramalive://live_tv_cbcsofra?server=1
+dramalive://live_tv_cbcsofra?server=0;;dramalive://live_tv_cbcsofra?server=1;;dramalive://live_tv_cbcsofra?server=2;;dramalive://live_tv_cbcsofra?server=3
 
 #EXTINF:-1 tvg-id="RotanaCinemaMasr.eg" tvg-country="EG" tvg-language="ar" group-title="Movies",Rotana Cinema Masr HD - روتانا سينما مصر
 https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8

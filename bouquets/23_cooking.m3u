@@ -8,13 +8,13 @@
 # 1. قنوات المطبخ العربي والمغاربي (Arabic & Maghreb Cuisine)
 # ------------------------------------------------------------------------------
 #EXTINF:-1 tvg-id="SamiraTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/samira_tv.jpg" group-title="Cooking",Samira TV - سميرة تي في (الطبخ والحلويات الجزائرية والمغاربية)
-https://www.elahmad.ru/tv/arabic-tv-online.php?id=samiratv
+dramalive://live_tv_algeriasamia?server=0;;dramalive://live_tv_algeriasamia?server=1;;dramalive://live_tv_algeriasamia?server=2;;dramalive://live_tv_algeriasamia?server=3
 
 #EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fatafeat.png" group-title="Cooking",Fatafeat HD - قناة فتافيت (الحياة حلوة - فن الطهي العربي والعالمي)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=fatafeat
+dramalive://live_tv_fatafeet?server=0;;dramalive://live_tv_fatafeet?server=1;;dramalive://live_tv_fatafeet?server=2;;dramalive://live_tv_fatafeet?server=3
 
 #EXTINF:-1 tvg-id="CBCSofra.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cbc_sofra.png" group-title="Cooking",CBC Sofra HD - سي بي سي سفرة (المطبخ المصري والشرقي الأصيل)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_sofra
+dramalive://live_tv_cbcsofra?server=0;;dramalive://live_tv_cbcsofra?server=1;;dramalive://live_tv_cbcsofra?server=2;;dramalive://live_tv_cbcsofra?server=3
 
 #EXTINF:-1 tvg-id="RoyaKitchen.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/roya_kitchen.png" group-title="Cooking",Roya Kitchen HD - رؤيا مطبخ (أشهى الأطباق والوصفات)
 https://fast.kwikmotion.com/roya/kitchen/playlist.m3u8

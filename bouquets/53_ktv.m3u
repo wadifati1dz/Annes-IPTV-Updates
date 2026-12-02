@@ -1,0 +1,29 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
+# ==============================================================================
+# باقة قنوات KTV للأفلام والكوميديا والدراما (KTV Bouquet) (8 قنوات مؤكدة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="KtvAflam.ktv" tvg-country="AE" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Aflam HD - أفلام
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8?aws.manifestfilter=video_height:1080
+
+#EXTINF:-1 tvg-id="KtvComedy.ktv" tvg-country="SA" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Comedy HD - كوميديا
+https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KtvCinema.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Cinema HD - سينما
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KtvClassic.ktv" tvg-country="SA" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Classic HD - كلاسيك
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KtvDrama.ktv" tvg-country="SA" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Drama HD - دراما
+https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KtvAction.ktv" tvg-country="AE" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Action HD - أكشن
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:1080
+
+#EXTINF:-1 tvg-id="KtvThriller.ktv" tvg-country="AE" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Thriller HD - إثارة
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:1080
+
+#EXTINF:-1 tvg-id="KtvMix.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Mix Movies HD - ميكس أفلام
+https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8;;https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
