@@ -1,25 +1,25 @@
 {
-  "versionCode": 99,
-  "versionName": "2.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.5.0.apk",
+  "versionCode": 100,
+  "versionName": "2.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.5.1.apk",
   "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
   "downloaderCode": "3578493",
-  "sha256": "20e77277c8bfb56c185f678a692d3360f9dc70e0dfafc445d0ff11fb4b3f0929",
+  "sha256": "4fecd7d9c9a31e69e77d0ff4c8fbc68b46cf480291ebcbf9b06db6a2dd8e903d",
   "mandatory": false,
   "announcement": {
-    "id": "notice-v250-release",
+    "id": "notice-v251-release",
     "enabled": false,
     "text": "",
     "type": "info"
   },
   "notes": {
-    "ar": "تحديث Annes IPTV V2 (الإصدار 2.5.0):\n📌 كود Downloader للتحميل المباشر: 3578493\n• شريط تحكم زجاجي جديد (Glassmorphism) بإضاءة زرقاء سماوية وكبسولة مستقلة للجودة ومعدل البت.\n• اختيار جودة الفيديو يدوياً (Auto / 1080p / 720p / 480p / 360p) + مؤشر الجودة الحية.\n• ميزة تثبيت وإخفاء الباقات المفضلة بواجهة محسّنة للريموت.\n• إعادة تصميم شاشة الإعدادات بشكل أنيق ومبسّط، ومزامنة سحابية صامتة لقائمة القنوات.\n• تحديث شامل لباقات: Entertainment (beIN Movies 1-4، Series، Drama، Gourmet)، الأطفال (براعم، جيم، MBC3)، KTV و Majestic الأصلية، الإمارات (33 قناة)، المغرب (18 قناة)، والسترخاء Relax 4K (46 قناة) بسيرفرات احتياطية متعددة.",
-    "fr": "Mise à jour Annes IPTV V2 (v2.5.0) :\n📌 Code Downloader : 3578493\n• Nouvelle barre de contrôle Glassmorphism avec halo bleu cyan et capsule dédiée Qualité & Débit.\n• Sélecteur manuel de qualité vidéo (Auto / 1080p / 720p / 480p / 360p) + indicateur live.\n• Épinglage et masquage des bouquets avec focus haute visibilité pour télécommande TV.\n• Nouvel écran Paramètres épuré + synchronisation silencieuse intelligente des chaînes.\n• Mise à jour complète des bouquets : Entertainment (beIN Movies 1-4, Series, Drama, Gourmet), Enfants, KTV & Majestic officiels, Émirats (33 chaînes), Maroc (18 chaînes) et Relax 4K (46 chaînes) avec serveurs de secours."
+    "ar": "تحديث Annes IPTV V2 (الإصدار 2.5.1):\n📌 كود Downloader للتحميل المباشر: 3578493\n• شريط تحكم زجاجي جديد (Glassmorphism) بإضاءة زرقاء سماوية وكبسولة مستقلة للجودة ومعدل البت.\n• اختيار جودة الفيديو يدوياً (Auto / 1080p / 720p / 480p / 360p) + مؤشر الجودة الحية.\n• ميزة تثبيت وإخفاء الباقات المفضلة بواجهة محسّنة للريموت.\n• إعادة تصميم شاشة الإعدادات بشكل أنيق ومبسّط، ومزامنة سحابية صامتة لقائمة القنوات.\n• تحديث شامل لباقات: Entertainment (beIN Movies 1-4، Series، Drama، Gourmet)، الأطفال (براعم، جيم، MBC3)، KTV و Majestic الأصلية، الإمارات (33 قناة)، المغرب (18 قناة)، والسترخاء Relax 4K (46 قناة) بسيرفرات احتياطية متعددة.",
+    "fr": "Mise à jour Annes IPTV V2 (v2.5.1) :\n📌 Code Downloader : 3578493\n• Nouvelle barre de contrôle Glassmorphism avec halo bleu cyan et capsule dédiée Qualité & Débit.\n• Sélecteur manuel de qualité vidéo (Auto / 1080p / 720p / 480p / 360p) + indicateur live.\n• Épinglage et masquage des bouquets avec focus haute visibilité pour télécommande TV.\n• Nouvel écran Paramètres épuré + synchronisation silencieuse intelligente des chaînes.\n• Mise à jour complète des bouquets : Entertainment (beIN Movies 1-4, Series, Drama, Gourmet), Enfants, KTV & Majestic officiels, Émirats (33 chaînes), Maroc (18 chaînes) et Relax 4K (46 chaînes) avec serveurs de secours."
   },
   "apkSize": 41986624,
   "releaseDate": "2026-12-02",
   "releaseNotes": {
-    "ar": "تحديث Annes IPTV V2 (الإصدار 2.5.0):\n📌 كود Downloader للتحميل المباشر: 3578493\n• شريط تحكم زجاجي جديد (Glassmorphism) بإضاءة زرقاء سماوية وكبسولة مستقلة للجودة ومعدل البت.\n• اختيار جودة الفيديو يدوياً (Auto / 1080p / 720p / 480p / 360p) + مؤشر الجودة الحية.\n• ميزة تثبيت وإخفاء الباقات المفضلة بواجهة محسّنة للريموت.\n• إعادة تصميم شاشة الإعدادات بشكل أنيق ومبسّط، ومزامنة سحابية صامتة لقائمة القنوات.\n• تحديث شامل لباقات: Entertainment (beIN Movies 1-4، Series، Drama، Gourmet)، الأطفال (براعم، جيم، MBC3)، KTV و Majestic الأصلية، الإمارات (33 قناة)، المغرب (18 قناة)، والسترخاء Relax 4K (46 قناة) بسيرفرات احتياطية متعددة.",
-    "fr": "Mise à jour Annes IPTV V2 (v2.5.0) :\n📌 Code Downloader : 3578493\n• Nouvelle barre de contrôle Glassmorphism avec halo bleu cyan et capsule dédiée Qualité & Débit.\n• Sélecteur manuel de qualité vidéo (Auto / 1080p / 720p / 480p / 360p) + indicateur live.\n• Épinglage et masquage des bouquets avec focus haute visibilité pour télécommande TV.\n• Nouvel écran Paramètres épuré + synchronisation silencieuse intelligente des chaînes.\n• Mise à jour complète des bouquets : Entertainment (beIN Movies 1-4, Series, Drama, Gourmet), Enfants, KTV & Majestic officiels, Émirats (33 chaînes), Maroc (18 chaînes) et Relax 4K (46 chaînes) avec serveurs de secours."
+    "ar": "تحديث Annes IPTV V2 (الإصدار 2.5.1):\n📌 كود Downloader للتحميل المباشر: 3578493\n• شريط تحكم زجاجي جديد (Glassmorphism) بإضاءة زرقاء سماوية وكبسولة مستقلة للجودة ومعدل البت.\n• اختيار جودة الفيديو يدوياً (Auto / 1080p / 720p / 480p / 360p) + مؤشر الجودة الحية.\n• ميزة تثبيت وإخفاء الباقات المفضلة بواجهة محسّنة للريموت.\n• إعادة تصميم شاشة الإعدادات بشكل أنيق ومبسّط، ومزامنة سحابية صامتة لقائمة القنوات.\n• تحديث شامل لباقات: Entertainment (beIN Movies 1-4، Series، Drama، Gourmet)، الأطفال (براعم، جيم، MBC3)، KTV و Majestic الأصلية، الإمارات (33 قناة)، المغرب (18 قناة)، والسترخاء Relax 4K (46 قناة) بسيرفرات احتياطية متعددة.",
+    "fr": "Mise à jour Annes IPTV V2 (v2.5.1) :\n📌 Code Downloader : 3578493\n• Nouvelle barre de contrôle Glassmorphism avec halo bleu cyan et capsule dédiée Qualité & Débit.\n• Sélecteur manuel de qualité vidéo (Auto / 1080p / 720p / 480p / 360p) + indicateur live.\n• Épinglage et masquage des bouquets avec focus haute visibilité pour télécommande TV.\n• Nouvel écran Paramètres épuré + synchronisation silencieuse intelligente des chaînes.\n• Mise à jour complète des bouquets : Entertainment (beIN Movies 1-4, Series, Drama, Gourmet), Enfants, KTV & Majestic officiels, Émirats (33 chaînes), Maroc (18 chaînes) et Relax 4K (46 chaînes) avec serveurs de secours."
   }
 }
