@@ -1,62 +1,88 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة beIN الترفيهية (beIN Entertainment) (19 قناة)
+# باقة الترفيه (Entertainment / beIN Movies & Series) (27 قناة مؤكدة 100% بسيرفرات متعددة)
 # ==============================================================================
-#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fatafeat.png" group-title="beIN Entertainment",Fatafeat HD - فتافيت
+
+# --- قنوات beIN للأفلام والمسلسلات والدراما والطبخ ---
+#EXTINF:-1 tvg-id="beINSeries1.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-series-1-qa.png" group-title="beIN Entertainment",beIN Series 1 HD - بي إن سيريز 1
+dramalive://live_tv_beinseries?server=0;;dramalive://live_tv_beinseries?server=1;;dramalive://live_tv_beinseries?server=2;;http://ar.ycncdn.online/live/081/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSeries2.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-series-2-qa.png" group-title="beIN Entertainment",beIN Series 2 HD - بي إن سيريز 2
+dramalive://live_tv_beinseries2?server=0;;dramalive://live_tv_beinseries2?server=1;;dramalive://live_tv_beinseries2?server=2;;http://ar.ycncdn.online/live/081/index.m3u8
+
+#EXTINF:-1 tvg-id="beINDrama1.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-drama-1-qa.png" group-title="beIN Entertainment",beIN Drama HD - بي إن دراما
+http://ar.ycncdn.online/live/072/index.m3u8;;dramalive://live_tv_beindrama?server=0;;dramalive://live_tv_beindrama?server=1
+
+#EXTINF:-1 tvg-id="beINMovies1.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-movies-1-premiere-qa.png" group-title="beIN Entertainment",beIN Movies 1 Premiere HD - بي إن موفيز 1
+https://blcco.linkip.org/live/1936_.m3u8;;http://ar.ycncdn.online/live/076/index.m3u8;;dramalive://live_tv_beinmoviesfirst?server=0;;dramalive://live_tv_beinmoviesfirst?server=1
+
+#EXTINF:-1 tvg-id="beINMovies2.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-movies-2-action-qa.png" group-title="beIN Entertainment",beIN Movies 2 Action HD - بي إن موفيز 2
+https://blcco.linkip.org/live/1935_.m3u8;;http://ar.ycncdn.online/live/081/index.m3u8;;dramalive://live_tv_beinmovies2?server=0;;dramalive://live_tv_beinmovies2?server=1
+
+#EXTINF:-1 tvg-id="beINMovies3.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-movies-3-drama-qa.png" group-title="beIN Entertainment",beIN Movies 3 Drama HD - بي إن موفيز 3
+https://blcco.linkip.org/live/1932_.m3u8;;dramalive://live_tv_beinmovies3?server=0;;dramalive://live_tv_beinmovies3?server=1
+
+#EXTINF:-1 tvg-id="beINMovies4.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-movies-4-family-qa.png" group-title="beIN Entertainment",beIN Movies 4 Family HD - بي إن موفيز 4
+https://blcco.linkip.org/live/1908_.m3u8;;http://ar.ycncdn.online/live/079/index.m3u8;;dramalive://live_tv_beinmovies4?server=0;;dramalive://live_tv_beinmovies4?server=1
+
+#EXTINF:-1 tvg-id="beINGourmet.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-gourmet-qa.png" group-title="beIN Entertainment",beIN Gourmet HD - بي إن غورميه
+http://ar.ycncdn.online/live/074/index.m3u8;;dramalive://live_tv_beingourmet?server=0;;dramalive://live_tv_beingourmet?server=1
+
+# --- قنوات الترفيه والوثائقيات والأطفال ---
+#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fatafeat.png" group-title="beIN Entertainment",Fatafeat HD - فتافيت
 dramalive://live_tv_fatafeet?server=0;;dramalive://live_tv_fatafeet?server=1;;dramalive://live_tv_fatafeet?server=2;;dramalive://live_tv_fatafeet?server=3
 
-#EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="beIN Entertainment",Be Junior HD - بي جونيور
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=be_junior
+#EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="beIN Entertainment",Be Junior HD - بي جونيور
+http://ar.ycncdn.online/live/082/index.m3u8;;https://lb.oz-tv.store/channel/Be_Junior.m3u8
 
-#EXTINF:-1 tvg-id="JeemTV.qa" tvg-country="" tvg-language="ar" tvg-logo="jeem_tv.png" group-title="beIN Entertainment",Jeem HD - تلفزيون ج
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=jscc1
+#EXTINF:-1 tvg-id="JeemTV.qa" tvg-country="QA" tvg-language="ar" tvg-logo="jeem_tv.png" group-title="beIN Entertainment",Jeem HD - تلفزيون ج
+https://blcco.linkip.org/live/1903_.m3u8;;https://lb.oz-tv.store/channel/Jeem.m3u8
 
-#EXTINF:-1 tvg-id="Baraem.qa" tvg-country="" tvg-language="ar" tvg-logo="baraem.jpg" group-title="beIN Entertainment",Baraem HD - براعم للأطفال
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=baraem
+#EXTINF:-1 tvg-id="Baraem.qa" tvg-country="QA" tvg-language="ar" tvg-logo="baraem.jpg" group-title="beIN Entertainment",Baraem HD - براعم للأطفال
+https://blcco.linkip.org/live/1917_.m3u8;;https://lb.oz-tv.store/channel/Baraem.m3u8
 
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-country="UK" tvg-language="en" tvg-logo="bbc_earth.png" group-title="beIN Entertainment",BBC Earth ME HD - بي بي سي إيرث
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=bbcearth
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8;;https://mumbai-edge.smartplaytv.in/BBCEarth/index.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-country="" tvg-language="ar" tvg-logo="aljazeera.jpg" group-title="beIN Entertainment",Al Jazeera Channel HD - الجزيرة الإخبارية
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-country="QA" tvg-language="ar" tvg-logo="aljazeera.jpg" group-title="beIN Entertainment",Al Jazeera Channel HD - الجزيرة الإخبارية
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeeraDoc.qa" tvg-country="" tvg-language="ar" tvg-logo="aljazeera_doc.png" group-title="beIN Entertainment",Al Jazeera Documentary HD - الجزيرة الوثائقية
+#EXTINF:-1 tvg-id="AlJazeeraDoc.qa" tvg-country="QA" tvg-language="ar" tvg-logo="aljazeera_doc.png" group-title="beIN Entertainment",Al Jazeera Documentary HD - الجزيرة الوثائقية
 https://live-hls-web-ajd.getaj.net/AJD/index.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeeraEng.qa" tvg-country="" tvg-language="en" tvg-logo="aljazeera_eng.png" group-title="beIN Entertainment",Al Jazeera English HD - الجزيرة الإنجليزية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aljazeera_en
+#EXTINF:-1 tvg-id="AlJazeeraEng.qa" tvg-country="QA" tvg-language="en" tvg-logo="aljazeera_eng.png" group-title="beIN Entertainment",Al Jazeera English HD - الجزيرة الإنجليزية
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
 
 #EXTINF:-1 tvg-id="Bloomberg.us" tvg-country="US" tvg-language="en" tvg-logo="bloomberg.png" group-title="beIN Entertainment",Bloomberg TV HD - بلومبيرغ
 https://bloomberg.com/media-manifest/streams/us.m3u8
 
 #EXTINF:-1 tvg-id="Cartoonito.us" tvg-country="US" tvg-language="ar" tvg-logo="cartoonito.png" group-title="beIN Entertainment",Cartoonito HD - كارتونيتو
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cartoonito
+https://blcco.linkip.org/live/1912_.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetwork.us" tvg-country="US" tvg-language="en" tvg-logo="food_network.png" group-title="beIN Entertainment",Food Network HD - فود نيتورك
 http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CartoonNetworkAr.ae" tvg-country="AE" tvg-language="ar" tvg-logo="cartoon_network.png" group-title="beIN Entertainment",Cartoon Network Arabic HD - كرتون نتورك بالعربية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cartoon_network
+https://blcco.linkip.org/live/1913_.m3u8;;http://149.100.11.252:8000/play/a056/index.m3u8;;dramalive://live_tv_cartoonnetwork?server=0
 
 #EXTINF:-1 tvg-id="CartoonNetworkEn.uk" tvg-country="UK" tvg-language="en" tvg-logo="cartoon_network.png" group-title="beIN Entertainment",Cartoon Network English HD - كرتون نتورك الإنجليزية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cartoon_network_en
+https://blcco.linkip.org/live/1863_.m3u8;;https://blcco.linkip.org/live/314_.m3u8
 
 #EXTINF:-1 tvg-id="HGTV.us" tvg-country="US" tvg-language="en" tvg-logo="hgtv.png" group-title="beIN Entertainment",HGTV HD - إتش جي تي في
 http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-country="US" tvg-language="en" tvg-logo="cnn.jpg" group-title="beIN Entertainment",CNN International HD - سي إن إن الدولية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cnn
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryME.us" tvg-country="US" tvg-language="en" tvg-logo="discovery.png" group-title="beIN Entertainment",Discovery Channel Middle East HD - ديسكفري
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="StarAction.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/starzplay.png" group-title="beIN Entertainment",Star Action HD - ستار أكشن
-http://185.9.2.18/chid_378/index.m3u8
+http://185.9.2.18/chid_378/index.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:1080
 
 #EXTINF:-1 tvg-id="StarWorld.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/starzplay.png" group-title="beIN Entertainment",Star World HD - ستار وورلد
-http://185.9.2.18/chid_377/index.m3u8
+http://185.9.2.18/chid_377/index.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8?aws.manifestfilter=video_height:1080
 
 #EXTINF:-1 tvg-id="TravelChannel.us" tvg-country="US" tvg-language="en" tvg-logo="travel_channel.png" group-title="beIN Entertainment",Travel Channel Europe HD - ترافل تشانيل
 https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
-

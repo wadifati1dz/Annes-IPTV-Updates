@@ -4,36 +4,27 @@
 # باقة قنوات Box Premium & FilmBox & StarzPlay (30 قناة مؤكدة 100%)
 # ==============================================================================
 
-# --- مجموعة Box Premium (BoxOffice) 1..10 ---
+# --- مجموعة Box Premium (BoxOffice) الأصلية 1..7 ---
 #EXTINF:-1 tvg-id="BoxPremium1.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 1 HD - بوكس بريميوم 1
-https://shd-amg-fast.edgenextcdn.net/tx006/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
+https://blc2cr.linkip.org/live/90036_.m3u8?play=;;https://blc2cr.linkip.org/live/90036_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium2.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 2 HD - بوكس بريميوم 2
-https://shd-amg-fast.edgenextcdn.net/tx007/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8
+https://blc2cr.linkip.org/live/90037_.m3u8?play=;;https://blc2cr.linkip.org/live/90037_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium3.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 3 HD - بوكس بريميوم 3
-https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+https://blc2cr.linkip.org/live/90038_.m3u8?play=;;https://blc2cr.linkip.org/live/90038_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium4.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 4 HD - بوكس بريميوم 4
-https://shd-amg-fast.edgenextcdn.net/tx009/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8
+https://blc2cr.linkip.org/live/90039_.m3u8?play=;;https://blc2cr.linkip.org/live/90039_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium5.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 5 HD - بوكس بريميوم 5
-https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
+https://blc2cr.linkip.org/live/90116_.m3u8?play=;;https://blc2cr.linkip.org/live/90116_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium6.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 6 HD - بوكس بريميوم 6
-https://shd-amg-fast.edgenextcdn.net/tx013/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx018/playlist.m3u8?aws.manifestfilter=video_height:1080
+https://blc2cr.linkip.org/live/90117_.m3u8?play=;;https://blc2cr.linkip.org/live/90117_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium7.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 7 HD - بوكس بريميوم 7
-https://shd-amg-fast.edgenextcdn.net/tx014/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8?aws.manifestfilter=video_height:1080
-
-#EXTINF:-1 tvg-id="BoxPremium8.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 8 HD - بوكس بريميوم 8
-https://shd-amg-fast.edgenextcdn.net/tx015/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx020/playlist.m3u8?aws.manifestfilter=video_height:1080
-
-#EXTINF:-1 tvg-id="BoxPremium9.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 9 HD - بوكس بريميوم 9
-https://shd-amg-fast.edgenextcdn.net/tx016/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
-
-#EXTINF:-1 tvg-id="BoxPremium10.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 10 HD - بوكس بريميوم 10
-https://shd-amg-fast.edgenextcdn.net/tx017/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:1080
+https://blc2cr.linkip.org/live/90118_.m3u8?play=;;https://blc2cr.linkip.org/live/90118_.m3u8
 
 # --- قنوات FilmBox & Box Office ---
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" tvg-country="NL" tvg-language="en" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Box Premium",FilmBox Premium HD

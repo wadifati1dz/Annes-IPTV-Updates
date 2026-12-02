@@ -1,73 +1,103 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة القنوات الإماراتية (UAE) (23 قناة)
+# باقة القنوات الإماراتية (UAE) (33 قناة مؤكدة 100% مع سيرفرات بديلة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="NationalGeographicAbuDhabi.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_abu_dhabi.png" group-title="General",National Geographic Abu Dhabi HD - ناشيونال جيوغرافيك أبوظبي
-https://max11.maxcontentpcios.shop/adashnorm2/kvfoyzkcexpn/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=natgeoad;;dramalive://live_tv_nationaljeo?server=0;;dramalive://live_tv_nationaljeo?server=1;;dramalive://live_tv_nationaljeo?server=2;;dramalive://live_tv_nationaljeo?server=3
+https://max11.maxcontentpcios.shop/adashnorm2/kvfoyzkcexpn/index.html;;dramalive://live_tv_nationaljeo?server=0;;dramalive://live_tv_nationaljeo?server=1;;dramalive://live_tv_nationaljeo?server=2;;dramalive://live_tv_nationaljeo?server=3
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.cz" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_wild.png" group-title="General",National Geographic Wild HD - ناشيونال جيوغرافيك البرية
 https://max11.maxwordsdataandroid.shop/nextprem/cnoolgslghuh/index.html;;http://88.212.15.50/live/test_ngw/playlist.m3u8;;dramalive://live_tv_live_tv_natgeowild?server=0;;dramalive://live_tv_live_tv_natgeowild?server=1;;dramalive://live_tv_live_tv_natgeowild?server=2;;dramalive://live_tv_live_tv_natgeowild?server=3
 
-#EXTINF:-1 tvg-id="DubaiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_tv.png" group-title="General",Dubai TV - تلفزيون دبي
-http://185.9.2.18/chid_139/index.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaitv;;dramalive://live_tv_dubaitv?server=0;;dramalive://live_tv_dubaitv?server=1;;dramalive://live_tv_dubaitv?server=2;;dramalive://live_tv_dubaitv?server=3
-
-#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_one.png" group-title="Movies",Dubai One - دبي وان
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaione;;dramalive://live_tv_dubaioneuae?server=0;;dramalive://live_tv_dubaioneuae?server=1;;dramalive://live_tv_dubaioneuae?server=2;;dramalive://live_tv_dubaioneuae?server=3
-
-#EXTINF:-1 tvg-id="SamaDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/sama_dubai.png" group-title="General",Sama Dubai - سما دبي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sama_dubai;;dramalive://live_tv_samadubai?server=0;;dramalive://live_tv_samadubai?server=1;;dramalive://live_tv_samadubai?server=2;;dramalive://live_tv_samadubai?server=3
-
-#EXTINF:-1 tvg-id="DubaiRacing1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_1.png" group-title="Sports",Dubai Racing 1 HD - دبي ريسينغ 1
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing1;;dramalive://live_tv_dubairacing1?server=0;;dramalive://live_tv_dubairacing1?server=1;;dramalive://live_tv_dubairacing1?server=2;;dramalive://live_tv_dubairacing1?server=3
-
-#EXTINF:-1 tvg-id="DubaiRacing2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_2.png" group-title="Sports",Dubai Racing 2 HD - دبي ريسينغ 2
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing2;;dramalive://live_tv_dubairacing2?server=0;;dramalive://live_tv_dubairacing2?server=1;;dramalive://live_tv_dubairacing2?server=2;;dramalive://live_tv_dubairacing2?server=3
-
-#EXTINF:-1 tvg-id="MixAraby.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_araby.png" group-title="General",Mix Araby HD - ميكس بالعربي
-https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8
-
-#EXTINF:-1 tvg-id="MixOne.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_one.png" group-title="General",Mix One HD - ميكس وان
-https://ml-pull-hwc.myco.io/MixONE/hls/index.m3u8
-
-#EXTINF:-1 tvg-id="NoorDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/noor_dubai.jpg" group-title="Religious",Noor Dubai - نور دبي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=noordubai;;dramalive://live_tv_noordubai?server=0;;dramalive://live_tv_noordubai?server=1;;dramalive://live_tv_noordubai?server=2;;dramalive://live_tv_noordubai?server=3
-
-#EXTINF:-1 tvg-id="DubaiZaman.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubaizaman.jpg" group-title="General",Dubai Zaman - دبي زمان
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaizaman;;dramalive://live_tv_dubaizaman?server=0;;dramalive://live_tv_dubaizaman?server=1;;dramalive://live_tv_dubaizaman?server=2;;dramalive://live_tv_dubaizaman?server=3
-
-#EXTINF:-1 tvg-id="SharjahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="General",Sharjah TV - قناة الشارقة
-https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AlDafrahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/aldafrah_tv.jpg" group-title="General",Al Dafrah TV - قناة الظفرة
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aldafrah_tv;;dramalive://live_tv_uaealdafraaa?server=0;;dramalive://live_tv_uaealdafraaa?server=1;;dramalive://live_tv_uaealdafraaa?server=2;;dramalive://live_tv_uaealdafraaa?server=3
-
-#EXTINF:-1 tvg-id="FujairahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/fujtv.jpg" group-title="General",Fujairah TV - قناة الفجيرة
-https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=fujtv
-
 #EXTINF:-1 tvg-id="AbuDhabiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/abudhabi_tv.jpg" group-title="AE",Abu Dhabi TV HD - قناة أبوظبي
-https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/abudhabi_tv/abudhabi_tv_dash_enc/index.mpd
+dramalive://live_tv_abudaby1?server=0;;dramalive://live_tv_abudaby1?server=1;;dramalive://live_tv_abudaby1?server=2;;dramalive://live_tv_abudaby1?server=3;;https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/abudhabi_tv/abudhabi_tv_dash_enc/index.mpd
 
 #EXTINF:-1 tvg-id="AlEmarat.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/emarat_tv.jpg" group-title="AE",Al Emarat TV HD - قناة الإمارات
-https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/emarat_tv/emarat_tv_dash_enc/index.mpd
+dramalive://live_tv_abudabyuae?server=0;;dramalive://live_tv_abudabyuae?server=1;;dramalive://live_tv_abudabyuae?server=2;;dramalive://live_tv_abudabyuae?server=3;;https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/emarat_tv/emarat_tv_dash_enc/index.mpd
+
+#EXTINF:-1 tvg-id="DubaiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_tv.png" group-title="General",Dubai TV - تلفزيون دبي
+dramalive://live_tv_dubaitv?server=0;;dramalive://live_tv_dubaitv?server=1;;dramalive://live_tv_dubaitv?server=2;;dramalive://live_tv_dubaitv?server=3
+
+#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_one.png" group-title="Movies",Dubai One - دبي وان
+dramalive://live_tv_dubaioneuae?server=0;;dramalive://live_tv_dubaioneuae?server=1;;dramalive://live_tv_dubaioneuae?server=2;;dramalive://live_tv_dubaioneuae?server=3
+
+#EXTINF:-1 tvg-id="SamaDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/sama_dubai.png" group-title="General",Sama Dubai - سما دبي
+dramalive://live_tv_samadubai?server=0;;dramalive://live_tv_samadubai?server=1;;dramalive://live_tv_samadubai?server=2;;dramalive://live_tv_samadubai?server=3
+
+#EXTINF:-1 tvg-id="DubaiZaman.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubaizaman.jpg" group-title="General",Dubai Zaman - دبي زمان
+dramalive://live_tv_dubaizaman?server=0;;dramalive://live_tv_dubaizaman?server=1;;dramalive://live_tv_dubaizaman?server=2;;dramalive://live_tv_dubaizaman?server=3
+
+#EXTINF:-1 tvg-id="NoorDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/noor_dubai.jpg" group-title="Religious",Noor Dubai - نور دبي
+dramalive://live_tv_noordubai?server=0;;dramalive://live_tv_noordubai?server=1;;dramalive://live_tv_noordubai?server=2;;dramalive://live_tv_noordubai?server=3
+
+#EXTINF:-1 tvg-id="AlDafrahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/aldafrah_tv.jpg" group-title="General",Al Dafrah TV - قناة الظفرة
+dramalive://live_tv_uaealdafraaa?server=0;;dramalive://live_tv_uaealdafraaa?server=1;;dramalive://live_tv_uaealdafraaa?server=2;;dramalive://live_tv_uaealdafraaa?server=3
+
+#EXTINF:-1 tvg-id="SharjahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="General",Sharjah TV HD - قناة الشارقة
+https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8;;https://blcco.linkip.org/live/1437_.m3u8;;dramalive://live_tv_uaealsharqa?server=0;;dramalive://live_tv_uaealsharqa?server=1
+
+#EXTINF:-1 tvg-id="Sharjah2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="General",Sharjah 2 HD - الشارقة 2
+https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8;;dramalive://live_tv_uaealsharqa2?server=0;;dramalive://live_tv_uaealsharqa2?server=1
+
+#EXTINF:-1 tvg-id="AlSharqiyaMinKalba.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="General",Al Sharqiya Min Kalba HD - الشرقية من كلباء
+https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8;;dramalive://live_tv_uaealsharqekalb?server=0;;dramalive://live_tv_uaealsharqekalb?server=1
 
 #EXTINF:-1 tvg-id="AjmanTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ajman_tv.jpg" group-title="AE",Ajman TV HD - قناة عجمان
-https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+https://cdn1.logichost.in/ajmantv/live/playlist.m3u8;;dramalive://live_tv_uaeajman?server=0;;dramalive://live_tv_uaeajman?server=1
+
+#EXTINF:-1 tvg-id="MixAraby.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_araby.png" group-title="General",Mix Araby HD - ميكس بالعربي
+https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8;;dramalive://live_tv_uaemixtvarabic?server=0;;dramalive://live_tv_uaemixtvarabic?server=1
+
+#EXTINF:-1 tvg-id="MixOne.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_one.png" group-title="General",Mix One HD - ميكس وان
+https://ml-pull-hwc.myco.io/MixONE/hls/index.m3u8;;dramalive://live_tv_uaemixtv?server=0;;dramalive://live_tv_uaemixtv?server=1
 
 #EXTINF:-1 tvg-id="ADSport1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_1.png" group-title="Sports",AD Sport 1 HD - أبوظبي الرياضية 1
-https://zoo12.zoomfrothy.shop/mirsp/cadegyfxpvzr/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport1;;dramalive://live_tv_abudabyspoort1?server=0;;dramalive://live_tv_abudabyspoort1?server=1;;dramalive://live_tv_abudabyspoort1?server=2;;dramalive://live_tv_abudabyspoort1?server=3
+https://blcco.linkip.org/live/1142_.m3u8;;dramalive://live_tv_abudabyspoort1?server=0;;dramalive://live_tv_abudabyspoort1?server=1;;dramalive://live_tv_abudabyspoort1?server=2;;dramalive://live_tv_abudabyspoort1?server=3
 
 #EXTINF:-1 tvg-id="ADSport2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_2.png" group-title="Sports",AD Sport 2 HD - أبوظبي الرياضية 2
-https://zoo12.zoomfrothy.shop/mirsp/ixzpgjwvkrud/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport2;;dramalive://live_tv_abodabyspoort2?server=0;;dramalive://live_tv_abodabyspoort2?server=1;;dramalive://live_tv_abodabyspoort2?server=2;;dramalive://live_tv_abodabyspoort2?server=3
+https://blcco.linkip.org/live/1141_.m3u8;;dramalive://live_tv_abodabyspoort2?server=0;;dramalive://live_tv_abodabyspoort2?server=1;;dramalive://live_tv_abodabyspoort2?server=2;;dramalive://live_tv_abodabyspoort2?server=3
 
 #EXTINF:-1 tvg-id="ADSportPremium1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_premium_1.png" group-title="Sports",AD Sport Premium 1 HD - أبوظبي الرياضية بريميوم 1
-https://zoo12.zoomfrothy.shop/mirsp/cadegyfxpvzr/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport1;;dramalive://live_tv_abudabyspoort1?server=0;;dramalive://live_tv_abudabyspoort1?server=1;;dramalive://live_tv_abudabyspoort1?server=2;;dramalive://live_tv_abudabyspoort1?server=3
+https://blcco.linkip.org/live/1142_.m3u8;;dramalive://live_tv_abudabyspoort1?server=0;;dramalive://live_tv_abudabyspoort1?server=1;;dramalive://live_tv_abudabyspoort1?server=2;;dramalive://live_tv_abudabyspoort1?server=3
 
 #EXTINF:-1 tvg-id="ADSportPremium2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_premium_2.png" group-title="Sports",AD Sport Premium 2 HD - أبوظبي الرياضية بريميوم 2
-https://zoo12.zoomfrothy.shop/mirsp/ixzpgjwvkrud/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport2;;dramalive://live_tv_abodabyspoort2?server=0;;dramalive://live_tv_abodabyspoort2?server=1;;dramalive://live_tv_abodabyspoort2?server=2;;dramalive://live_tv_abodabyspoort2?server=3
+https://blcco.linkip.org/live/1141_.m3u8;;dramalive://live_tv_abodabyspoort2?server=0;;dramalive://live_tv_abodabyspoort2?server=1;;dramalive://live_tv_abodabyspoort2?server=2;;dramalive://live_tv_abodabyspoort2?server=3
 
 #EXTINF:-1 tvg-id="DubaiSports1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_1.png" group-title="Sports",Dubai Sports 1 HD - دبي الرياضية 1
-https://zoo12.zoomcopper.shop/mirsp/jhrjwcodgkhr/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubai_sports;;dramalive://live_tv_dubaispoort1?server=0;;dramalive://live_tv_dubaispoort1?server=1;;dramalive://live_tv_dubaispoort1?server=2;;dramalive://live_tv_dubaispoort1?server=3
+https://blcco.linkip.org/live/1434_.m3u8;;dramalive://live_tv_dubaispoort1?server=0;;dramalive://live_tv_dubaispoort1?server=1;;dramalive://live_tv_dubaispoort1?server=2;;dramalive://live_tv_dubaispoort1?server=3
 
 #EXTINF:-1 tvg-id="DubaiSports2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_2.png" group-title="Sports",Dubai Sports 2 HD - دبي الرياضية 2
-https://zoo12.zoomfrosty.shop/mirsp/cckczbgvnsbq/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubai_sports2;;dramalive://live_tv_dubaispoort2?server=0;;dramalive://live_tv_dubaispoort2?server=1;;dramalive://live_tv_dubaispoort2?server=2;;dramalive://live_tv_dubaispoort2?server=3
+https://blcco.linkip.org/live/1433_.m3u8;;dramalive://live_tv_dubaispoort2?server=0;;dramalive://live_tv_dubaispoort2?server=1;;dramalive://live_tv_dubaispoort2?server=2;;dramalive://live_tv_dubaispoort2?server=3
+
+#EXTINF:-1 tvg-id="DubaiRacing1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_1.png" group-title="Sports",Dubai Racing 1 HD - دبي ريسينغ 1
+https://blcco.linkip.org/live/1430_.m3u8;;dramalive://live_tv_dubairacing1?server=0;;dramalive://live_tv_dubairacing1?server=1;;dramalive://live_tv_dubairacing1?server=2;;dramalive://live_tv_dubairacing1?server=3
+
+#EXTINF:-1 tvg-id="DubaiRacing2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_2.png" group-title="Sports",Dubai Racing 2 HD - دبي ريسينغ 2
+https://blcco.linkip.org/live/1429_.m3u8;;dramalive://live_tv_dubairacing2?server=0;;dramalive://live_tv_dubairacing2?server=1;;dramalive://live_tv_dubairacing2?server=2;;dramalive://live_tv_dubairacing2?server=3
+
+#EXTINF:-1 tvg-id="SharjahSports.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="Sports",Sharjah Sports HD - الشارقة الرياضية
+https://blcco.linkip.org/live/1435_.m3u8;;dramalive://live_tv_uaealsharqasport?server=0;;dramalive://live_tv_uaealsharqasport?server=1;;dramalive://live_tv_uaealsharqasport?server=2
+
+#EXTINF:-1 tvg-id="SharjahSports2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="Sports",Sharjah Sports 2 HD - الشارقة الرياضية 2
+dramalive://live_tv_panel_5dcda1de81d5abbdde11da7d7f1eb17a?server=0;;dramalive://live_tv_panel_5dcda1de81d5abbdde11da7d7f1eb17a?server=1;;dramalive://live_tv_panel_5dcda1de81d5abbdde11da7d7f1eb17a?server=2
+
+#EXTINF:-1 tvg-id="DubaiSports3.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_1.png" group-title="Sports",Dubai Sports 3 HD - دبي الرياضية 3
+dramalive://live_tv_dubaispoort3?server=0;;dramalive://live_tv_dubaispoort3?server=1;;dramalive://live_tv_dubaispoort3?server=2;;dramalive://live_tv_dubaispoort3?server=3
+
+#EXTINF:-1 tvg-id="YasSports.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/yas_sport.jpg" group-title="Sports",YAS Sports HD - قناة ياس الرياضية
+dramalive://live_tv_uaeyas?server=0;;dramalive://live_tv_uaeyas?server=1;;dramalive://live_tv_uaeyas?server=2;;dramalive://live_tv_uaeyas?server=3;;https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/yas_1/yas_1_dash_enc/index.mpd
+
+#EXTINF:-1 tvg-id="BaynounahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/baynounah-tv-ae.png" group-title="AE",Baynounah TV HD - قناة بينونة
+dramalive://live_tv_albaynouna?server=0;;dramalive://live_tv_albaynouna?server=1;;dramalive://live_tv_albaynouna?server=2;;dramalive://live_tv_albaynouna?server=3
+
+#EXTINF:-1 tvg-id="AlWusta.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="AE",Al Wusta TV HD - الوسطى من الذيد
+dramalive://live_tv_uaealwasta?server=0;;dramalive://live_tv_uaealwasta?server=1;;dramalive://live_tv_uaealwasta?server=2;;dramalive://live_tv_uaealwasta?server=3
+
+#EXTINF:-1 tvg-id="CNBCArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/cnbc-arabia-ae.png" group-title="AE",CNBC Arabiya HD - سي إن بي سي عربية
+https://cnbc-live.akamaized.net/cnbc/master.m3u8;;dramalive://live_tv_cnbcarabya?server=0;;dramalive://live_tv_cnbcarabya?server=1
+
+#EXTINF:-1 tvg-id="SkyNewsArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/sky-news-arabia-ae.png" group-title="AE",Sky News Arabia HD - سكاي نيوز عربية
+https://stream.skynewsarabia.com/ott/ott.m3u8;;https://stream.skynewsarabia.com/hls/sna.m3u8;;dramalive://live_tv_skynewsarabya?server=0
+
+#EXTINF:-1 tvg-id="AlMashhad.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/al-mashhad-ae.png" group-title="AE",Al Mashhad HD - قناة المشهد
+dramalive://live_tv_panel_9035a53ffb313357fea6e5d0ae0efdcc?server=0;;dramalive://live_tv_panel_9035a53ffb313357fea6e5d0ae0efdcc?server=1;;dramalive://live_tv_panel_9035a53ffb313357fea6e5d0ae0efdcc?server=2

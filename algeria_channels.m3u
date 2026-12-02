@@ -377,41 +377,25 @@ http://99.27.51.147:8080/Cherie25/index.m3u8;;https://d3dcdjv6dx07iz.cloudfront.
 #EXTINF:-1 tvg-id="ParisPremiere.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Paris_Premiere_color.png?h=100" group-title="France",Paris Première HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+ En Clair HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_color.png?h=100" group-title="France",Canal+ En Clair HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_en_clair/live.livx/playlist.m3u8
+http://ar.ycncdn.online/live/106/index.m3u8;;https://vavoo.to/live2/play3/1839597702.m3u8
 #EXTINF:-1 tvg-id="CanalPlusCinema.fr" tvg-name="Canal+ Cinéma HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Cinema_color.png?h=100" group-title="France",Canal+ Cinéma HD
-https://jmp2.uk/stvp-FR2600007CB
+http://ar.ycncdn.online/live/107/index.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Cin%C3%A9ma.m3u8
 #EXTINF:-1 tvg-id="CanalPlusSport.fr" tvg-name="Canal+ Sport HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Sport_color.png?h=100" group-title="France",Canal+ Sport HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/infosport/live.livx/playlist.m3u8;;http://99.27.51.147:8080/Eurosport2/index.m3u8
+https://blcco.linkip.org/live/843_.m3u8;;http://ar.ycncdn.online/live/117/index.m3u8;;https://vavoo.to/live2/play3/1881505779.m3u8
 #EXTINF:-1 tvg-id="CanalPlusFoot.fr" tvg-name="Canal+ Foot HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Foot_color.png?h=100" group-title="France",Canal+ Foot HD
-https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
-#EXTINF:-1 tvg-id="CanalPlusGrandEcran.fr" tvg-name="Canal+ Grand Écran HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Grand_Ecran_color.png?h=100" group-title="France",Canal+ Grand Écran HD
-https://jmp2.uk/stvp-FR2600002X9
-#EXTINF:-1 tvg-id="CanalPlusDocs.fr" tvg-name="Canal+ Docs HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Docs_color.png?h=100" group-title="France",Canal+ Docs HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/planete/live.livx/playlist.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/planete_aventure/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalPlus360.fr" tvg-name="Canal+ 360 HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_360_color.png?h=100" group-title="France",Canal+ 360 HD
-https://jmp2.uk/stvp-FR1100002RF
-#EXTINF:-1 tvg-id="CanalPlusSeries.fr" tvg-name="Canal+ Séries HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Series_color.png?h=100" group-title="France",Canal+ Séries HD
-https://jmp2.uk/stvp-FR2600003OZ
+https://blcco.linkip.org/live/836_.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Foot.m3u8
 #EXTINF:-1 tvg-id="CanalPlusKids.fr" tvg-name="Canal+ Kids HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Kids_color.png?h=100" group-title="France",Canal+ Kids HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teletoon/live.livx/playlist.m3u8;;https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
+https://blcco.linkip.org/live/848_.m3u8;;http://ar.ycncdn.online/live/110/index.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Kids.m3u8
 #EXTINF:-1 tvg-id="InfosportPlus.fr" tvg-name="INFOSPORT+ HD" tvg-country="FR" tvg-language="fr" group-title="France",INFOSPORT+ HD (Canal+)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/infosport/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ComediePlus.fr" tvg-name="Comédie+ HD" tvg-country="FR" tvg-language="fr" group-title="France",Comédie+ HD (Canal+)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedie/live.livx/playlist.m3u8
+https://lb.oz-tv.store/channel/Infosport.m3u8
 #EXTINF:-1 tvg-id="CanalJ.fr" tvg-name="Canal J HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_J_color.png?h=100" group-title="France",Canal J HD
-http://99.27.51.147:8080/Gulli/index.m3u8
-#EXTINF:-1 tvg-id="CinePlusPremier.fr" tvg-name="Ciné+ OCS HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Premier_color.png?h=100" group-title="France",Ciné+ OCS (Premier) HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ocs/live.livx/playlist.m3u8
+https://lb.oz-tv.store/channel/Canal_J.m3u8
 #EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-name="Ciné+ Frisson HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Frisson_color.png?h=100" group-title="France",Ciné+ Frisson HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_frisson/live.livx/playlist.m3u8
+https://blcco.linkip.org/live/841_.m3u8;;https://lb.oz-tv.store/channel/Cine_+_Frisson.m3u8
 #EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-name="Ciné+ Emotion HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Emotion_color.png?h=100" group-title="France",Ciné+ Émotion HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_emotion/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="CinePlusFamily.fr" tvg-name="Ciné+ Family HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Family_color.png?h=100" group-title="France",Ciné+ Family HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_family/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="CinePlusFestival.fr" tvg-name="Ciné+ Festival HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Club_color.png?h=100" group-title="France",Ciné+ Festival HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_festival/live.livx/playlist.m3u8
+https://lb.oz-tv.store/channel/Cine_+_%C3%89motion.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="Ciné+ Classic HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Classic_color.png?h=100" group-title="France",Ciné+ Classic HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_classic/live.livx/playlist.m3u8
+https://lb.oz-tv.store/channel/Cine_+_Classic.m3u8
 #EXTINF:-1 tvg-id="TV5Monde.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/tv5monde.png" group-title="France",TV5Monde France HD
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_life.png" group-title="Lifestyle",RMC Life HD
@@ -1539,85 +1523,138 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b2
 # ==============================================================================
 
 # ==============================================================================
-# باقة beIN الترفيهية (beIN Entertainment) (19 قناة)
+# باقة الترفيه (Entertainment / beIN Movies & Series) (27 قناة مؤكدة 100% بسيرفرات متعددة)
 # ==============================================================================
-#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fatafeat.png" group-title="beIN Entertainment",Fatafeat HD - فتافيت
+
+# --- قنوات beIN للأفلام والمسلسلات والدراما والطبخ ---
+#EXTINF:-1 tvg-id="beINSeries1.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-series-1-qa.png" group-title="beIN Entertainment",beIN Series 1 HD - بي إن سيريز 1
+dramalive://live_tv_beinseries?server=0;;dramalive://live_tv_beinseries?server=1;;dramalive://live_tv_beinseries?server=2;;http://ar.ycncdn.online/live/081/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSeries2.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-series-2-qa.png" group-title="beIN Entertainment",beIN Series 2 HD - بي إن سيريز 2
+dramalive://live_tv_beinseries2?server=0;;dramalive://live_tv_beinseries2?server=1;;dramalive://live_tv_beinseries2?server=2;;http://ar.ycncdn.online/live/081/index.m3u8
+
+#EXTINF:-1 tvg-id="beINDrama1.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-drama-1-qa.png" group-title="beIN Entertainment",beIN Drama HD - بي إن دراما
+http://ar.ycncdn.online/live/072/index.m3u8;;dramalive://live_tv_beindrama?server=0;;dramalive://live_tv_beindrama?server=1
+
+#EXTINF:-1 tvg-id="beINMovies1.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-movies-1-premiere-qa.png" group-title="beIN Entertainment",beIN Movies 1 Premiere HD - بي إن موفيز 1
+https://blcco.linkip.org/live/1936_.m3u8;;http://ar.ycncdn.online/live/076/index.m3u8;;dramalive://live_tv_beinmoviesfirst?server=0;;dramalive://live_tv_beinmoviesfirst?server=1
+
+#EXTINF:-1 tvg-id="beINMovies2.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-movies-2-action-qa.png" group-title="beIN Entertainment",beIN Movies 2 Action HD - بي إن موفيز 2
+https://blcco.linkip.org/live/1935_.m3u8;;http://ar.ycncdn.online/live/081/index.m3u8;;dramalive://live_tv_beinmovies2?server=0;;dramalive://live_tv_beinmovies2?server=1
+
+#EXTINF:-1 tvg-id="beINMovies3.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-movies-3-drama-qa.png" group-title="beIN Entertainment",beIN Movies 3 Drama HD - بي إن موفيز 3
+https://blcco.linkip.org/live/1932_.m3u8;;dramalive://live_tv_beinmovies3?server=0;;dramalive://live_tv_beinmovies3?server=1
+
+#EXTINF:-1 tvg-id="beINMovies4.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-movies-4-family-qa.png" group-title="beIN Entertainment",beIN Movies 4 Family HD - بي إن موفيز 4
+https://blcco.linkip.org/live/1908_.m3u8;;http://ar.ycncdn.online/live/079/index.m3u8;;dramalive://live_tv_beinmovies4?server=0;;dramalive://live_tv_beinmovies4?server=1
+
+#EXTINF:-1 tvg-id="beINGourmet.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/qatar/bein-gourmet-qa.png" group-title="beIN Entertainment",beIN Gourmet HD - بي إن غورميه
+http://ar.ycncdn.online/live/074/index.m3u8;;dramalive://live_tv_beingourmet?server=0;;dramalive://live_tv_beingourmet?server=1
+
+# --- قنوات الترفيه والوثائقيات والأطفال ---
+#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fatafeat.png" group-title="beIN Entertainment",Fatafeat HD - فتافيت
 dramalive://live_tv_fatafeet?server=0;;dramalive://live_tv_fatafeet?server=1;;dramalive://live_tv_fatafeet?server=2;;dramalive://live_tv_fatafeet?server=3
 
-#EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="beIN Entertainment",Be Junior HD - بي جونيور
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=be_junior
+#EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="beIN Entertainment",Be Junior HD - بي جونيور
+http://ar.ycncdn.online/live/082/index.m3u8;;https://lb.oz-tv.store/channel/Be_Junior.m3u8
 
-#EXTINF:-1 tvg-id="JeemTV.qa" tvg-country="" tvg-language="ar" tvg-logo="jeem_tv.png" group-title="beIN Entertainment",Jeem HD - تلفزيون ج
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=jscc1
+#EXTINF:-1 tvg-id="JeemTV.qa" tvg-country="QA" tvg-language="ar" tvg-logo="jeem_tv.png" group-title="beIN Entertainment",Jeem HD - تلفزيون ج
+https://blcco.linkip.org/live/1903_.m3u8;;https://lb.oz-tv.store/channel/Jeem.m3u8
 
-#EXTINF:-1 tvg-id="Baraem.qa" tvg-country="" tvg-language="ar" tvg-logo="baraem.jpg" group-title="beIN Entertainment",Baraem HD - براعم للأطفال
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=baraem
+#EXTINF:-1 tvg-id="Baraem.qa" tvg-country="QA" tvg-language="ar" tvg-logo="baraem.jpg" group-title="beIN Entertainment",Baraem HD - براعم للأطفال
+https://blcco.linkip.org/live/1917_.m3u8;;https://lb.oz-tv.store/channel/Baraem.m3u8
 
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-country="UK" tvg-language="en" tvg-logo="bbc_earth.png" group-title="beIN Entertainment",BBC Earth ME HD - بي بي سي إيرث
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=bbcearth
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8;;https://mumbai-edge.smartplaytv.in/BBCEarth/index.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-country="" tvg-language="ar" tvg-logo="aljazeera.jpg" group-title="beIN Entertainment",Al Jazeera Channel HD - الجزيرة الإخبارية
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-country="QA" tvg-language="ar" tvg-logo="aljazeera.jpg" group-title="beIN Entertainment",Al Jazeera Channel HD - الجزيرة الإخبارية
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeeraDoc.qa" tvg-country="" tvg-language="ar" tvg-logo="aljazeera_doc.png" group-title="beIN Entertainment",Al Jazeera Documentary HD - الجزيرة الوثائقية
+#EXTINF:-1 tvg-id="AlJazeeraDoc.qa" tvg-country="QA" tvg-language="ar" tvg-logo="aljazeera_doc.png" group-title="beIN Entertainment",Al Jazeera Documentary HD - الجزيرة الوثائقية
 https://live-hls-web-ajd.getaj.net/AJD/index.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeeraEng.qa" tvg-country="" tvg-language="en" tvg-logo="aljazeera_eng.png" group-title="beIN Entertainment",Al Jazeera English HD - الجزيرة الإنجليزية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aljazeera_en
+#EXTINF:-1 tvg-id="AlJazeeraEng.qa" tvg-country="QA" tvg-language="en" tvg-logo="aljazeera_eng.png" group-title="beIN Entertainment",Al Jazeera English HD - الجزيرة الإنجليزية
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
 
 #EXTINF:-1 tvg-id="Bloomberg.us" tvg-country="US" tvg-language="en" tvg-logo="bloomberg.png" group-title="beIN Entertainment",Bloomberg TV HD - بلومبيرغ
 https://bloomberg.com/media-manifest/streams/us.m3u8
 
 #EXTINF:-1 tvg-id="Cartoonito.us" tvg-country="US" tvg-language="ar" tvg-logo="cartoonito.png" group-title="beIN Entertainment",Cartoonito HD - كارتونيتو
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cartoonito
+https://blcco.linkip.org/live/1912_.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetwork.us" tvg-country="US" tvg-language="en" tvg-logo="food_network.png" group-title="beIN Entertainment",Food Network HD - فود نيتورك
 http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CartoonNetworkAr.ae" tvg-country="AE" tvg-language="ar" tvg-logo="cartoon_network.png" group-title="beIN Entertainment",Cartoon Network Arabic HD - كرتون نتورك بالعربية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cartoon_network
+https://blcco.linkip.org/live/1913_.m3u8;;http://149.100.11.252:8000/play/a056/index.m3u8;;dramalive://live_tv_cartoonnetwork?server=0
 
 #EXTINF:-1 tvg-id="CartoonNetworkEn.uk" tvg-country="UK" tvg-language="en" tvg-logo="cartoon_network.png" group-title="beIN Entertainment",Cartoon Network English HD - كرتون نتورك الإنجليزية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cartoon_network_en
+https://blcco.linkip.org/live/1863_.m3u8;;https://blcco.linkip.org/live/314_.m3u8
 
 #EXTINF:-1 tvg-id="HGTV.us" tvg-country="US" tvg-language="en" tvg-logo="hgtv.png" group-title="beIN Entertainment",HGTV HD - إتش جي تي في
 http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-country="US" tvg-language="en" tvg-logo="cnn.jpg" group-title="beIN Entertainment",CNN International HD - سي إن إن الدولية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cnn
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryME.us" tvg-country="US" tvg-language="en" tvg-logo="discovery.png" group-title="beIN Entertainment",Discovery Channel Middle East HD - ديسكفري
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="StarAction.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/starzplay.png" group-title="beIN Entertainment",Star Action HD - ستار أكشن
-http://185.9.2.18/chid_378/index.m3u8
+http://185.9.2.18/chid_378/index.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:1080
 
 #EXTINF:-1 tvg-id="StarWorld.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/starzplay.png" group-title="beIN Entertainment",Star World HD - ستار وورلد
-http://185.9.2.18/chid_377/index.m3u8
+http://185.9.2.18/chid_377/index.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8?aws.manifestfilter=video_height:1080
 
 #EXTINF:-1 tvg-id="TravelChannel.us" tvg-country="US" tvg-language="en" tvg-logo="travel_channel.png" group-title="beIN Entertainment",Travel Channel Europe HD - ترافل تشانيل
 https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
-
 
 # ==============================================================================
 # Bouquet: 11_kids.m3u
 # ==============================================================================
 
 # ==============================================================================
-# باقة الأطفال والرسوم المتحركة (Kids & Animation - AR/FR/EN) (142 قناة مؤكدة ومجربة 100%)
+# باقة الأطفال والرسوم المتحركة (Kids & Animation - AR/FR/EN) (151 قناة مؤكدة ومجربة 100%)
 # ==============================================================================
 
-#EXTINF:-1 tvg-id="Spacetoon.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/spacetoon-ae.png" group-title="Kids",SpaceToon HD - قناة سبيس تون (شباب المستقبل)
-https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-3-ae.png" group-title="Kids",MBC 3 HD - إم بي سي 3 للأطفال
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live-orng.shahid.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.lg.mncdn.com/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3/946fc698e47c30df2193962ca541d868/index.mpd
 
-#EXTINF:-1 tvg-id="AmouYazid.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amou_yazid.png" group-title="Kids",Amou Yazid HD - قناة عمو يزيد للأطفال
-http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="Baraem.qa" tvg-country="QA" tvg-language="ar" tvg-logo="baraem.jpg" group-title="Kids",Baraem HD - قناة براعم للأطفال
+https://blcco.linkip.org/live/1917_.m3u8;;https://lb.oz-tv.store/channel/Baraem.m3u8
+
+#EXTINF:-1 tvg-id="JeemTV.qa" tvg-country="QA" tvg-language="ar" tvg-logo="jeem_tv.png" group-title="Kids",Jeem TV HD - تلفزيون ج للأطفال
+https://blcco.linkip.org/live/1903_.m3u8;;https://lb.oz-tv.store/channel/Jeem.m3u8
+
+#EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="Kids",beIN Junior HD - بي جونيور للأطفال
+http://ar.ycncdn.online/live/082/index.m3u8;;https://lb.oz-tv.store/channel/Be_Junior.m3u8
+
+#EXTINF:-1 tvg-id="Spacetoon.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/spacetoon-ae.png" group-title="Kids",SpaceToon HD - قناة سبيس تون (شباب المستقبل)
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8;;dramalive://live_tv_new_auto_4fb7c8c61ae0166d4a993a007753a84e?server=0
 
 #EXTINF:-1 tvg-id="CartoonNetworkArabic.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/cartoon-network-arabic-ae.png" group-title="Kids",Cartoon Network Arabic HD - كرتون نتورك بالعربية
-http://149.100.11.252:8000/play/a056/index.m3u8
+https://blcco.linkip.org/live/1913_.m3u8;;http://149.100.11.252:8000/play/a056/index.m3u8;;dramalive://live_tv_cartoonnetwork?server=0
+
+#EXTINF:-1 tvg-id="Cartoonito.ar" tvg-country="AE" tvg-language="ar" tvg-logo="cartoonito.png" group-title="Kids",Cartoonito Arabic HD - كارتونيتو بالعربية
+https://blcco.linkip.org/live/1912_.m3u8
 
 #EXTINF:-1 tvg-id="NickelodeonArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/nickelodeon-arabia-ae.png" group-title="Kids",Nickelodeon Arabia HD - نيكلوديون العربية
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+
+#EXTINF:-1 tvg-id="NickJrArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nick-jr-us.png" group-title="Kids",Nick Jr Arabia HD - نيك جونيور بالعربية
+https://blcco.linkip.org/live/1842_.m3u8;;https://blcco.linkip.org/live/585_.m3u8
+
+#EXTINF:-1 tvg-id="Wanasah.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/wanasah-ae.png" group-title="Kids",Wanasah HD - قناة وناسة للأطفال
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
+
+#EXTINF:-1 tvg-id="RoyaKids.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Roya Kids HD - رؤيا أطفال
+https://fast.kwikmotion.com/roya/kids/playlist.m3u8;;dramalive://live_tv_panel_12ecbc4842944710469fc4ce4f121223?server=0
+
+#EXTINF:-1 tvg-id="MarayaKids.ae" tvg-country="AE" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Maraya Kids HD - مرايا أطفال
+dramalive://live_tv_panel_4636e33dccebc110ca838b2702ff7f7d?server=0
+
+#EXTINF:-1 tvg-id="AmouYazid.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amou_yazid.png" group-title="Kids",Amou Yazid HD - قناة عمو يزيد للأطفال
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AtfalMawaheb.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/8QG9vJ6.png" group-title="Kids",Atfal & Mawaheb HD - قناة أطفال ومواهب الفضائية
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
@@ -2107,36 +2144,27 @@ http://185.9.2.18/chid_327/index.m3u8
 # باقة قنوات Box Premium & FilmBox & StarzPlay (30 قناة مؤكدة 100%)
 # ==============================================================================
 
-# --- مجموعة Box Premium (BoxOffice) 1..10 ---
+# --- مجموعة Box Premium (BoxOffice) الأصلية 1..7 ---
 #EXTINF:-1 tvg-id="BoxPremium1.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 1 HD - بوكس بريميوم 1
-https://shd-amg-fast.edgenextcdn.net/tx006/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
+https://blc2cr.linkip.org/live/90036_.m3u8?play=;;https://blc2cr.linkip.org/live/90036_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium2.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 2 HD - بوكس بريميوم 2
-https://shd-amg-fast.edgenextcdn.net/tx007/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8
+https://blc2cr.linkip.org/live/90037_.m3u8?play=;;https://blc2cr.linkip.org/live/90037_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium3.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 3 HD - بوكس بريميوم 3
-https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+https://blc2cr.linkip.org/live/90038_.m3u8?play=;;https://blc2cr.linkip.org/live/90038_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium4.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 4 HD - بوكس بريميوم 4
-https://shd-amg-fast.edgenextcdn.net/tx009/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8
+https://blc2cr.linkip.org/live/90039_.m3u8?play=;;https://blc2cr.linkip.org/live/90039_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium5.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 5 HD - بوكس بريميوم 5
-https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
+https://blc2cr.linkip.org/live/90116_.m3u8?play=;;https://blc2cr.linkip.org/live/90116_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium6.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 6 HD - بوكس بريميوم 6
-https://shd-amg-fast.edgenextcdn.net/tx013/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx018/playlist.m3u8?aws.manifestfilter=video_height:1080
+https://blc2cr.linkip.org/live/90117_.m3u8?play=;;https://blc2cr.linkip.org/live/90117_.m3u8
 
 #EXTINF:-1 tvg-id="BoxPremium7.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 7 HD - بوكس بريميوم 7
-https://shd-amg-fast.edgenextcdn.net/tx014/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8?aws.manifestfilter=video_height:1080
-
-#EXTINF:-1 tvg-id="BoxPremium8.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 8 HD - بوكس بريميوم 8
-https://shd-amg-fast.edgenextcdn.net/tx015/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx020/playlist.m3u8?aws.manifestfilter=video_height:1080
-
-#EXTINF:-1 tvg-id="BoxPremium9.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 9 HD - بوكس بريميوم 9
-https://shd-amg-fast.edgenextcdn.net/tx016/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
-
-#EXTINF:-1 tvg-id="BoxPremium10.bo" tvg-country="AE" tvg-language="en" tvg-logo="annes_boxoffice.png" group-title="Box Premium",Box Premium 10 HD - بوكس بريميوم 10
-https://shd-amg-fast.edgenextcdn.net/tx017/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:1080
+https://blc2cr.linkip.org/live/90118_.m3u8?play=;;https://blc2cr.linkip.org/live/90118_.m3u8
 
 # --- قنوات FilmBox & Box Office ---
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" tvg-country="NL" tvg-language="en" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="Box Premium",FilmBox Premium HD
@@ -2284,35 +2312,50 @@ https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
 # ==============================================================================
 
 # ==============================================================================
-# باقة القنوات المغربية (Morocco Bouquet - MA) (14 قناة مؤكدة ومجربة 100%)
+# باقة القنوات المغربية (Morocco Bouquet - MA) (18 قناة مؤكدة 100% بسيرفرات بديلة)
 # ==============================================================================
 
-#EXTINF:-1 tvg-id="AlAoula.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alaoula.jpg" group-title="General",Al Aoula Maroc - الأولى المغربية
-https://ma.tooncd.workers.dev/aloula.m3u8
+#EXTINF:-1 tvg-id="AlAoula.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alaoula.jpg" group-title="General",Al Aoula Maroc HD - الأولى المغربية
+https://ma.tooncd.workers.dev/aloula.m3u8;;https://stream-lb.livemediama.com/aloula/hls/master.m3u8;;https://stream-lb.livemediama.com/alaoula/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="2M.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/2m_ma_tv.jpg" group-title="General",2M Monde HD - القناة الثانية دوزيم
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8;;https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8;;http://185.9.2.18/chid_218/index.m3u8
-
-#EXTINF:-1 tvg-id="2MMonde.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/2m_ma_tv.jpg" group-title="General",2M Monde +1 HD - دوزيم +1
-https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8;;https://stream-lb.livemediama.com/2m-tnt/hls/master.m3u8;;https://stream-lb.livemediama.com/2m/hls/master.m3u8;;dramalive://live_tv_marrocow2?server=0;;http://185.9.2.18/chid_218/index.m3u8
 
 #EXTINF:-1 tvg-id="Arryadia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/arryadia.jpg" group-title="Sports",Arryadia HD - الرياضية المغربية
-https://ma.tooncd.workers.dev/arryadia.m3u8;;http://149.100.11.252:8000/play/a065/index.m3u8
+https://ma.tooncd.workers.dev/arryadia.m3u8;;https://stream-lb.livemediama.com/arryadia/hls/master.m3u8;;http://149.100.11.252:8000/play/a065/index.m3u8
 
-#EXTINF:-1 tvg-id="Athaqafia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/attakafiya.jpg" group-title="Education",Arrabiaa Athaqafia - الرابعة الثقافية
-https://ma.tooncd.workers.dev/athaqafia.m3u8
+#EXTINF:-1 tvg-id="ArryadiaTNT.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/arryadia.jpg" group-title="Sports",Arryadia TNT HD - الرياضية الأرضية
+https://stream-lb.livemediama.com/arryadia-tnt/hls/master.m3u8;;https://stream-lb.livemediama.com/arryadia-hd-01/hls/master.m3u8;;https://stream-lb.livemediama.com/arryadia-hd-02/hls/master.m3u8;;https://stream-lb.livemediama.com/arryadia-hd-03/hls/master.m3u8
 
-#EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/almaghribia.jpg" group-title="General",Al Maghribia - القناة المغربية
-https://ma.tooncd.workers.dev/almaghribia.m3u8
+#EXTINF:-1 tvg-id="Athaqafia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/attakafiya.jpg" group-title="Education",Arrabiaa Athaqafia HD - الرابعة الثقافية
+https://ma.tooncd.workers.dev/athaqafia.m3u8;;https://stream-lb.livemediama.com/athaqafia/hls/master.m3u8
 
-#EXTINF:-1 tvg-id="Assadissa.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/assadissa.jpg" group-title="Religious",Assadissa - السادسة للقرآن الكريم
-https://ma.tooncd.workers.dev/assadissa.m3u8
+#EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/almaghribia.jpg" group-title="General",Al Maghribia HD - القناة المغربية
+https://ma.tooncd.workers.dev/almaghribia.m3u8;;https://stream-lb.livemediama.com/almaghribia/hls/master.m3u8
 
-#EXTINF:-1 tvg-id="Tamazight.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/tamazight.jpg" group-title="General",Tamazight 8 - الثامنة الأمازيغية
+#EXTINF:-1 tvg-id="Assadissa.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/assadissa.jpg" group-title="Religious",Assadissa HD - السادسة للقرآن الكريم
+https://ma.tooncd.workers.dev/assadissa.m3u8;;https://stream-lb.livemediama.com/assadissa/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="AflamTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/morocco/aflam-tv-ma.png" group-title="Movies",Aflam TV HD - السابعة أفلام المغربية
+https://stream-lb.livemediama.com/aflam/hls/master.m3u8;;dramalive://live_tv_new_auto_11a25926ce15c1941695ef40426ff39d?server=0
+
+#EXTINF:-1 tvg-id="MBC5.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc5.jpg" group-title="General",MBC 5 HD - إم بي سي 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8;;https://shd-gcp-live-orng.shahid.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8;;https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+
+#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/morocco/tele-maroc-ma.png" group-title="General",Télé Maroc HD - تيلي ماروك
+https://stream-lb.livemediama.com/telemaroc/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="ChadaTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://i.imgur.com/8C0R0gX.png" group-title="Music",Chada TV HD - شدى تي في
+https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8;;https://stream-lb.livemediama.com/chadatv/hls/master.m3u8;;https://stream-lb.livemediama.com/chada-tv/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="M24Maroc.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/morocco/m24-maroc-ma.png" group-title="News",M24 Maroc HD - إم 24 المغرب
+https://stream-lb.livemediama.com/m24maroc/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="Tamazight.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/tamazight.jpg" group-title="General",Tamazight 8 HD - الثامنة الأمازيغية
 https://ma.tooncd.workers.dev/tamazight.m3u8
 
-#EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/laayoune.jpg" group-title="General",Laayoune TV - قناة العيون
-https://ma.tooncd.workers.dev/laayoune.m3u8
+#EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/laayoune.jpg" group-title="General",Laâyoune TV HD - قناة العيون
+https://ma.tooncd.workers.dev/laayoune.m3u8;;https://stream-lb.livemediama.com/laayoune/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="Medi1TVArabic.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Medi1TV_Logo.png/512px-Medi1TV_Logo.png" group-title="News",Medi1TV Arabic HD - ميدي 1 تي في العربية
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
@@ -2323,9 +2366,6 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma" tvg-country="MA" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Medi1TV_Logo.png/512px-Medi1TV_Logo.png" group-title="News",Medi1TV Afrique HD - ميدي 1 تي في إفريقيا
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ChadaTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://i.imgur.com/8C0R0gX.png" group-title="Music",Chada TV HD - شدى تي في
-https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
-
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-country="MA" tvg-language="ar" group-title="General",StoryChannel TV HD - ستوري تشانل
 https://136044159.r.cdnsun.net/storychannel.m3u8
 
@@ -2334,76 +2374,106 @@ https://136044159.r.cdnsun.net/storychannel.m3u8
 # ==============================================================================
 
 # ==============================================================================
-# باقة القنوات الإماراتية (UAE) (23 قناة)
+# باقة القنوات الإماراتية (UAE) (33 قناة مؤكدة 100% مع سيرفرات بديلة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="NationalGeographicAbuDhabi.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_abu_dhabi.png" group-title="General",National Geographic Abu Dhabi HD - ناشيونال جيوغرافيك أبوظبي
-https://max11.maxcontentpcios.shop/adashnorm2/kvfoyzkcexpn/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=natgeoad;;dramalive://live_tv_nationaljeo?server=0;;dramalive://live_tv_nationaljeo?server=1;;dramalive://live_tv_nationaljeo?server=2;;dramalive://live_tv_nationaljeo?server=3
+https://max11.maxcontentpcios.shop/adashnorm2/kvfoyzkcexpn/index.html;;dramalive://live_tv_nationaljeo?server=0;;dramalive://live_tv_nationaljeo?server=1;;dramalive://live_tv_nationaljeo?server=2;;dramalive://live_tv_nationaljeo?server=3
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.cz" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nat_geo_wild.png" group-title="General",National Geographic Wild HD - ناشيونال جيوغرافيك البرية
 https://max11.maxwordsdataandroid.shop/nextprem/cnoolgslghuh/index.html;;http://88.212.15.50/live/test_ngw/playlist.m3u8;;dramalive://live_tv_live_tv_natgeowild?server=0;;dramalive://live_tv_live_tv_natgeowild?server=1;;dramalive://live_tv_live_tv_natgeowild?server=2;;dramalive://live_tv_live_tv_natgeowild?server=3
 
-#EXTINF:-1 tvg-id="DubaiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_tv.png" group-title="General",Dubai TV - تلفزيون دبي
-http://185.9.2.18/chid_139/index.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaitv;;dramalive://live_tv_dubaitv?server=0;;dramalive://live_tv_dubaitv?server=1;;dramalive://live_tv_dubaitv?server=2;;dramalive://live_tv_dubaitv?server=3
-
-#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_one.png" group-title="Movies",Dubai One - دبي وان
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaione;;dramalive://live_tv_dubaioneuae?server=0;;dramalive://live_tv_dubaioneuae?server=1;;dramalive://live_tv_dubaioneuae?server=2;;dramalive://live_tv_dubaioneuae?server=3
-
-#EXTINF:-1 tvg-id="SamaDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/sama_dubai.png" group-title="General",Sama Dubai - سما دبي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sama_dubai;;dramalive://live_tv_samadubai?server=0;;dramalive://live_tv_samadubai?server=1;;dramalive://live_tv_samadubai?server=2;;dramalive://live_tv_samadubai?server=3
-
-#EXTINF:-1 tvg-id="DubaiRacing1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_1.png" group-title="Sports",Dubai Racing 1 HD - دبي ريسينغ 1
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing1;;dramalive://live_tv_dubairacing1?server=0;;dramalive://live_tv_dubairacing1?server=1;;dramalive://live_tv_dubairacing1?server=2;;dramalive://live_tv_dubairacing1?server=3
-
-#EXTINF:-1 tvg-id="DubaiRacing2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_2.png" group-title="Sports",Dubai Racing 2 HD - دبي ريسينغ 2
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing2;;dramalive://live_tv_dubairacing2?server=0;;dramalive://live_tv_dubairacing2?server=1;;dramalive://live_tv_dubairacing2?server=2;;dramalive://live_tv_dubairacing2?server=3
-
-#EXTINF:-1 tvg-id="MixAraby.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_araby.png" group-title="General",Mix Araby HD - ميكس بالعربي
-https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8
-
-#EXTINF:-1 tvg-id="MixOne.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_one.png" group-title="General",Mix One HD - ميكس وان
-https://ml-pull-hwc.myco.io/MixONE/hls/index.m3u8
-
-#EXTINF:-1 tvg-id="NoorDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/noor_dubai.jpg" group-title="Religious",Noor Dubai - نور دبي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=noordubai;;dramalive://live_tv_noordubai?server=0;;dramalive://live_tv_noordubai?server=1;;dramalive://live_tv_noordubai?server=2;;dramalive://live_tv_noordubai?server=3
-
-#EXTINF:-1 tvg-id="DubaiZaman.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubaizaman.jpg" group-title="General",Dubai Zaman - دبي زمان
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubaizaman;;dramalive://live_tv_dubaizaman?server=0;;dramalive://live_tv_dubaizaman?server=1;;dramalive://live_tv_dubaizaman?server=2;;dramalive://live_tv_dubaizaman?server=3
-
-#EXTINF:-1 tvg-id="SharjahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="General",Sharjah TV - قناة الشارقة
-https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AlDafrahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/aldafrah_tv.jpg" group-title="General",Al Dafrah TV - قناة الظفرة
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aldafrah_tv;;dramalive://live_tv_uaealdafraaa?server=0;;dramalive://live_tv_uaealdafraaa?server=1;;dramalive://live_tv_uaealdafraaa?server=2;;dramalive://live_tv_uaealdafraaa?server=3
-
-#EXTINF:-1 tvg-id="FujairahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/fujtv.jpg" group-title="General",Fujairah TV - قناة الفجيرة
-https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=fujtv
-
 #EXTINF:-1 tvg-id="AbuDhabiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/abudhabi_tv.jpg" group-title="AE",Abu Dhabi TV HD - قناة أبوظبي
-https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/abudhabi_tv/abudhabi_tv_dash_enc/index.mpd
+dramalive://live_tv_abudaby1?server=0;;dramalive://live_tv_abudaby1?server=1;;dramalive://live_tv_abudaby1?server=2;;dramalive://live_tv_abudaby1?server=3;;https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/abudhabi_tv/abudhabi_tv_dash_enc/index.mpd
 
 #EXTINF:-1 tvg-id="AlEmarat.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/emarat_tv.jpg" group-title="AE",Al Emarat TV HD - قناة الإمارات
-https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/emarat_tv/emarat_tv_dash_enc/index.mpd
+dramalive://live_tv_abudabyuae?server=0;;dramalive://live_tv_abudabyuae?server=1;;dramalive://live_tv_abudabyuae?server=2;;dramalive://live_tv_abudabyuae?server=3;;https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/emarat_tv/emarat_tv_dash_enc/index.mpd
+
+#EXTINF:-1 tvg-id="DubaiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_tv.png" group-title="General",Dubai TV - تلفزيون دبي
+dramalive://live_tv_dubaitv?server=0;;dramalive://live_tv_dubaitv?server=1;;dramalive://live_tv_dubaitv?server=2;;dramalive://live_tv_dubaitv?server=3
+
+#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_one.png" group-title="Movies",Dubai One - دبي وان
+dramalive://live_tv_dubaioneuae?server=0;;dramalive://live_tv_dubaioneuae?server=1;;dramalive://live_tv_dubaioneuae?server=2;;dramalive://live_tv_dubaioneuae?server=3
+
+#EXTINF:-1 tvg-id="SamaDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/sama_dubai.png" group-title="General",Sama Dubai - سما دبي
+dramalive://live_tv_samadubai?server=0;;dramalive://live_tv_samadubai?server=1;;dramalive://live_tv_samadubai?server=2;;dramalive://live_tv_samadubai?server=3
+
+#EXTINF:-1 tvg-id="DubaiZaman.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubaizaman.jpg" group-title="General",Dubai Zaman - دبي زمان
+dramalive://live_tv_dubaizaman?server=0;;dramalive://live_tv_dubaizaman?server=1;;dramalive://live_tv_dubaizaman?server=2;;dramalive://live_tv_dubaizaman?server=3
+
+#EXTINF:-1 tvg-id="NoorDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/noor_dubai.jpg" group-title="Religious",Noor Dubai - نور دبي
+dramalive://live_tv_noordubai?server=0;;dramalive://live_tv_noordubai?server=1;;dramalive://live_tv_noordubai?server=2;;dramalive://live_tv_noordubai?server=3
+
+#EXTINF:-1 tvg-id="AlDafrahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/aldafrah_tv.jpg" group-title="General",Al Dafrah TV - قناة الظفرة
+dramalive://live_tv_uaealdafraaa?server=0;;dramalive://live_tv_uaealdafraaa?server=1;;dramalive://live_tv_uaealdafraaa?server=2;;dramalive://live_tv_uaealdafraaa?server=3
+
+#EXTINF:-1 tvg-id="SharjahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="General",Sharjah TV HD - قناة الشارقة
+https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8;;https://blcco.linkip.org/live/1437_.m3u8;;dramalive://live_tv_uaealsharqa?server=0;;dramalive://live_tv_uaealsharqa?server=1
+
+#EXTINF:-1 tvg-id="Sharjah2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="General",Sharjah 2 HD - الشارقة 2
+https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8;;dramalive://live_tv_uaealsharqa2?server=0;;dramalive://live_tv_uaealsharqa2?server=1
+
+#EXTINF:-1 tvg-id="AlSharqiyaMinKalba.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="General",Al Sharqiya Min Kalba HD - الشرقية من كلباء
+https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8;;dramalive://live_tv_uaealsharqekalb?server=0;;dramalive://live_tv_uaealsharqekalb?server=1
 
 #EXTINF:-1 tvg-id="AjmanTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ajman_tv.jpg" group-title="AE",Ajman TV HD - قناة عجمان
-https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+https://cdn1.logichost.in/ajmantv/live/playlist.m3u8;;dramalive://live_tv_uaeajman?server=0;;dramalive://live_tv_uaeajman?server=1
+
+#EXTINF:-1 tvg-id="MixAraby.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_araby.png" group-title="General",Mix Araby HD - ميكس بالعربي
+https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8;;dramalive://live_tv_uaemixtvarabic?server=0;;dramalive://live_tv_uaemixtvarabic?server=1
+
+#EXTINF:-1 tvg-id="MixOne.eg" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mix_one.png" group-title="General",Mix One HD - ميكس وان
+https://ml-pull-hwc.myco.io/MixONE/hls/index.m3u8;;dramalive://live_tv_uaemixtv?server=0;;dramalive://live_tv_uaemixtv?server=1
 
 #EXTINF:-1 tvg-id="ADSport1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_1.png" group-title="Sports",AD Sport 1 HD - أبوظبي الرياضية 1
-https://zoo12.zoomfrothy.shop/mirsp/cadegyfxpvzr/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport1;;dramalive://live_tv_abudabyspoort1?server=0;;dramalive://live_tv_abudabyspoort1?server=1;;dramalive://live_tv_abudabyspoort1?server=2;;dramalive://live_tv_abudabyspoort1?server=3
+https://blcco.linkip.org/live/1142_.m3u8;;dramalive://live_tv_abudabyspoort1?server=0;;dramalive://live_tv_abudabyspoort1?server=1;;dramalive://live_tv_abudabyspoort1?server=2;;dramalive://live_tv_abudabyspoort1?server=3
 
 #EXTINF:-1 tvg-id="ADSport2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_2.png" group-title="Sports",AD Sport 2 HD - أبوظبي الرياضية 2
-https://zoo12.zoomfrothy.shop/mirsp/ixzpgjwvkrud/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport2;;dramalive://live_tv_abodabyspoort2?server=0;;dramalive://live_tv_abodabyspoort2?server=1;;dramalive://live_tv_abodabyspoort2?server=2;;dramalive://live_tv_abodabyspoort2?server=3
+https://blcco.linkip.org/live/1141_.m3u8;;dramalive://live_tv_abodabyspoort2?server=0;;dramalive://live_tv_abodabyspoort2?server=1;;dramalive://live_tv_abodabyspoort2?server=2;;dramalive://live_tv_abodabyspoort2?server=3
 
 #EXTINF:-1 tvg-id="ADSportPremium1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_premium_1.png" group-title="Sports",AD Sport Premium 1 HD - أبوظبي الرياضية بريميوم 1
-https://zoo12.zoomfrothy.shop/mirsp/cadegyfxpvzr/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport1;;dramalive://live_tv_abudabyspoort1?server=0;;dramalive://live_tv_abudabyspoort1?server=1;;dramalive://live_tv_abudabyspoort1?server=2;;dramalive://live_tv_abudabyspoort1?server=3
+https://blcco.linkip.org/live/1142_.m3u8;;dramalive://live_tv_abudabyspoort1?server=0;;dramalive://live_tv_abudabyspoort1?server=1;;dramalive://live_tv_abudabyspoort1?server=2;;dramalive://live_tv_abudabyspoort1?server=3
 
 #EXTINF:-1 tvg-id="ADSportPremium2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_premium_2.png" group-title="Sports",AD Sport Premium 2 HD - أبوظبي الرياضية بريميوم 2
-https://zoo12.zoomfrothy.shop/mirsp/ixzpgjwvkrud/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport2;;dramalive://live_tv_abodabyspoort2?server=0;;dramalive://live_tv_abodabyspoort2?server=1;;dramalive://live_tv_abodabyspoort2?server=2;;dramalive://live_tv_abodabyspoort2?server=3
+https://blcco.linkip.org/live/1141_.m3u8;;dramalive://live_tv_abodabyspoort2?server=0;;dramalive://live_tv_abodabyspoort2?server=1;;dramalive://live_tv_abodabyspoort2?server=2;;dramalive://live_tv_abodabyspoort2?server=3
 
 #EXTINF:-1 tvg-id="DubaiSports1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_1.png" group-title="Sports",Dubai Sports 1 HD - دبي الرياضية 1
-https://zoo12.zoomcopper.shop/mirsp/jhrjwcodgkhr/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubai_sports;;dramalive://live_tv_dubaispoort1?server=0;;dramalive://live_tv_dubaispoort1?server=1;;dramalive://live_tv_dubaispoort1?server=2;;dramalive://live_tv_dubaispoort1?server=3
+https://blcco.linkip.org/live/1434_.m3u8;;dramalive://live_tv_dubaispoort1?server=0;;dramalive://live_tv_dubaispoort1?server=1;;dramalive://live_tv_dubaispoort1?server=2;;dramalive://live_tv_dubaispoort1?server=3
 
 #EXTINF:-1 tvg-id="DubaiSports2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_2.png" group-title="Sports",Dubai Sports 2 HD - دبي الرياضية 2
-https://zoo12.zoomfrosty.shop/mirsp/cckczbgvnsbq/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubai_sports2;;dramalive://live_tv_dubaispoort2?server=0;;dramalive://live_tv_dubaispoort2?server=1;;dramalive://live_tv_dubaispoort2?server=2;;dramalive://live_tv_dubaispoort2?server=3
+https://blcco.linkip.org/live/1433_.m3u8;;dramalive://live_tv_dubaispoort2?server=0;;dramalive://live_tv_dubaispoort2?server=1;;dramalive://live_tv_dubaispoort2?server=2;;dramalive://live_tv_dubaispoort2?server=3
+
+#EXTINF:-1 tvg-id="DubaiRacing1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_1.png" group-title="Sports",Dubai Racing 1 HD - دبي ريسينغ 1
+https://blcco.linkip.org/live/1430_.m3u8;;dramalive://live_tv_dubairacing1?server=0;;dramalive://live_tv_dubairacing1?server=1;;dramalive://live_tv_dubairacing1?server=2;;dramalive://live_tv_dubairacing1?server=3
+
+#EXTINF:-1 tvg-id="DubaiRacing2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_2.png" group-title="Sports",Dubai Racing 2 HD - دبي ريسينغ 2
+https://blcco.linkip.org/live/1429_.m3u8;;dramalive://live_tv_dubairacing2?server=0;;dramalive://live_tv_dubairacing2?server=1;;dramalive://live_tv_dubairacing2?server=2;;dramalive://live_tv_dubairacing2?server=3
+
+#EXTINF:-1 tvg-id="SharjahSports.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="Sports",Sharjah Sports HD - الشارقة الرياضية
+https://blcco.linkip.org/live/1435_.m3u8;;dramalive://live_tv_uaealsharqasport?server=0;;dramalive://live_tv_uaealsharqasport?server=1;;dramalive://live_tv_uaealsharqasport?server=2
+
+#EXTINF:-1 tvg-id="SharjahSports2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="Sports",Sharjah Sports 2 HD - الشارقة الرياضية 2
+dramalive://live_tv_panel_5dcda1de81d5abbdde11da7d7f1eb17a?server=0;;dramalive://live_tv_panel_5dcda1de81d5abbdde11da7d7f1eb17a?server=1;;dramalive://live_tv_panel_5dcda1de81d5abbdde11da7d7f1eb17a?server=2
+
+#EXTINF:-1 tvg-id="DubaiSports3.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_1.png" group-title="Sports",Dubai Sports 3 HD - دبي الرياضية 3
+dramalive://live_tv_dubaispoort3?server=0;;dramalive://live_tv_dubaispoort3?server=1;;dramalive://live_tv_dubaispoort3?server=2;;dramalive://live_tv_dubaispoort3?server=3
+
+#EXTINF:-1 tvg-id="YasSports.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/yas_sport.jpg" group-title="Sports",YAS Sports HD - قناة ياس الرياضية
+dramalive://live_tv_uaeyas?server=0;;dramalive://live_tv_uaeyas?server=1;;dramalive://live_tv_uaeyas?server=2;;dramalive://live_tv_uaeyas?server=3;;https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/yas_1/yas_1_dash_enc/index.mpd
+
+#EXTINF:-1 tvg-id="BaynounahTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/baynounah-tv-ae.png" group-title="AE",Baynounah TV HD - قناة بينونة
+dramalive://live_tv_albaynouna?server=0;;dramalive://live_tv_albaynouna?server=1;;dramalive://live_tv_albaynouna?server=2;;dramalive://live_tv_albaynouna?server=3
+
+#EXTINF:-1 tvg-id="AlWusta.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/al_shariqah.jpg" group-title="AE",Al Wusta TV HD - الوسطى من الذيد
+dramalive://live_tv_uaealwasta?server=0;;dramalive://live_tv_uaealwasta?server=1;;dramalive://live_tv_uaealwasta?server=2;;dramalive://live_tv_uaealwasta?server=3
+
+#EXTINF:-1 tvg-id="CNBCArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/cnbc-arabia-ae.png" group-title="AE",CNBC Arabiya HD - سي إن بي سي عربية
+https://cnbc-live.akamaized.net/cnbc/master.m3u8;;dramalive://live_tv_cnbcarabya?server=0;;dramalive://live_tv_cnbcarabya?server=1
+
+#EXTINF:-1 tvg-id="SkyNewsArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/sky-news-arabia-ae.png" group-title="AE",Sky News Arabia HD - سكاي نيوز عربية
+https://stream.skynewsarabia.com/ott/ott.m3u8;;https://stream.skynewsarabia.com/hls/sna.m3u8;;dramalive://live_tv_skynewsarabya?server=0
+
+#EXTINF:-1 tvg-id="AlMashhad.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/al-mashhad-ae.png" group-title="AE",Al Mashhad HD - قناة المشهد
+dramalive://live_tv_panel_9035a53ffb313357fea6e5d0ae0efdcc?server=0;;dramalive://live_tv_panel_9035a53ffb313357fea6e5d0ae0efdcc?server=1;;dramalive://live_tv_panel_9035a53ffb313357fea6e5d0ae0efdcc?server=2
 
 # ==============================================================================
 # Bouquet: 20_qatar.m3u
@@ -3264,16 +3334,13 @@ https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/
 # 1. قنوات سباقات السيارات والمحركات العربية (Arabic Racing & Motorsports)
 # ------------------------------------------------------------------------------
 #EXTINF:-1 tvg-id="YasSports.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/yas_sport.jpg" group-title="Auto & Moto",Yas Sports HD - قناة ياس الرياضية (سباقات حلبة ياس، فورمولا وراليات)
-https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/yas_1/yas_1_dash_enc/index.mpd
+dramalive://live_tv_uaeyas?server=0;;dramalive://live_tv_uaeyas?server=1;;dramalive://live_tv_uaeyas?server=2;;dramalive://live_tv_uaeyas?server=3;;https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/yas_1/yas_1_dash_enc/index.mpd
 
-#EXTINF:-1 tvg-id="DubaiRacing.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_racing.jpg" group-title="Auto & Moto",Dubai Racing 1 HD - دبي ريسينج 1 (سباقات الخيل وبطولات السرعة والمحركات)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing1
+#EXTINF:-1 tvg-id="DubaiRacing1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_1.png" group-title="Auto & Moto",Dubai Racing 1 HD - دبي ريسينج 1 (سباقات الخيل وبطولات السرعة والمحركات)
+https://blcco.linkip.org/live/1430_.m3u8;;dramalive://live_tv_dubairacing1?server=0;;dramalive://live_tv_dubairacing1?server=1;;dramalive://live_tv_dubairacing1?server=2;;dramalive://live_tv_dubairacing1?server=3
 
-#EXTINF:-1 tvg-id="DubaiRacing2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_racing.jpg" group-title="Auto & Moto",Dubai Racing 2 HD - دبي ريسينج 2 (تغطيات حية لسباقات السيارات والقدرة)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing2
-
-#EXTINF:-1 tvg-id="DubaiRacing3.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_racing.jpg" group-title="Auto & Moto",Dubai Racing 3 HD - دبي ريسينج 3 (الأحداث الرياضية وسباقات التحدي)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing3
+#EXTINF:-1 tvg-id="DubaiRacing2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_racing_2.png" group-title="Auto & Moto",Dubai Racing 2 HD - دبي ريسينج 2 (تغطيات حية لسباقات السيارات والقدرة)
+https://blcco.linkip.org/live/1429_.m3u8;;dramalive://live_tv_dubairacing2?server=0;;dramalive://live_tv_dubairacing2?server=1;;dramalive://live_tv_dubairacing2?server=2;;dramalive://live_tv_dubairacing2?server=3
 
 # ------------------------------------------------------------------------------
 # 2. قنوات السيارات والميكانيك الفرنسية (French Auto, Moto & Mécanique)
@@ -7533,70 +7600,88 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f
 # ==============================================================================
 
 # ==============================================================================
-# باقة قنوات KTV للأفلام والكوميديا والدراما (KTV Bouquet) (8 قنوات مؤكدة 100%)
+# باقة قنوات KTV الأصلية (KTV Official Bouquet) (14 قناة حقيقية مؤكدة 100%)
 # ==============================================================================
 
-#EXTINF:-1 tvg-id="KtvAflam.ktv" tvg-country="AE" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Aflam HD - أفلام
-https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8?aws.manifestfilter=video_height:1080
+#EXTINF:-1 tvg-id="KtvAflam.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Aflam HD - أفلام
+https://blc2cr.linkip.org/live/90061_.m3u8?play=;;https://blc2cr.linkip.org/live/90061_.m3u8
 
-#EXTINF:-1 tvg-id="KtvComedy.ktv" tvg-country="SA" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Comedy HD - كوميديا
-https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="KtvComedy.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Comedy HD - كوميديا
+https://blc2cr.linkip.org/live/90062_.m3u8?play=;;https://blc2cr.linkip.org/live/90062_.m3u8
 
 #EXTINF:-1 tvg-id="KtvCinema.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Cinema HD - سينما
-https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+https://blc2cr.linkip.org/live/90063_.m3u8?play=;;https://blc2cr.linkip.org/live/90063_.m3u8
 
-#EXTINF:-1 tvg-id="KtvClassic.ktv" tvg-country="SA" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Classic HD - كلاسيك
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="KtvSom3a.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Som3a HD - سمعة
+https://blc2cr.linkip.org/live/90064_.m3u8?play=;;https://blc2cr.linkip.org/live/90064_.m3u8
 
-#EXTINF:-1 tvg-id="KtvDrama.ktv" tvg-country="SA" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Drama HD - دراما
-https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="KtvClassic.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Classic HD - كلاسيك
+https://blc2cr.linkip.org/live/90065_.m3u8?play=;;https://blc2cr.linkip.org/live/90065_.m3u8
 
-#EXTINF:-1 tvg-id="KtvAction.ktv" tvg-country="AE" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Action HD - أكشن
-https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:1080
+#EXTINF:-1 tvg-id="KtvMasr7yat.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Masr7yat HD - مسرحيات
+https://blc2cr.linkip.org/live/90066_.m3u8?play=;;https://blc2cr.linkip.org/live/90066_.m3u8
 
-#EXTINF:-1 tvg-id="KtvThriller.ktv" tvg-country="AE" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Thriller HD - إثارة
-https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:1080
+#EXTINF:-1 tvg-id="KtvMasr7Masr.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Masr7 Masr HD - مسرح مصر
+https://blc2cr.linkip.org/live/90067_.m3u8?play=;;https://blc2cr.linkip.org/live/90067_.m3u8
 
-#EXTINF:-1 tvg-id="KtvMix.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Mix Movies HD - ميكس أفلام
-https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8;;https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+#EXTINF:-1 tvg-id="KtvKids1.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Kids 1 HD - أطفال 1
+https://blc2cr.linkip.org/live/90068_.m3u8?play=;;https://blc2cr.linkip.org/live/90068_.m3u8
+
+#EXTINF:-1 tvg-id="KtvKids2.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Kids 2 HD - أطفال 2
+https://blc2cr.linkip.org/live/90069_.m3u8?play=;;https://blc2cr.linkip.org/live/90069_.m3u8
+
+#EXTINF:-1 tvg-id="KtvDocumentary.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Documentary HD - وثائقية
+https://blc2cr.linkip.org/live/90070_.m3u8?play=;;https://blc2cr.linkip.org/live/90070_.m3u8
+
+#EXTINF:-1 tvg-id="KtvHindi.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Hindi 1 HD - هندي 1
+https://blc2cr.linkip.org/live/90071_.m3u8?play=;;https://blc2cr.linkip.org/live/90071_.m3u8
+
+#EXTINF:-1 tvg-id="KtvHindi2.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Hindi 2 HD - هندي 2
+https://blc2cr.linkip.org/live/90072_.m3u8?play=;;https://blc2cr.linkip.org/live/90072_.m3u8
+
+#EXTINF:-1 tvg-id="KtvSuperHero.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Super Hero HD - سوبر هيرو
+https://blc2cr.linkip.org/live/90073_.m3u8?play=;;https://blc2cr.linkip.org/live/90073_.m3u8
+
+#EXTINF:-1 tvg-id="KtvThriller.ktv" tvg-country="EG" tvg-language="ar" tvg-logo="annes_ktv.png" group-title="KTV",KTV Thriller HD - إثارة
+https://blc2cr.linkip.org/live/90074_.m3u8?play=;;https://blc2cr.linkip.org/live/90074_.m3u8
 
 # ==============================================================================
 # Bouquet: 54_majestic.m3u
 # ==============================================================================
 
 # ==============================================================================
-# باقة قنوات Majestic السينمائية (Majestic Cinema Bouquet) (10 قنوات مؤكدة 100%)
+# باقة قنوات Majestic الأصلية (Majestic Cinema Official) (10 قنوات حقيقية مؤكدة 100%)
 # ==============================================================================
 
-#EXTINF:-1 tvg-id="MajesticCinema.mj" tvg-country="AE" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Cinema HD - ماجستيك سينما
-https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8?aws.manifestfilter=video_height:1080
+#EXTINF:-1 tvg-id="MajesticCinema.mj" tvg-country="EG" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Cinema HD - ماجستيك سينما
+https://blc2cr.linkip.org/live/90108_.m3u8?play=;;https://blc2cr.linkip.org/live/90108_.m3u8
 
 #EXTINF:-1 tvg-id="MajesticAflam1.mj" tvg-country="EG" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Aflam 1 HD - ماجستيك أفلام 1
-https://shd-amg-fast.edgenextcdn.net/tx003/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+https://blc2cr.linkip.org/live/90109_.m3u8?play=;;https://blc2cr.linkip.org/live/90109_.m3u8
 
 #EXTINF:-1 tvg-id="MajesticAflam2.mj" tvg-country="EG" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Aflam 2 HD - ماجستيك أفلام 2
-https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8
+https://blc2cr.linkip.org/live/90110_.m3u8?play=;;https://blc2cr.linkip.org/live/90110_.m3u8
 
-#EXTINF:-1 tvg-id="MajesticClassic.mj" tvg-country="SA" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Classic HD - ماجستيك كلاسيك
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MajesticClassic.mj" tvg-country="EG" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Classic HD - ماجستيك كلاسيك
+https://blc2cr.linkip.org/live/90111_.m3u8?play=;;https://blc2cr.linkip.org/live/90111_.m3u8
 
-#EXTINF:-1 tvg-id="MajesticZaman.mj" tvg-country="AE" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Zaman HD - ماجستيك زمان
-https://shd-amg-fast.edgenextcdn.net/tx005/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="MajesticZaman.mj" tvg-country="EG" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Zaman HD - ماجستيك زمان
+https://blc2cr.linkip.org/live/90112_.m3u8?play=;;https://blc2cr.linkip.org/live/90112_.m3u8
 
-#EXTINF:-1 tvg-id="MajesticAction.mj" tvg-country="US" tvg-language="en" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Action HD - ماجستيك أكشن
-https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8
+#EXTINF:-1 tvg-id="MajesticMasrah.mj" tvg-country="EG" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Masrah HD - ماجستيك مسرح
+https://blc2cr.linkip.org/live/90113_.m3u8?play=;;https://blc2cr.linkip.org/live/90113_.m3u8
 
-#EXTINF:-1 tvg-id="MajesticHorror.mj" tvg-country="US" tvg-language="en" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Horror HD - ماجستيك رعب
-https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8;;https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
+#EXTINF:-1 tvg-id="MajesticHindi.mj" tvg-country="EG" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Hindi HD - ماجستيك هندي
+https://blc2cr.linkip.org/live/90114_.m3u8?play=;;https://blc2cr.linkip.org/live/90114_.m3u8
 
-#EXTINF:-1 tvg-id="MajesticComedy.mj" tvg-country="SA" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Comedy HD - ماجستيك كوميديا
-https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="MajesticAction.mj" tvg-country="EG" tvg-language="en" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Action HD - ماجستيك أكشن
+https://blc2cr.linkip.org/live/90120_.m3u8?play=;;https://blc2cr.linkip.org/live/90120_.m3u8
 
-#EXTINF:-1 tvg-id="MajesticDrama.mj" tvg-country="SA" tvg-language="ar" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Drama HD - ماجستيك دراما
-https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="MajesticFantasy.mj" tvg-country="EG" tvg-language="en" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Fantasy HD - ماجستيك فانتازيا
+https://blc2cr.linkip.org/live/90121_.m3u8?play=;;https://blc2cr.linkip.org/live/90121_.m3u8
 
-#EXTINF:-1 tvg-id="MajesticBoxOffice.mj" tvg-country="US" tvg-language="en" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Box Office HD - ماجستيك بوكس أوفيس
-https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MajesticCrime.mj" tvg-country="EG" tvg-language="en" tvg-logo="annes_majestic.png" group-title="Majestic",Majestic Crime HD - ماجستيك جريمة وإثارة
+https://blc2cr.linkip.org/live/90122_.m3u8?play=;;https://blc2cr.linkip.org/live/90122_.m3u8
 
 # ==============================================================================
 # Bouquet: 55_shopping.m3u
@@ -7819,29 +7904,122 @@ https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.
 # ==============================================================================
 
 # ==============================================================================
-# باقة الاسترخاء والطبيعة والمدفأة 4K (Relax 4K - Ambient & Slow TV) (19 قناة مؤكدة 100%)
+# باقة الاسترخاء والطبيعة والمدفأة 4K (Relax 4K - Ambient & Slow TV) (46 قناة مؤكدة 100%)
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="StingrayNaturescape.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Relax 4K",Stingray Naturescape HD - طبيعة وشلالات وموسيقى هادئة
-https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CAAJ3400003T7;;https://jmp2.uk/rok-d12329eda6e3dcc1f42ce2a350a4623d.m3u8;;https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8;;https://jmp2.uk/plu-610a9ebe8c2ac2000734776e.m3u8
 
 #EXTINF:-1 tvg-id="StingrayHolidayscapes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png" group-title="Relax 4K",Stingray Holidayscapes HD - مدفأة مشتعلة وثلوج شتوية
-https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
+https://d10cyxntpn0bwm.cloudfront.net/master.m3u8;;https://jmp2.uk/plu-66ff1d5a565d3a000892bdcd.m3u8;;https://jmp2.uk/plu-6728c70fc7626f0008b27f52.m3u8
 
 #EXTINF:-1 tvg-id="StingrayCityscapes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s" group-title="Relax 4K",Stingray Cityscapes HD - تجوال ومناظر مدن عالمية
-https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
+https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8;;https://jmp2.uk/plu-6a74c028c1842722eafad356.m3u8;;https://jmp2.uk/rok-73991aa61267bcc005a855c7b6303afc.m3u8
 
 #EXTINF:-1 tvg-id="StingrayCozyCafe.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s" group-title="Relax 4K",Stingray Cozy Cafe HD - أجواء مقهى دافئ وموسيقى هادئة
-https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
+https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8;;https://jmp2.uk/rok-f8f717f72440fb688192f83faa71a8ab.m3u8
 
 #EXTINF:-1 tvg-id="ZenLIFE.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" group-title="Relax 4K",ZenLIFE by Stingray HD - استرخاء وتأمل 24/7
-https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
+https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CA600002VE;;https://jmp2.uk/plu-696998dfa2b623e8b20125a3.m3u8;;https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
+
+#EXTINF:-1 tvg-id="StingrayTheSpa.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200032N6_20250630T232956SQUARE.png" group-title="Relax 4K",Stingray The Spa HD - موسيقى سبا وهدوء واسترخاء
+https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CABD1200032N6;;https://jmp2.uk/stvp-USBD3500013DG
+
+#EXTINF:-1 tvg-id="FireplaceVibes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB260002016_20260421T140519SQUARE.png" group-title="Relax 4K",Fireplace Vibes HD - مدفأة حطب مشتعلة بدفء وهدوء
+https://jmp2.uk/stvp-GB2200001N2;;https://jmp2.uk/stvp-USBA3800004EL;;https://jmp2.uk/stvp-DE22000012Y;;https://jmp2.uk/stvp-CH220000164;;https://jmp2.uk/stvp-AT22000019A
+
+#EXTINF:-1 tvg-id="Fireplace4K.kr" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png" group-title="Relax 4K",Fireplace 4K UHD - مدفأة بدقة 4K للنوم والاسترخاء
+https://jmp2.uk/stvp-KRBD44000025L;;https://jmp2.uk/plu-5bd8282253ed2c6334ea10fa.m3u8;;https://jmp2.uk/plu-5be1c0d81843b56328bc3fba.m3u8
+
+#EXTINF:-1 tvg-id="CracklingFireplace.us" tvg-country="INT" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/5bf48085851dd5632e2f7b4d/colorLogoPNG.png" group-title="Relax 4K",Crackling Fireplace HD - أصوات طقطقة الحطب والنار
+https://jmp2.uk/plu-5bf48085851dd5632e2f7b4d.m3u8;;https://jmp2.uk/plu-63565d76232dd10007bba40c.m3u8;;https://jmp2.uk/plu-612ce23f51cce000078eeed5.m3u8
+
+#EXTINF:-1 tvg-id="FestiveFireplace.us" tvg-country="INT" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/614501c653ceee000772b0ca/colorLogoPNG.png" group-title="Relax 4K",Festive Fireplace HD - أجواء مدفأة شتوية دافئة
+https://jmp2.uk/plu-614501c653ceee000772b0ca.m3u8;;https://jmp2.uk/plu-63565e744d02930007bf2818.m3u8;;https://jmp2.uk/plu-6b041907bc7fd34dead49c4e.m3u8
+
+#EXTINF:-1 tvg-id="LuxeFireplaceVibes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000043R_20260421T140357SQUARE.png" group-title="Relax 4K",Luxe Fireplace Vibes HD - مدفأة فاخرة وأجواء راقية
+https://jmp2.uk/stvp-CA29000043R;;https://jmp2.uk/stvp-ES2200001SF
+
+#EXTINF:-1 tvg-id="OceanVibes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA7000015K_20260727T081657SQUARE.png" group-title="Relax 4K",Ocean Vibes HD - أمواج المحيط والشواطئ الهادئة
+https://jmp2.uk/stvp-CA7000015K;;https://jmp2.uk/stvp-GB180001295;;https://jmp2.uk/stvp-US700012OU;;https://jmp2.uk/stvp-DE1800011L9;;https://jmp2.uk/stvp-AT2000008Q7
+
+#EXTINF:-1 tvg-id="RainyDayVibes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400015BB_20260421T140320SQUARE.png" group-title="Relax 4K",Rainy Day Vibes HD - صوت المطر والغيوم للنوم والتركيز
+https://jmp2.uk/stvp-CA1400015BB;;https://jmp2.uk/stvp-GB1800010BQ;;https://jmp2.uk/stvp-DE1800009MU;;https://jmp2.uk/stvp-AT20000098I;;https://jmp2.uk/stvp-ES1800006ZS
+
+#EXTINF:-1 tvg-id="StormVibes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA14000193D_20260421T140328SQUARE.png" group-title="Relax 4K",Storm Vibes HD - عواصف رعدية وأمطار غزيرة للنوم العميق
+https://jmp2.uk/stvp-CA14000193D;;https://jmp2.uk/stvp-GB1900005OD;;https://jmp2.uk/stvp-DE1900003LE;;https://jmp2.uk/stvp-AT2000010RT;;https://jmp2.uk/stvp-ES1900003JT
+
+#EXTINF:-1 tvg-id="CozyVibes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900005KG_20260421T140401SQUARE.png" group-title="Relax 4K",Cozy Vibes HD - أجواء منزلية دافئة ومريحة
+https://jmp2.uk/stvp-CA2900005KG;;https://jmp2.uk/stvp-GB1900004ZY;;https://jmp2.uk/stvp-DE19000024P;;https://jmp2.uk/stvp-AT2000006OM;;https://jmp2.uk/stvp-ES190000224
+
+#EXTINF:-1 tvg-id="BeachBonfireVibes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400020K2_20260421T140333SQUARE.png" group-title="Relax 4K",Beach Bonfire Vibes HD - نار مخيم على شاطئ البحر ليلاً
+https://jmp2.uk/stvp-CA1400020K2;;https://jmp2.uk/stvp-CA1500003ZR
+
+#EXTINF:-1 tvg-id="CampfireVibes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1500003ZR_20260421T140337SQUARE.png" group-title="Relax 4K",Campfire Vibes HD - نار مخيم وسط الغابة وأصوات الطبيعة
+https://jmp2.uk/stvp-CA1500003ZR;;https://jmp2.uk/stvp-CA1400020K2
+
+#EXTINF:-1 tvg-id="EssentialCalm.kr" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4200001YT_20261117T052514SQUARE.png" group-title="Relax 4K",essential; calm HD - موسيقى هادئة وتركيز ودراسة
+https://jmp2.uk/stvp-KR4200001YT
+
+#EXTINF:-1 tvg-id="DeluxeLounge.de" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500413A_20260915T034813SQUARE.png" group-title="Relax 4K",Deluxe Lounge HD - موسيقى لاونج ومناظر استرخاء عالمية
+https://jmp2.uk/stvp-ATAJ0500413A;;https://jmp2.uk/stvp-CHAJ0500413A;;https://jmp2.uk/stvp-DEAH3904006A;;https://jmp2.uk/stvp-ESBA1500001C4;;https://jmp2.uk/stvp-ITBA1500001R6
+
+#EXTINF:-1 tvg-id="XITEJustChill.us" tvg-country="INT" tvg-language="en" tvg-logo="https://provider-static.plex.tv/epg/cms/production/927dd614-017d-49dd-9eb9-0ed79d09084e/xitejustchill_logo_light_-_Arlette_FiranRDX.png" group-title="Relax 4K",XITE Just Chill HD - موسيقى تشيل أوت وهدوء
+https://jmp2.uk/stvp-CABB2600004RZ;;https://jmp2.uk/stvp-USBB2300003JZ
+
+#EXTINF:-1 tvg-id="StingrayEasyListening.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Relax 4K",Stingray Easy Listening HD - موسيقى ناعمة وهادئة 24/7
+https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CABD1200030YP;;https://jmp2.uk/stvp-USBD3500011J3
+
+#EXTINF:-1 tvg-id="StingraySmoothJazz.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="Relax 4K",Stingray Smooth Jazz HD - جاز ناعم وهادئ للاسترخاء
+https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CABD1200031NL;;https://jmp2.uk/stvp-USBD35000128A
+
+#EXTINF:-1 tvg-id="StingrayDjazz.ca" tvg-country="INT" tvg-language="en" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/Dutch/stingray_djazz.jpg" group-title="Relax 4K",Stingray Djazz HD - حفلات وموسيقى جاز راقية
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CA400002ZK;;https://jmp2.uk/stvp-USBD3500025GS;;https://jmp2.uk/plu-696689d13b9ce349c9be3a18.m3u8
+
+#EXTINF:-1 tvg-id="StingrayClassica.ca" tvg-country="INT" tvg-language="en" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/French/stingray_classica.jpg" group-title="Relax 4K",Stingray Classica HD - موسيقى كلاسيكية وبيانو وأوركسترا
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CA400005W4;;https://stream.ads.ottera.tv/playlist.m3u8?network_id=3038;;https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8
+
+#EXTINF:-1 tvg-id="SpaceLive.gb" tvg-country="INT" tvg-language="en" tvg-logo="https://static.frequency.com/studio/itv/channels/1224-400x200.png" group-title="Relax 4K",Space Live 4K - بث حي للأرض من الفضاء بموسيقى هادئة
+https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8;;https://jmp2.uk/stvp-GB3800007C5;;https://jmp2.uk/stvp-FR70000695;;https://jmp2.uk/stvp-DE8000012L;;https://jmp2.uk/stvp-ES7000088K
+
+#EXTINF:-1 tvg-id="PlutoTVSpace.us" tvg-country="INT" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/5dbc2f98777f2e0009934ae7/colorLogoPNG.png" group-title="Relax 4K",Pluto TV Space HD - رحلات الفضاء والكواكب الهادئة
+https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8;;https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8;;https://jmp2.uk/plu-61b86c6ef30f5d0007e4c6d1.m3u8
+
+#EXTINF:-1 tvg-id="NatureTime.fr" tvg-country="INT" tvg-language="en" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/Spanish/nature_time.jpg" group-title="Relax 4K",NatureTime HD - طبيعة هادئة وأصوات الشلالات
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8;;https://jmp2.uk/stvp-FRBB4900002D4;;https://jmp2.uk/stvp-CHBC80000437;;https://jmp2.uk/plu-60dd6b1da79e4d0007309455.m3u8;;https://jmp2.uk/plu-61fc0df14159c40007250432.m3u8
+
+#EXTINF:-1 tvg-id="LoveNature4K.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20260421T142045SQUARE.png" group-title="Relax 4K",Love Nature 4K/HD - عجائب الطبيعة بدقة فائقة
+https://jmp2.uk/stvp-USBA3400003IP;;http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8;;https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8;;https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8;;https://jmp2.uk/rok-479fe0d11f3f5132a3f36b617547da3b.m3u8
+
+#EXTINF:-1 tvg-id="WildEarth.za" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="Relax 4K",WildEarth HD - سفاري وطبيعة برية حية 24/7
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8;;https://mumbai-edge.smartplaytv.in/wildearth/index.m3u8;;https://jmp2.uk/stvp-US3800007CR;;https://jmp2.uk/rok-7b9a45d26315568a98a2b136972bde8d.m3u8
+
+#EXTINF:-1 tvg-id="BBCEarth.gb" tvg-country="INT" tvg-language="en" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/Burmese/bbc_earth_middle_east.jpg" group-title="Relax 4K",BBC Earth HD - كوكب الأرض والطبيعة الخلابة
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8;;https://mumbai-edge.smartplaytv.in/BBCEarth/index.m3u8;;https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8;;https://jmp2.uk/plu-6a9a89f6ff94431f8bb895d4.m3u8
+
+#EXTINF:-1 tvg-id="PBSNature.us" tvg-country="INT" tvg-language="en" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/English/pbs_nature.jpg" group-title="Relax 4K",PBS Nature HD - روائع الحياة البرية والطبيعة
+https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8;;https://jmp2.uk/plu-640a64bd73e013000893d4e0.m3u8
+
+#EXTINF:-1 tvg-id="AdventureEarth.gb" tvg-country="INT" tvg-language="en" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/English/adventure_earth.jpg" group-title="Relax 4K",Adventure Earth HD - استكشاف الطبيعة والمغامرات الهادئة
+https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8;;https://jmp2.uk/stvp-GBBC900015D3
+
+#EXTINF:-1 tvg-id="EvolutionEarth.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://provider-static.plex.tv/epg/cms/production/31571b22-1399-4d51-b979-a4600bb449ed/Evolution_Earth_WHITE_Logo_RDX.png" group-title="Relax 4K",Evolution Earth HD - مشاهد مذهلة من كوكب الأرض
+https://jmp2.uk/stvp-CA900003IF
+
+#EXTINF:-1 tvg-id="PlacesAndSpaces.us" tvg-country="INT" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/66e0b265dd2d690008c5496b/colorLogoPNG_1793200524996.png" group-title="Relax 4K",Places & Spaces HD - أماكن خلابة ومناظر معمارية وطبيعية
+https://jmp2.uk/plu-66e0b265dd2d690008c5496b.m3u8;;https://jmp2.uk/rok-65506c44c9535b3787d255f333e7b1f7.m3u8
+
+#EXTINF:-1 tvg-id="NatureMoments.us" tvg-country="INT" tvg-language="en" tvg-logo="https://provider-static.plex.tv/epg/cms/production/329d0ebe-0fba-4165-b92a-2bf8dfe3d722/Nature_moments_WHT.png" group-title="Relax 4K",Nature Moments HD - لحظات طبيعية هادئة بدون تعليق
+https://jmp2.uk/rok-b182852fa5860ed0017de42c7b9ce05a.m3u8
+
+#EXTINF:-1 tvg-id="PlutoLandscapes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoPNG.png" group-title="Relax 4K",Pluto TV Landscapes by Stingray HD - مناظر طبيعية هادئة
+https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8;;https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8
+
+#EXTINF:-1 tvg-id="MyZenTV.fr" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Relax 4K",MyZen TV HD - الاسترخاء واليوغا والهدوء النفسي
+https://lb.oz-tv.store/channel/MyZen_TV.m3u8
 
 #EXTINF:-1 tvg-id="DroneTV.us" tvg-country="INT" tvg-language="en" tvg-logo="https://i.ibb.co/S71C9RJC/dronetv.webp" group-title="Relax 4K",DroneTV 4K/HD - تحليق جوي فوق الجبال والثلوج والمدن
 https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SpaceLive.gb" tvg-country="INT" tvg-language="en" tvg-logo="https://static.frequency.com/studio/itv/channels/1224-400x200.png" group-title="Relax 4K",Space Live 4K - بث حي للأرض من الفضاء بموسيقى هادئة
-https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ScreenDreams.us" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/AHIo9oz.png" group-title="Relax 4K",Screen Dreams HD - مدفأة، أمطار ونجوم للاسترخاء والنوم
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240
@@ -7861,20 +8039,8 @@ http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="M3UWorld4K.us" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Relax 4K",M3U World 4K - مشاهد طبيعية فائقة الدقة
 https://m3uworld4k.paid4k.workers.dev/index.m3u8
 
-#EXTINF:-1 tvg-id="NatureTime.fr" tvg-country="INT" tvg-language="en" tvg-logo="annes_relax.png" group-title="Relax 4K",NatureTime HD - طبيعة هادئة وأصوات الشلالات
-https://jmp2.uk/stvp-FRBB4900002D4;;https://jmp2.uk/plu-61fc0df14159c40007250432.m3u8
-
-#EXTINF:-1 tvg-id="PlutoLandscapes.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoPNG.png" group-title="Relax 4K",Pluto TV Landscapes by Stingray HD - مناظر طبيعية هادئة
-https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8
-
 #EXTINF:-1 tvg-id="BarazaRelaxing.es" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="Relax 4K",Baraza TV Relaxing HD - طبيعة وموسيقى هادئة
 https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BetterLifeNature.us" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/D8Vuw6I.png" group-title="Relax 4K",Better Life Nature HD - أنهار وغابات بدون تعليق
+#EXTINF:-1 tvg-id="BetterLifeNature.us" tvg-country="INT" tvg-language="en" tvg-logo="annes_relax.png" group-title="Relax 4K",Better Life Nature HD - أنهار وغابات بدون تعليق
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
-
-#EXTINF:-1 tvg-id="MyZenTV.fr" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/fIi8o0C.png" group-title="Relax 4K",MyZen TV HD - الاسترخاء والهدوء النفسي
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="WildEarth.za" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="Relax 4K",WildEarth HD - سفاري وطبيعة برية حية 24/7
-https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
