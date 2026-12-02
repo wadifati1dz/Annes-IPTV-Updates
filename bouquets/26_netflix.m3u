@@ -1,19 +1,19 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة قنوات نتفليكس (Netflix) (5 قنوات)
+# باقة قنوات نتفليكس (Netflix) (5 قنوات مؤكدة ومجربة 100%)
 # ==============================================================================
 #EXTINF:-1 tvg-id="NetflixAction.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF ACTION 1 HD - نتفليكس أكشن
-https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:1080
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8
 
 #EXTINF:-1 tvg-id="NetflixHorror1.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF HORROR 1 HD - نتفليكس رعب 1
-https://dat3.datahostingapisystems.monster/miranorm/vddbtmebwewp/index.html
+https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8;;https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
 
 #EXTINF:-1 tvg-id="NetflixHorror2.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF HORROR 2 HD - نتفليكس رعب 2
-https://dat3.datahostingapisystems.monster/miranorm/pejzyxjkkrea/index.html
+https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8;;https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
 
 #EXTINF:-1 tvg-id="NetflixMovies.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF MOVIES HD - نتفليكس موفيز
-https://dat3.datahostingapisystems.monster/miranorm/kkeiysoopciv/index.html
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
 
 #EXTINF:-1 tvg-id="NetflixThriller.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/netflix.jpg" group-title="Netflix",NF Thriller HD - نتفليكس إثارة
-https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:1080
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:1080;;https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
