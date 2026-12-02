@@ -1,0 +1,304 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات الأرجنتينية (Argentina Bouquet - AR) (100 قناة مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="Canal10Goya.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.ibb.co/cySdXxP/unnamed-5.png" group-title="AR",Canal 10 Goya
+https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
+
+#EXTINF:-1 tvg-id="Canal12VenadoTuerto.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/b93YC0V.jpeg" group-title="AR",Canal 12 Venado Tuerto
+https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal26.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="AR",Canal 26 (Argentina)
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+
+#EXTINF:-1 tvg-id="Canal7Jujuy.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/K0jk8p4.png" group-title="AR",Canal 7 Jujuy
+https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal7Neuquen.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png" group-title="AR",Canal 7 Neuquen
+https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal7Salta.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/CudG6sl.png" group-title="AR",Canal 7 Salta
+https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
+
+#EXTINF:-1 tvg-id="Canal7TV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/iJMH0UK.png" group-title="AR",Canal 7 TV
+https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal79LaCosta.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/HYuSqJy.png" group-title="AR",Canal 79 La Costa
+https://streamconex.com:19360/lacosta/lacosta.m3u8
+
+#EXTINF:-1 tvg-id="Canal79MardelPlata.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/I93ypGY.png" group-title="AR",Canal 79 Mar del Plata
+https://streamconex.com:19360/mardelplata/mardelplata.m3u8
+
+#EXTINF:-1 tvg-id="Canal79Puan.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/HYuSqJy.png" group-title="AR",Canal 79 Puan
+https://streamconex.com:19360/puan/puan.m3u8
+
+#EXTINF:-1 tvg-id="Canal79SantaClaradelMar.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/I93ypGY.png" group-title="AR",Canal 79 Santa Clara del Mar
+https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
+
+#EXTINF:-1 tvg-id="Canal79VillaMaza.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/HYuSqJy.png" group-title="AR",Canal 79 Villa Maza
+https://streamconex.com:19360/villamaza/villamaza.m3u8
+
+#EXTINF:-1 tvg-id="Canal99Miramar.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/PblsZxz.jpeg" group-title="AR",Canal 99 Miramar
+https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
+
+#EXTINF:-1 tvg-id="ElNueve.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="AR",El Nueve
+http://15.204.246.24:8080/elnueveHD/index.m3u8
+
+#EXTINF:-1 tvg-id="NETTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="AR",NET TV
+http://45.226.205.96:48000/play/a09p/index.m3u8
+
+#EXTINF:-1 tvg-id="TelefeSalta.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png" group-title="AR",Telefe Salta
+https://canal11saltatv.unpocodeawita.workers.dev
+
+#EXTINF:-1 tvg-id="TVCanal72.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://tvcanal72.com.ar/wp-content/uploads/2022/08/LOGO-CANAL-72-1-1024x256.png" group-title="AR",TV Canal 72
+https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVPublicaFueguina.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/4dUvFqa.png" group-title="AR",TV Publica Fueguina
+https://nd106.republicaservers.com/hls/c8094/index.m3u8
+
+#EXTINF:-1 tvg-id="TVPublicaMarcosPaz.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/CRmY4Oi.png" group-title="AR",TV Publica Marcos Paz
+https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
+
+#EXTINF:-1 tvg-id="CanalShowsport.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="AR",Canal Showsport
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="AR",FIFA+ Hispanic America
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FoxSports.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="AR",Fox Sports HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+
+#EXTINF:-1 tvg-id="TNTSports.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="AR",TNT Sports (Argentina)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+
+#EXTINF:-1 tvg-id="TyCSports.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="AR",TyC Sports
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png" group-title="AR",AMC Series Latin America
+http://45.171.64.30:6060/play/a005/index.m3u8
+
+#EXTINF:-1 tvg-id="Cinecanal.us" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="AR",Cinecanal South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
+
+#EXTINF:-1 tvg-id="HistoryLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="AR",History Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+
+#EXTINF:-1 tvg-id="AlternaTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://tv.alterna.ar/alternatv.png" group-title="AR",AlternaTV
+https://tv.alterna.ar/web/live.m3u8
+
+#EXTINF:-1 tvg-id="AzaharesRadiovisualMultimedia.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/g1BFoSs.png" group-title="AR",Azahares Radiovisual Multimedia
+https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BeatsRadio.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/zkNUO5p.png" group-title="AR",Beats Radio
+https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
+
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="AR",Cartoon Network Latin America South Atlantic
+http://158.172.217.18:8000/play/a03a/index.m3u8
+
+#EXTINF:-1 tvg-id="ChamameTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/JigzJck.png" group-title="AR",Chamame TV
+https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CumbiaMix.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6901dfd41a05195b77301d7b/b306e57e4_Logo-TV-C.png" group-title="AR",Cumbia Mix
+https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="AR",Disney Channel Latin America
+http://15.204.246.24:8080/DisneyHD/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="AR",Disney Jr. Latin America South
+http://45.185.163.75:8000/play/a016/index.m3u8
+
+#EXTINF:-1 tvg-id="La100.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png" group-title="AR",La 100
+https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
+
+#EXTINF:-1 tvg-id="MasFM.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/TJ4gWQM.png" group-title="AR",Mas FM
+https://vivo.solumedia.com:19360/masfm/masfm.m3u8
+
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="AR",MTV Latin America
+http://15.204.246.24:8080/MTVHD/index.m3u8
+
+#EXTINF:-1 tvg-id="PlimPlim.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="AR",Plim Plim
+http://45.70.168.162:1503/play/a02a/index.m3u8
+
+#EXTINF:-1 tvg-id="RadioConexionWebTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/pXS38zo.png" group-title="AR",Radio Conexion Web TV
+https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
+
+#EXTINF:-1 tvg-id="RadioRealpolitik.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/L9KCdTX.png" group-title="AR",Radio Realpolitik
+https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
+
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="AR",TCM Latin America South
+http://45.171.64.30:6060/play/a014/index.m3u8
+
+#EXTINF:-1 tvg-id="Tooncast.us" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="AR",Tooncast
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+
+#EXTINF:-1 tvg-id="247CanaldeNoticias.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/4hDCB1M.png" group-title="AR",24/7 Canal de Noticias
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+
+#EXTINF:-1 tvg-id="ABTVBariloche.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/l4TSfDr.png" group-title="AR",ABTV Bariloche
+https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
+
+#EXTINF:-1 tvg-id="AiredeSantaFe.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://files.catbox.moe/9tm8wx.png" group-title="AR",Aire de Santa Fe
+https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
+
+#EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="AR",Argentinisima Satelital
+https://stream1.sersat.com/hls/argentinisima.m3u8
+
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="AR",AXN Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
+
+#EXTINF:-1 tvg-id="BayresTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png" group-title="AR",Bayres TV
+https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BVC.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/I06TSx0.png" group-title="AR",BVC
+https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
+
+#EXTINF:-1 tvg-id="Cadena103TV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/vBsry35.png" group-title="AR",Cadena103.TV
+https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal11delaCosta.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/yYExcq1.jpg" group-title="AR",Canal 11 de la Costa
+https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
+
+#EXTINF:-1 tvg-id="Canal11Machagai.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/1pXrcdO.jpg" group-title="AR",Canal 11 Machagai
+https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal2deUshuaia.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.ibb.co/q5NPdK2/canal2-logo.png" group-title="AR",Canal 2 de Ushuaia
+https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal2Gualeguay.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/TOlncyp.png" group-title="AR",Canal 2 Gualeguay
+https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal2MardelPlata.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/wlKFPBW.jpeg" group-title="AR",Canal 2 Mar del Plata
+https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
+
+#EXTINF:-1 tvg-id="Canal2Misiones.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="AR",Canal 2 Misiones
+https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal2NexTVRafaela.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/hgj3CaR.jpeg" group-title="AR",Canal 2 NexTV Rafaela
+https://edge.enhdtv.com/nexthd/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal21TV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/Am7yMXg.png" group-title="AR",Canal 21 TV
+https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal3Formosa.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/rVDrNIy.png" group-title="AR",Canal 3 Formosa
+https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal3LaPampa.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/SsNFudZ.png" group-title="AR",Canal 3 La Pampa
+https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal3LasHeras.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/bd2afET.png" group-title="AR",Canal 3 Las Heras
+https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal3Pinamar.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/IABFaH1.png" group-title="AR",Canal 3 Pinamar
+http://intelincloud01.com.ar/hls/cn3/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal3Tacural.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/RKvSa52.jpeg" group-title="AR",Canal 3 Tacural
+http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="Canal4Esquel.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/6kbOr16.png" group-title="AR",Canal 4 Esquel
+https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal4Jujuy.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/qB6I274.png" group-title="AR",Canal 4 Jujuy
+https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal4SanJuan.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/MsCnwRA.png" group-title="AR",Canal 4 San Juan
+https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal4Teleaire.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/XyiNvbY.png" group-title="AR",Canal 4 Teleaire
+https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal4VillaDolores.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/ZKSnGfw.png" group-title="AR",Canal 4 Villa Dolores
+https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal5SantaFe.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/WX0esjQ.png" group-title="AR",Canal 5 Santa Fe
+https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal50Morteros.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/IDhgBav.png" group-title="AR",Canal 50 Morteros
+https://online.coopmorteros.coop/canal50/vivo.m3u8
+
+#EXTINF:-1 tvg-id="Canal6Posadas.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/OamBiS5.png" group-title="AR",Canal 6 Posadas
+https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CanalProvincial.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/bXHHtcb.png" group-title="AR",Canal Provincial
+https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
+
+#EXTINF:-1 tvg-id="CanalTDC.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/nPG38B2.png" group-title="AR",Canal TDC
+https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
+
+#EXTINF:-1 tvg-id="CanalUniversidad.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/trmPKYw.png" group-title="AR",Canal Universidad
+https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
+
+#EXTINF:-1 tvg-id="CarasTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/7dl4yQY.jpeg" group-title="AR",Caras TV
+https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CatamarcaTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/CEuPoqG.png" group-title="AR",Catamarca TV
+https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
+
+#EXTINF:-1 tvg-id="CeltaTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/rwoIF4w.png" group-title="AR",Celta TV
+https://vivo.solumedia.com:19360/celta/celta.m3u8
+
+#EXTINF:-1 tvg-id="ChacraTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/gy7AEfO.png" group-title="AR",Chacra TV
+https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
+
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="AR",Comedy Central Latin America
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+
+#EXTINF:-1 tvg-id="CorreaRadiovision.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/bNCGzjf.jpeg" group-title="AR",Correa Radiovision
+https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CosmosTv.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" group-title="AR",Cosmos Tv
+https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
+
+#EXTINF:-1 tvg-id="CosmosTv.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" group-title="AR",Cosmos Tv SD
+https://canaletaplus.com:3922/live/cosmoslive.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="AR",Discovery Channel Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="AR",Discovery Home & Health Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+
+#EXTINF:-1 tvg-id="EcoTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/V2ldYVd.jpg" group-title="AR",Eco TV
+https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ElGourmet.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" group-title="AR",El Gourmet South
+https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="AR",Investigation Discovery Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
+
+#EXTINF:-1 tvg-id="ItelTVCanal2.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/OxmpRDx.png" group-title="AR",Itel TV Canal 2
+https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KpopMix.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://tvomix.com/Logos/Kpopmix.png" group-title="AR",Kpop Mix
+https://cloud.tvomix.com/KPOPMIX/index.m3u8
+
+#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="AR",Lifetime Latin America
+http://138.121.15.230:9002/LIFETIME/index.m3u8
+
+#EXTINF:-1 tvg-id="MercurioNoticias.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/sfd87LX.png" group-title="AR",Mercurio Noticias
+https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
+
+#EXTINF:-1 tvg-id="MetroTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/7f7M7zl.png" group-title="AR",Metro TV (Argentina)
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+
+#EXTINF:-1 tvg-id="MisionesCuatro.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="AR",Misiones Cuatro
+https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MultivisionFederal.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/jX0lqy3.png" group-title="AR",Multivision Federal
+https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
+
+#EXTINF:-1 tvg-id="NeoTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/Xtu85tb.png" group-title="AR",Neo TV (Argentina)
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+
+#EXTINF:-1 tvg-id="PowerMaxRadioTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.ibb.co/qgZLYDj/channels4-profile-6.jpg" group-title="AR",Power Max Radio TV
+https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
+
+#EXTINF:-1 tvg-id="PowerHD.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/15gMDG0.png" group-title="AR",PowerHD
+https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="QuanticaTV.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/6f8EYC2.jpeg" group-title="AR",Quantica TV
+https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
+
+#EXTINF:-1 tvg-id="RadioUP.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png" group-title="AR",Radio UP
+https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8

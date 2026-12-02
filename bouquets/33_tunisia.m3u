@@ -1,0 +1,19 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات التونسية (Tunisia Bouquet - TN) (5 قنوات مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="ElWatania1.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Watania_1_logo.png/512px-Watania_1_logo.png" group-title="TN",El Watania 1 HD - الوطنية 1 التونسية
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR;;https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="ElWatania2.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Watania_2_logo.png/512px-Watania_2_logo.png" group-title="TN",El Watania 2 HD - الوطنية 2 التونسية
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR;;https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-country="TN" tvg-language="ar" group-title="TN",Elyssa TV HD - قناة عليسة التونسية
+https://tv.elyssatv.com/live/master.m3u8
+
+#EXTINF:-1 tvg-id="MosaiqueFM.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/8oF1C2A.png" group-title="TN",Mosaique FM HD - موزاييك إف إم (بث مرئي)
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+
+#EXTINF:-1 tvg-id="JawharaFM.tn" tvg-country="TN" tvg-language="ar" group-title="TN",Jawhara FM TV - جوهرة إف إم (بث مرئي)
+https://streaming.toutech.net/live/jfm/index.m3u8

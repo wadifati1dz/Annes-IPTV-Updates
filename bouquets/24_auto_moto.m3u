@@ -31,9 +31,6 @@ https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RMCMecanic.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300003ZB_20241015T042802SQUARE.png" group-title="Auto & Moto",RMC Mecanic HD - آر إم سي ميكانيك (عالم التعديل وتجديد السيارات والورشات)
 https://jmp2.uk/stvp-FR300003ZB
 
-#EXTINF:-1 tvg-id="TurboM6.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/m6.png" group-title="Auto & Moto",Turbo M6 HD - مجلة توربو الفرنسية الشهيرة 24/7 (أحدث الموديلات والتجارب)
-https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
-
 #EXTINF:-1 tvg-id="MotorRacing.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR900002B4_20261020T053555SQUARE.png" group-title="Auto & Moto",Motor Racing HD - سباقات الحلبات وبطولات الجي تي والسرعة 24/7
 https://jmp2.uk/stvp-FR900002B4
 
@@ -84,3 +81,84 @@ https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVMotor.de" tvg-country="DE" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/5812b3a4249444e05d09cc46/colorLogoPNG.png" group-title="Auto & Moto",Pluto TV Motor HD - بلوتو موتور (الدراجات النارية والسباقات المشوقة)
 https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
+
+#EXTINF:-1 tvg-id="RallyTV.official" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Rally TV Official HD - رالي تي في الرسمية (بث مباشر لبطولة العالم للراليات WRC)
+https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
+
+#EXTINF:-1 tvg-id="TopGear.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Top Gear BBC HD - توب جير بي بي سي (أفضل مقاطع وتحديات البرنامج)
+https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CarsTV.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Cars.TV HD - كارز تي في (مراجعات السيارات والمعارض العالمية)
+https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="30AWeLoveCars.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",30A We Love Cars HD - نحن نحب السيارات (السيارات الكلاسيكية والفاخرة)
+https://30a-tv.com/feeds/vidaa/cars.m3u8
+
+#EXTINF:-1 tvg-id="CarChase.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Car Chase HD - كار تشيس (مطاردات السيارات الحقيقية)
+https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
+
+#EXTINF:-1 tvg-id="TVSTurbo.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",TVS Turbo - تي في إس توربو (السيارات الكلاسيكية والسباقات القديمة)
+https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVCars.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Pluto TV Cars Canada HD - بلوتو كارز كندا (برامج السيارات والتعديل)
+https://jmp2.uk/plu-69c592dff0f1a7d732dc6e36.m3u8
+
+#EXTINF:-1 tvg-id="AutomotoPluto.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Automoto TV FR HD - أوتو موتو بلوتو فرنسا
+https://jmp2.uk/plu-6971fc6dca441014e4600f2c.m3u8
+
+#EXTINF:-1 tvg-id="wedotvCars.fr" tvg-country="CH" tvg-language="fr" tvg-logo="annes_automobile.png" group-title="Auto & Moto",wedotv Cars FR HD - ويدو تي في عالم السيارات
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport1Moto.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Eurosport 1 FR HD - يوروسبورت 1 فرنسا (سباقات الدراجات ولومان)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport2Moto.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Eurosport 2 FR HD - يوروسبورت 2 فرنسا (سباقات المحركات والراليات)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MotoGPChannel.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",MotoGP Channel HD - قناة بطولة العالم للدراجات النارية MotoGP
+https://d1kqz1q7knpsue.cloudfront.net/MotoGP.m3u8
+
+#EXTINF:-1 tvg-id="NASCARChannel.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",NASCAR Channel HD - قناة سباقات ناسكار الأمريكية الرسمية
+https://dzz957bqk62e8.cloudfront.net/NASCAR.m3u8;;https://aegis-cloudfront-1.tubi.video/a8586229-0ea0-4eb4-bb23-09674c2a94d3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MotorTrendFAST.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",MotorTrend TV HD - موتور تريند (تعديل وتجارب السيارات)
+https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NHRATV.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",NHRA TV HD - سباقات التسارع والدراغ ريسينغ
+https://d265y4sk8257lt.cloudfront.net/nh.m3u8
+
+#EXTINF:-1 tvg-id="Hagerty.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Hagerty Classic Cars HD - هاغرتي للسيارات الكلاسيكية النادرة
+https://dqw6u0upa8l21.cloudfront.net/Hagerty.m3u8;;https://aegis-cloudfront-1.tubi.video/1d7878db-0fc9-45fc-afb4-1355e66738ac/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WBTVGarage.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",WBTV In The Garage HD - داخل الورشة وتعديل السيارات
+https://live-manifest.production-public.tubi.io/live/2fe3d2d3-5dca-4da5-999f-4fcc54f4a34b/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RallyTVFAST.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Rally.TV FAST+ HD - رالي تي في بلس (راليات WRC)
+https://di4fb7mbsq3nf.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RacerNetwork.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Racer Network (MAVTV) HD - ريسر نتورك لسباقات المحركات
+https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RacerSelect.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Racer Select (MAVTV) HD - ريسر سيليكت للسباقات العالمية
+https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8;;https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryTurbo.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Discovery Turbo TV HD - ديسكفري توربو للسيارات والمحركات
+https://jmp2.uk/plu-6400f731d200410008f9b339.m3u8
+
+#EXTINF:-1 tvg-id="MonsterJam.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Monster Jam HD - سباقات واستعراضات الشاحنات العملاقة
+https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8;;https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
+
+#EXTINF:-1 tvg-id="PlutoPetrolHeads.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Pluto TV PetrolHeads HD - عشاق السيارات والمحركات
+https://jmp2.uk/plu-65a7b0814a10d800085ff2df.m3u8
+
+#EXTINF:-1 tvg-id="RedBullTVGlobal.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Red Bull TV Global HD - ريد بُل العالمية (الدريفت، الرالي والموتوكروس)
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 tvg-id="AutoMotorSport.en" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Auto Motor Sport HD - أوتو موتور سبورت
+https://jmp2.uk/plu-5f760c3d41aa2d0007bfde19.m3u8
+
+#EXTINF:-1 tvg-id="PowerNationPluto.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",PowerNation 24/7 HD - باور نيشن (تعديل المحركات والدفع الرباعي)
+https://d1g3ue0w0jg45k.cloudfront.net/POWERNATION.m3u8;;https://jmp2.uk/plu-63b48016d9dd51000828fa37.m3u8
+
+#EXTINF:-1 tvg-id="BBCTopGearUS.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",BBC Top Gear USA HD - توب جير الأمريكية
+https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/playlist.m3u8

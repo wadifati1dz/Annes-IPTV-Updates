@@ -1,0 +1,16 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات العُمانية (Oman Bouquet - OM) (4 قنوات مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="OmanTV.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/rBftT9x.png" group-title="OM",Oman TV HD - تلفزيون سلطنة عُمان
+https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8;;https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8
+
+#EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/UkQTR5b.png" group-title="OM",Oman TV Mubashir HD - عُمان مباشر
+https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/b38wNPK.png" group-title="OM",Oman TV Cultural HD - عُمان الثقافية
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="AlistiqamaTV.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/2FPtYZr.png" group-title="OM",Alistiqama TV - قناة الاستقامة
+https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8

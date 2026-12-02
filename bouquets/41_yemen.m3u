@@ -1,0 +1,10 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات اليمنية (Yemen Bouquet - YE) (2 قناة مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="YemenShabab.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Yemen Shabab TV HD - قناة يمن شباب
+https://yemenshabab.site:13334/app/live/ts:master.m3u8
+
+#EXTINF:-1 tvg-id="YemenTodayTV.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/8TzcJu5.png" group-title="YE",Yemen Today TV - قناة اليمن اليوم
+https://video.yementdy.tv/hls/yementoday.m3u8

@@ -1,0 +1,103 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات العراقية (Iraq Bouquet - IQ) (33 قناة مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="AlIraqia.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="IQ",Al Iraqia HD - العراقية العامة
+https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
+
+#EXTINF:-1 tvg-id="AlIraqiaNews.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="IQ",Al Iraqia News HD - العراقية الإخبارية
+https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+
+#EXTINF:-1 tvg-id="AlIraqiaSport.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="IQ",Al Iraqia Sport HD - العراقية الرياضية
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aliraqya_sport
+
+#EXTINF:-1 tvg-id="AlIraqiaKurdish.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="IQ",Al Iraqia Kurdish - العراقية الكردية
+https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
+
+#EXTINF:-1 tvg-id="MBCIraq.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/D0LxiPE.png" group-title="IQ",MBC Iraq HD - إم بي سي العراق
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+
+#EXTINF:-1 tvg-id="AlSharqiyaNews.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/PeAcXB9.png" group-title="IQ",Al Sharqiya News HD - الشرقية نيوز
+https://indexforce.com/newshighres/mystream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DijlahTV.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/kyzH3G5.png" group-title="IQ",Dijlah TV HD - قناة دجلة الفضائية
+https://ghaasiflu.online/Dijlah/index.m3u8
+
+#EXTINF:-1 tvg-id="UTV.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="IQ",UTV Iraq HD - قناة يو تي في العراق
+https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
+
+#EXTINF:-1 tvg-id="AlRasheedTV.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="IQ",Al Rasheed TV HD - قناة الرشيد
+https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SamarraTV.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/7uQoIXi.png" group-title="IQ",Samarra TV HD - قناة سامراء الفضائية
+https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="INews.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/9lOuzHQ.png" group-title="IQ",I News HD - قناة آي نيوز
+https://live.i-news.tv/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="ShamsTV.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="IQ",Shams TV HD - قناة شمس العراق
+https://stream.shams.tv/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/3Kv0t3X.png" group-title="IQ",Alawla TV HD - قناة الأولى العراقية
+https://live.alawla.tv/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="IraqFuture.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/Z7woTe5.png" group-title="IQ",Iraq Future - قناة عراق المستقبل
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="IshtarTV.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/qzApokm.png" group-title="IQ",Ishtar TV HD - قناة عشتار الفضائية
+https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kurdistan24.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/9QWs2ms.png" group-title="IQ",Kurdistan 24 HD - كردستان 24
+https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
+
+#EXTINF:-1 tvg-id="RudawTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/Zo3IWOn.png" group-title="IQ",Rudaw TV HD - قناة رووداو
+https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
+
+#EXTINF:-1 tvg-id="Kurdsat.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="IQ",Kurdsat HD - قناة كوردسات
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+
+#EXTINF:-1 tvg-id="KurdsatNews.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="IQ",Kurdsat News HD - كوردسات نيوز
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+
+#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="IQ",Kurdistan TV HD - تلفزيون كردستان
+https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZagrosTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="IQ",Zagros TV HD - قناة زاكروس
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
+
+#EXTINF:-1 tvg-id="WaarTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="IQ",Waar TV HD - قناة وار
+https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
+
+#EXTINF:-1 tvg-id="NRTSport.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png" group-title="IQ",NRT Sport - إن آر تي الرياضية
+https://andam.uk/ytlive/nrtsport/index.m3u8
+
+#EXTINF:-1 tvg-id="Channel8.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" group-title="IQ",Channel8 HD - القناة الثامنة
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+
+#EXTINF:-1 tvg-id="PayamTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/qySEibb.png" group-title="IQ",Payam TV HD - قناة بيام
+https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
+
+#EXTINF:-1 tvg-id="KurdChannel.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/xPwzad9.png" group-title="IQ",Kurd Channel - قناة كورد
+https://kurdchhls.wns.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="IQ",Afarin TV - قناة آفرين
+https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AfarinBaxcha.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png" group-title="IQ",Afarin Baxcha HD - آفرين باخجة
+https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AvarTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/JazFBkW.jpeg" group-title="IQ",Avar TV HD - قناة آفار
+https://avr.host247.net/live/AvarTv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FarmodaTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="IQ",FarmodaTV HD - قناة فرموده
+https://avr.host247.net/live/FarmodaTV/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Mixkurdy.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/WHeH5i7.png" group-title="IQ",Mixkurdy HD - ميكس كوردي
+https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AmozhgaryTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="IQ",Amozhgary TV - قناة آمۆژگاری
+https://app-live.org/live/3268334b/index.m3u8
+
+#EXTINF:-1 tvg-id="ManuChat.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="https://i.imgur.com/voyoljW.png" group-title="IQ",Manu Chat - مانو شات
+https://vmi747311.contaboserver.net/hls/livetv.m3u8

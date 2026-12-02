@@ -1,0 +1,67 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات الأردنية (Jordan Bouquet - JO) (21 قناة مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="JordanTV.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Jordan TV HD - التلفزيون الأردني الرسمي
+https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
+
+#EXTINF:-1 tvg-id="RoyaTV.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Roya TV HD - قناة رؤيا الأردنية
+https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RoyaKitchen.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Roya Kitchen HD - قناة رؤيا مطبخ
+https://fast.kwikmotion.com/roya/kitchen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AmmanTV.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Amman TV HD - قناة عمّان تي في
+https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
+
+#EXTINF:-1 tvg-id="JordanSport.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Jordan Sport HD - الأردن الرياضية
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=jordan_sport1
+
+#EXTINF:-1 tvg-id="AlMamlaka.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Al Mamlaka TV HD - قناة المملكة الإخبارية
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=almamlaka
+
+#EXTINF:-1 tvg-id="AlhaqeqaAldawlia.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Alhaqeqa Aldawlia HD - قناة الحقيقة الدولية
+https://ghaasiflu.online/alhqeqa/index.m3u8
+
+#EXTINF:-1 tvg-id="AltaghierTV.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Altaghier TV HD - قناة التغيير الفضائية
+https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
+
+#EXTINF:-1 tvg-id="JordanDrama.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Jordan Drama HD - الأردن دراما
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JordanComedy.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Jordan Comedy HD - الأردن كوميديا
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JordanArchive.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Jordan Archive HD - أرشيف التلفزيون الأردني
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JordanKitchen.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Jordan Kitchen HD - المطبخ الأردني
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JordanTourism.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Jordan Tourism HD - السياحة الأردنية
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JordanSongs.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Jordan Songs HD - أغاني أردنية
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AlerthAlnabawi.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Alerth Alnabawi TV - قناة الإرث النبوي
+http://82.212.74.2:8000/live/7307.m3u8
+
+#EXTINF:-1 tvg-id="KaifaTV.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Kaifa TV - قناة كيف الفضائية
+http://82.212.74.2:8000/live/7311.m3u8
+
+#EXTINF:-1 tvg-id="QudsunaTV.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Qudsuna TV HD - قناة قدسنا
+https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
+
+#EXTINF:-1 tvg-id="RotanaRadioJO.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Rotana Radio Jordan HD - روتانا راديو الأردن (بث مرئي)
+http://45.63.116.205/hls/stream1.m3u8
+
+#EXTINF:-1 tvg-id="RotanaTarabJO.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Rotana Tarab Jordan HD - روتانا طرب الأردن
+http://45.63.116.205/hls3/stream1.m3u8
+
+#EXTINF:-1 tvg-id="RadioFannJO.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Radio Fann Jordan HD - راديو فن الأردن (بث مرئي)
+http://45.63.116.205/hls2/stream1.m3u8
+
+#EXTINF:-1 tvg-id="RadioYaqeenJO.jo" tvg-country="JO" tvg-language="ar" group-title="JO",Radio Yaqeen Jordan HD - راديو يقين الأردن
+http://45.63.116.205/hls4/stream1.m3u8

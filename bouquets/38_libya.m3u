@@ -1,0 +1,13 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات الليبية (Libya Bouquet - LY) (3 قنوات مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="LibyaAlWataniya.ly" tvg-country="LY" tvg-language="ar" tvg-logo="https://i.imgur.com/KSUny9D.jpeg" group-title="LY",Libya Al Wataniya - قناة ليبيا الوطنية
+https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
+
+#EXTINF:-1 tvg-id="AlMasarTV.ly" tvg-country="LY" tvg-language="ar" tvg-logo="https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU" group-title="LY",Al Masar TV - قناة المسار الليبية
+https://starmenajo.com/hls/almasar/index.m3u8
+
+#EXTINF:-1 tvg-id="TanasuhTV.ly" tvg-country="LY" tvg-language="ar" tvg-logo="https://i.imgur.com/iBAhM2v.png" group-title="LY",Tanasuh TV HD - قناة التناصح
+https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8

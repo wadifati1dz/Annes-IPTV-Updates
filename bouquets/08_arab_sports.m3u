@@ -34,7 +34,7 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nilesport
 https://www.elahmad.ru/tv/radiant.php?id=arryadia1
 
 #EXTINF:-1 tvg-id="SharjahSports.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/sharjah_sport.jpg" group-title="Sports",Sharjah Sports - الشارقة الرياضية
-https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sharjah_sport;;dramalive://live_tv_uaealsharqasport?server=0;;dramalive://live_tv_uaealsharqasport?server=1
 
 #EXTINF:-1 tvg-id="AlIraqiaSport.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/iraqia_sport.jpg" group-title="Sports",Al Iraqia Sports - العراقية الرياضية
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aliraqya_sport
@@ -61,10 +61,10 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=libya_sport
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mauritanie_sport
 
 #EXTINF:-1 tvg-id="DubaiSports1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_1.png" group-title="Sports",Dubai Sports 1 HD - دبي الرياضية 1
-https://dat3.datahostingapiplatform.monster/mirsp/werzsqrkjwds/index.html
+https://zoo12.zoomcopper.shop/mirsp/jhrjwcodgkhr/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubai_sports;;dramalive://live_tv_dubaispoort1?server=0;;dramalive://live_tv_dubaispoort1?server=1
 
 #EXTINF:-1 tvg-id="DubaiSports2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_sports_2.png" group-title="Sports",Dubai Sports 2 HD - دبي الرياضية 2
-https://dat3.datahostingapiportal.monster/mirsp/ocdzcfooazph/index.html
+https://zoo12.zoomfrosty.shop/mirsp/cckczbgvnsbq/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubai_sports2;;dramalive://live_tv_dubaispoort2?server=0;;dramalive://live_tv_dubaispoort2?server=1
 
 #EXTINF:-1 tvg-id="DubaiRacing.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dubai_racing.jpg" group-title="Sports",Dubai Racing - دبي ريسينغ
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing1
@@ -73,44 +73,234 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dubairacing1
 https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/yas_1/yas_1_dash_enc/index.mpd
 
 #EXTINF:-1 tvg-id="ADSport1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_1.png" group-title="Sports",AD Sport 1 HD - أبوظبي الرياضية 1
-https://api10.apiforyourproduct.cfd/sokaspr/yziifojriwzo/index.html
+https://zoo12.zoomfrothy.shop/mirsp/cadegyfxpvzr/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport1;;dramalive://live_tv_abudabyspoort1?server=0;;dramalive://live_tv_abudabyspoort1?server=1
 
 #EXTINF:-1 tvg-id="ADSport2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_2.png" group-title="Sports",AD Sport 2 HD - أبوظبي الرياضية 2
-https://dat3.datahostingapiportal.monster/mirsp/tffrleyhkvcf/index.html
+https://zoo12.zoomfrothy.shop/mirsp/ixzpgjwvkrud/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport2;;dramalive://live_tv_abodabyspoort2?server=0;;dramalive://live_tv_abodabyspoort2?server=1
 
 #EXTINF:-1 tvg-id="ADSportPremium1.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_premium_1.png" group-title="Sports",AD Sport Premium 1 HD - أبوظبي الرياضية بريميوم 1
-https://dat3.datahostingapiportal.monster/mirsp/hqzcektttvds/index.html
+https://zoo12.zoomfrothy.shop/mirsp/cadegyfxpvzr/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport1;;dramalive://live_tv_abudabyspoort1?server=0
 
 #EXTINF:-1 tvg-id="ADSportPremium2.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ad_sport_premium_2.png" group-title="Sports",AD Sport Premium 2 HD - أبوظبي الرياضية بريميوم 2
-https://dat3.datahostingapiplatform.monster/mirsp/jfkwsptrktvw/index.html
+https://zoo12.zoomfrothy.shop/mirsp/ixzpgjwvkrud/index.html;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ad_sport2;;dramalive://live_tv_abodabyspoort2?server=0
 
-#EXTINF:-1 tvg-id="Thmanyah1.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/thmanyah_1.png" group-title="Sports",Thmanyah 1 HD - ثمانية 1
-https://dat3.datahostingapiplatform.monster/mirsp/snauriqjlbns/index.html
+# --- International & Global Sports Channels (رياضة عالمية) ---
+#EXTINF:-1 tvg-id="AlIraqiaSport.iq" tvg-country="IQ" tvg-language="ar" group-title="Sports",Al Iraqia Sport
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 
-#EXTINF:-1 tvg-id="Thmanyah2.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/thmanyah_2.png" group-title="Sports",Thmanyah 2 HD - ثمانية 2
-https://dat3.datahostingapiportal.monster/mirsp/judtiocipmvl/index.html
+#EXTINF:-1 tvg-id="Arryadia.ma" tvg-country="MA" tvg-language="ar" group-title="Sports",Arryadia
+http://149.100.11.252:8000/play/a065/index.m3u8
 
-#EXTINF:-1 tvg-id="STCTV1.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/stc_1.png" group-title="Sports",STC TV 1 HD - إس تي سي 1
-https://dat3.datahostingapimanagement.monster/mirsp/novzinyestjs/index.html
+#EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-country="BH" tvg-language="ar" group-title="Sports",Bahrain Sports 1
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 
-#EXTINF:-1 tvg-id="STCTV2.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/stc_2.png" group-title="Sports",STC TV 2 HD - إس تي سي 2
-https://dat3.datahostingapimanagement.monster/mirsp/bqqporxsnppf/index.html
+#EXTINF:-1 tvg-id="BahrainSports2.bh" tvg-country="BH" tvg-language="ar" group-title="Sports",Bahrain Sports 2
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Shasha1.kw" tvg-country="KW" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/shasha_1.png" group-title="Sports",Shasha 1 HD - شاشا 1
-https://dat3.datahostingapimanagement.monster/mirsp/mnmcdivffoeo/index.html
+#EXTINF:-1 tvg-id="beINSports1.qa" tvg-country="QA" tvg-language="ar" group-title="Sports",beIN Sports 1 France
+http://92.118.39.47:8081/bein1fr/index.m3u8
 
-#EXTINF:-1 tvg-id="Shasha2.kw" tvg-country="KW" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/shasha_2.png" group-title="Sports",Shasha 2 HD - شاشا 2
-https://dat3.datahostingapiportal.monster/mirsp/ybgnopsryurq/index.html
+#EXTINF:-1 tvg-id="KTVSport.kw" tvg-country="KW" tvg-language="ar" group-title="Sports",KTV Sport
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="AzamSports1.tz" tvg-country="TZ" tvg-language="sw;en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/azam_sports_1.png" group-title="Sports",Azam Sports 1 HD - عزام سبورت 1
-https://clo11.cloudapidatahostingservices.shop/adashnorm/msqounptoket/index.html
+#EXTINF:-1 tvg-id="KTVSportPlus.kw" tvg-country="KW" tvg-language="ar" group-title="Sports",KTV Sport Plus
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="AzamSports2.tz" tvg-country="TZ" tvg-language="sw;en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/azam_sports_2.png" group-title="Sports",Azam Sports 2 HD - عزام سبورت 2
-https://max11.maxdatawordsonline.shop/adashnorm/bbbpchfzooqm/index.html
+#EXTINF:-1 tvg-id="OmanSportsTV.om" tvg-country="OM" tvg-language="ar" group-title="Sports",Oman Sports TV
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="AzamSports3.tz" tvg-country="TZ" tvg-language="sw;en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/azam_sports_3.png" group-title="Sports",Azam Sports 3 HD - عزام سبورت 3
-https://clo11.cloudapidatahostingservices.shop/adashnorm/pbovjdbqfydt/index.html
+#EXTINF:-1 tvg-id="Prime.sy" tvg-country="SY" tvg-language="ar" group-title="Sports",Prime (Syria)
+https://cdn.bestream.io/prime/prime.m3u8
 
-#EXTINF:-1 tvg-id="AzamSports4.tz" tvg-country="TZ" tvg-language="sw;en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/azam_sports_4.png" group-title="Sports",Azam Sports 4 HD - عزام سبورت 4
-https://max11.maxdatawordsonline.shop/adashnorm/kwtbieddzppb/index.html
+#EXTINF:-1 tvg-id="Eurosport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 1 FR HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport2.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 2 FR HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",RMC Sport 1 FR HD
+https://lb.oz-tv.store/channel/RMC_Sport_1
+
+#EXTINF:-1 tvg-id="LEquipe.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",L'Équipe FR HD
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+
+#EXTINF:-1 tvg-id="Africa24Sport.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Africa 24 Sport
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+
+#EXTINF:-1 tvg-id="Equidia.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Equidia
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 1 Czechia
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 1 Germany
+http://90.183.52.46:4000/play/a06v/index.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 1 Hungary
+http://88.212.7.14/live/esp1_hun/index.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 1 Italy
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 1 Russia
+https://s7.iptv-24.net/1439/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 1 Turkiye
+https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
+
+#EXTINF:-1 tvg-id="Eurosport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 1 UK
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport2.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 2 Czechia
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport2.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 2 Germany
+http://46.244.99.71:8181/stream/74/index.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport2.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 2 Hungary
+http://88.212.7.14/live/esp2_hun/index.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport2.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 2 Italy (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport2.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 2 UK (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PersianaFight.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Persiana Fight
+https://fighthls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Trace Sport Stars
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RedBullTV.int" tvg-country="US" tvg-language="en" group-title="Sports",Red Bull TV HD
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 tvg-id="MotoGP.int" tvg-country="US" tvg-language="en" group-title="Sports",MotoGP Channel HD
+https://d1kqz1q7knpsue.cloudfront.net/MotoGP.m3u8
+
+#EXTINF:-1 tvg-id="NASCAR.us" tvg-country="US" tvg-language="en" group-title="Sports",NASCAR Channel HD
+https://dzz957bqk62e8.cloudfront.net/NASCAR.m3u8
+
+#EXTINF:-1 tvg-id="30AGolfKingdom.us" tvg-country="US" tvg-language="en" group-title="Sports",30A Golf Kingdom
+https://30a-tv.com/feeds/vidaa/golf.m3u8
+
+#EXTINF:-1 tvg-id="ASpor.tr" tvg-country="TR" tvg-language="en" group-title="Sports",A Spor SD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+
+#EXTINF:-1 tvg-id="ACCDigitalNetwork.us" tvg-country="US" tvg-language="en" group-title="Sports",ACC Digital Network
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ACISportTV.it" tvg-country="IT" tvg-language="en" group-title="Sports",ACI Sport TV SD
+https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+
+#EXTINF:-1 tvg-id="ACLCornholeTV.us" tvg-country="US" tvg-language="en" group-title="Sports",ACL Cornhole TV
+https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
+
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-country="US" tvg-language="en" group-title="Sports",American Ninja Warrior
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
+
+#EXTINF:-1 tvg-id="beINSportsUSA.us" tvg-country="US" tvg-language="en" group-title="Sports",beIN Sports USA
+https://tvsen6.aynaott.com/beinsports/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-country="US" tvg-language="en" group-title="Sports",beIN SPORTS XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us" tvg-country="US" tvg-language="en" group-title="Sports",beIN SPORTS XTRA en Espanol
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+
+#EXTINF:-1 tvg-id="BEKSports.us" tvg-country="US" tvg-language="en" group-title="Sports",BEK Sports West
+https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-country="US" tvg-language="en" group-title="Sports",Bellator MMA
+https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
+
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" tvg-country="US" tvg-language="en" group-title="Sports",CBS Sports Golazo Network
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="CBSSportsHQ.us" tvg-country="US" tvg-language="en" group-title="Sports",CBS Sports HQ
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+
+#EXTINF:-1 tvg-id="CricketGold.au" tvg-country="AU" tvg-language="en" group-title="Sports",Cricket Gold
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+
+#EXTINF:-1 tvg-id="DAZNCombat.uk" tvg-country="UK" tvg-language="en" group-title="Sports",DAZN Combat (684p)
+https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+
+#EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de" tvg-country="DE" tvg-language="en" group-title="Sports",DAZN Darts x Pluto TV
+https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
+
+#EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de" tvg-country="DE" tvg-language="en" group-title="Sports",DAZN Heldinnen x Pluto TV
+https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
+
+#EXTINF:-1 tvg-id="DraftKingsNetwork.us" tvg-country="US" tvg-language="en" group-title="Sports",DraftKings Network
+https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2.us" tvg-country="US" tvg-language="en" group-title="Sports",ESPN 2 (United States) HD
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us" tvg-country="US" tvg-language="en" group-title="Sports",ESPN 2 Latin America Colombia
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us" tvg-country="US" tvg-language="en" group-title="Sports",ESPN 5 Latin America
+http://181.78.12.119:16123/play/ch19/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN8TheOcho.us" tvg-country="US" tvg-language="en" group-title="Sports",ESPN8: The Ocho
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.us" tvg-country="US" tvg-language="en" group-title="Sports",ESPN (United States) HD
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-country="US" tvg-language="en" group-title="Sports",ESPN Latin America Colombia
+http://181.78.211.244:8005/play/a08q/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPNU.us" tvg-country="US" tvg-language="en" group-title="Sports",ESPNU HD
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="Esport3.es" tvg-country="ES" tvg-language="en" group-title="Sports",Esport3 Originals
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="EurovisionSport.uk" tvg-country="UK" tvg-language="en" group-title="Sports",Eurovision Sport
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FBTV.tr" tvg-country="TR" tvg-language="en" group-title="Sports",FB TV
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="UK" tvg-language="en" group-title="Sports",FIFA+
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="UK" tvg-language="en" group-title="Sports",FIFA+ French
+https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="UK" tvg-language="en" group-title="Sports",FIFA+ German
+https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="UK" tvg-language="en" group-title="Sports",FIFA+ Hispanic America
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="UK" tvg-language="en" group-title="Sports",FIFA+ Italy
+https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="UK" tvg-language="en" group-title="Sports",FIFA+ Portuguese
+https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="UK" tvg-language="en" group-title="Sports",FIFA+ Spain
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="UK" tvg-language="en" group-title="Sports",FIFA+ United States
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlusWomen.uk" tvg-country="UK" tvg-language="en" group-title="Sports",FIFA+ Women
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FITE247.us" tvg-country="US" tvg-language="en" group-title="Sports",FITE 24/7
+https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
+
+#EXTINF:-1 tvg-id="FloHockey.us" tvg-country="US" tvg-language="en" group-title="Sports",FloHockey
+https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XFCTV.us" tvg-country="US" tvg-language="en" group-title="Sports",XFC TV
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
+
+#EXTINF:-1 tvg-id="WorldofFreesports.de" tvg-country="DE" tvg-language="en" group-title="Sports",World of Freesports
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 

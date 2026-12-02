@@ -1,0 +1,67 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات البرتغالية (Portugal Bouquet - PT) (21 قناة مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="ARTV.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://i.imgur.com/y00t9hr.png" group-title="PT",ARTV
+https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk" tvg-country="PT" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="PT",Cartoon Network Western Europe Portugal
+https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
+
+#EXTINF:-1 tvg-id="CNNPortugal.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://i.imgur.com/bc6tYVZ.png" group-title="PT",CNN Portugal
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
+
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-country="PT" tvg-language="pt" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="PT",Euronews Portuguese
+https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8;;https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0V1cm9uZXdzUFRfSExT/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="PT" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="PT",FIFA+ Portuguese
+https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Nickelodeon.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="PT",Nickelodeon (Portugal)
+https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f
+
+#EXTINF:-1 tvg-id="ONFM.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" group-title="PT",ON FM
+https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PortoCanal.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://i.imgur.com/DwziwMY.png" group-title="PT",Porto Canal
+https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RFPtv.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://i.imgur.com/I60nQuR.png" group-title="PT",RFPtv
+https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVI.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://i.imgur.com/H8Tgl7m.png" group-title="PT",TVI
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
+
+#EXTINF:-1 tvg-id="TVIFiccao.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" group-title="PT",TVI Ficcao
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
+
+#EXTINF:-1 tvg-id="TVIReality.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://i.imgur.com/C9rxqA5.png" group-title="PT",TVI Reality
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
+
+#EXTINF:-1 tvg-id="VPlusTVI.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/e/ef/V%2BTVI_Logo.png" group-title="PT",V+ TVI
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
+
+#EXTINF:-1 tvg-id="ConecTVAlgarve.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ConecTVAlgarve.pt.png" group-title="PT",ConecTV Algarve
+https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
+
+#EXTINF:-1 tvg-id="TDS.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TDS.pt.png" group-title="PT",TDS
+https://load-balancer.azotosolutions.com/cdnedge36/canale5/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NMTTV.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/NMTTV.pt.png" group-title="PT",NMT TV
+https://rtmp.w2.stream-sx.com/live/K6Ole9wB/index.m3u8
+
+#EXTINF:-1 tvg-id="AssimePortugal.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AssimePortugal.pt.png" group-title="PT",Assim é Portugal
+https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadioSines.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RadioSines.pt.png" group-title="PT",Rádio Sines
+https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal11.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal11.pt.png" group-title="PT",Canal 11 Internacional
+https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
+
+#EXTINF:-1 tvg-id="RdioComercialPortugal.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/wr-portugal.png" group-title="PT",Rádio Comercial Portugal
+https://stream-hls.bauermedia.pt/rctuga.aac/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RdioRTPZigZag.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_RadioZigZag.png" group-title="PT",Rádio RTP Zig Zag
+https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8

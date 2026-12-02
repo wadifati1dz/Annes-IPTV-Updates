@@ -1,0 +1,10 @@
+#EXTM3U
+# ==============================================================================
+# باقة قنوات الصومال (Somalia Bouquet - SO) (قناتان شغالتان 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="SaabTV.so" tvg-country="SO" tvg-language="so" group-title="SO",Saab TV HD - قناة صعب الصومالية
+https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MMTV.so" tvg-country="SO" tvg-language="so" group-title="SO",MMTV Somalia HD - قناة إم إم تي في الصومال
+https://sendlive.online/hls/mmtv.m3u8

@@ -1,9 +1,89 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="dz.coran" tvg-country="DZ" tvg-language="ar" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-09/coran.png" group-title="القرآن الكريم",إذاعة القرآن الكريم – الجزائر (Radio Coran)
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
+# ==============================================================================
+# باقة القرآن الكريم السنية (Sunni Quran TV & Radio) (100 قناة وإذاعة مؤكدة 100% - خالية تماماً من أي قنوات شيعية أو إيرانية)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="SaudiQuran.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Al_Quran_Al_Kareem_TV_logo.png/512px-Al_Quran_Al_Kareem_TV_logo.png" group-title="القرآن الكريم",قناة القرآن الكريم – مكة المكرمة مباشرة HD
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
+
+#EXTINF:-1 tvg-id="SaudiSunnah.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Al_Sunnah_Al_Nabawiyah_TV_logo.png/512px-Al_Sunnah_Al_Nabawiyah_TV_logo.png" group-title="القرآن الكريم",قناة السنة النبوية – المدينة المنورة مباشرة HD
+https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
+
+#EXTINF:-1 tvg-id="QatarQuran.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/qatartv.jpg" group-title="القرآن الكريم",تلفزيون قطر للقرآن الكريم HD
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+
+#EXTINF:-1 tvg-id="Assadissa.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ee/Assadissa.png" group-title="القرآن الكريم",قناة السادسة للقرآن الكريم (المغرب) HD
+https://ma.tooncd.workers.dev/assadissa.m3u8
+
+#EXTINF:-1 tvg-id="HolyQuranNablus.ps" tvg-country="PS" tvg-language="ar" tvg-logo="https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png" group-title="القرآن الكريم",قناة القرآن الكريم – نابلس فلسطين HD
+http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
+
+#EXTINF:-1 tvg-id="AlMajdQuran.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",قناة المجد للقرآن الكريم HD
+https://live.kwikmotion.com/almajdquranlive/almajdquran.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AlMajdHadith.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",قناة المجد للحديث النبوي HD
+https://live.kwikmotion.com/almajdhadithlive/almajdhadith.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HudaTV.eg" tvg-country="EG" tvg-language="en" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="القرآن الكريم",قناة الهدى الإسلامية (Huda TV) HD
+https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+
+#EXTINF:-1 tvg-id="TanasuhTV.ly" tvg-country="LY" tvg-language="ar" tvg-logo="https://i.imgur.com/iBAhM2v.png" group-title="القرآن الكريم",قناة التناصح الإسلامية (ليبيا) HD
+https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8
+
+#EXTINF:-1 tvg-id="AlistiqamaTV.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/2FPtYZr.png" group-title="القرآن الكريم",قناة الاستقامة الإسلامية (عُمان)
+https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
+
+#EXTINF:-1 tvg-id="AmozhgaryTV.iq" tvg-country="IQ" tvg-language="ku" tvg-logo="annes_quran.png" group-title="القرآن الكريم",قناة آمۆژگاری الإسلامية السنية
+https://app-live.org/live/3268334b/index.m3u8
+
+#EXTINF:-1 tvg-id="KTVEthraa.kw" tvg-country="KW" tvg-language="ar" tvg-logo="https://i.imgur.com/hqEbc49.png" group-title="القرآن الكريم",قناة إثراء الإسلامية (الكويت) HD
+https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="SA_HolyQuranRadio1080" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",Holy Quran Radio (1080p)
+https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SA_IqraaAfricaEurope1" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",Iqraa Africa & Europe (1080p)
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SA_IqraaArabic1080pNo" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",Iqraa Arabic (1080p) [Not 24/7]
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SA_IqraaQuran1080p" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",Iqraa Quran (1080p)
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SA_MakkahTV576p" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",Makkah TV (576p)
+https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
+
+#EXTINF:-1 tvg-id="quran.bahrain.tv" tvg-country="BH" tvg-language="ar" tvg-logo="https://i.imgur.com/er5hOK4.png" group-title="القرآن الكريم",قناة البحرين للقرآن الكريم HD
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="quran.sharjah.tv" tvg-country="AE" tvg-language="ar" tvg-logo="https://i.imgur.com/MxZlOvc.png" group-title="القرآن الكريم",قناة الشارقة للقرآن الكريم HD
+https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+
+#EXTINF:-1 tvg-id="quran.nidae.tv" tvg-country="SA" tvg-language="ar" tvg-logo="https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png" group-title="القرآن الكريم",إذاعة نداء الإسلام من مكة المكرمة (بث مرئي) HD
+https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dz.coran" tvg-country="DZ" tvg-language="ar" tvg-logo="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-09/coran.png" group-title="القرآن الكريم",إذاعة القرآن الكريم – الجزائر (Radio Coran Algérie)
 https://webradio1.tda.dz:8001/Coran_64K.mp3
 
+#EXTINF:-1 tvg-id="quran.cairo" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة القرآن الكريم من القاهرة (مصر)
+https://stream.radiojar.com/8s5u5tpdtwzuv
+
+#EXTINF:-1 tvg-id="quran.saudi.audio" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة القرآن الكريم – المملكة العربية السعودية
+https://stream.radiojar.com/0tpy1h0kxtzuv
+
+#EXTINF:-1 tvg-id="quran.sharjah.audio" tvg-country="AE" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة القرآن الكريم – الشارقة (الإمارات)
+https://svs.itworkscdn.net/smc4holyquranlive/smc4holyquran.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="quran.abdulbasit" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عبد الباسط عبد الصمد – المرتل 24/7
+https://backup.qurango.net/radio/abdulbasit_abdulsamad
+
+#EXTINF:-1 tvg-id="quran.abdulbasit.mojawwad" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عبد الباسط عبد الصمد – المجود 24/7
 https://backup.qurango.net/radio/abdulbasit_abdulsamad_mojawwad
+
+#EXTINF:-1 tvg-id="quran.abdulbasit.warsh" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عبد الباسط عبد الصمد – ورش عن نافع 24/7
+https://backup.qurango.net/radio/abdulbasit_abdulsamad_warsh
 
 #EXTINF:-1 tvg-id="quran.minshawi" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ محمد صديق المنشاوي – المرتل 24/7
 https://backup.qurango.net/radio/mohammed_siddiq_alminshawi
@@ -14,17 +94,38 @@ https://backup.qurango.net/radio/mahmoud_khalil_alhussary
 #EXTINF:-1 tvg-id="quran.hussary.mojawwad" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ محمود خليل الحصري – المجود 24/7
 https://backup.qurango.net/radio/mahmoud_khalil_alhussary_mojawwad
 
+#EXTINF:-1 tvg-id="quran.hussary.warsh" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ محمود خليل الحصري – ورش عن نافع 24/7
+https://backup.qurango.net/radio/mahmoud_khalil_alhussary_warsh
+
+#EXTINF:-1 tvg-id="quran.banna" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ محمود علي البنا – المرتل 24/7
+https://backup.qurango.net/radio/mahmoud_ali__albanna
+
+#EXTINF:-1 tvg-id="quran.banna.mojawwad" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ محمود علي البنا – المجود 24/7
+https://backup.qurango.net/radio/mahmoud_ali__albanna_mojawwad
+
+#EXTINF:-1 tvg-id="quran.mustafa.ismail" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ مصطفى إسماعيل 24/7
+https://backup.qurango.net/radio/mustafa_ismail
+
 #EXTINF:-1 tvg-id="quran.afasi" tvg-country="KW" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ مشاري راشد العفاسي 24/7
 https://qurango.net/radio/mishary_alafasi
 
-#EXTINF:-1 tvg-id="quran.maher" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ ماهر المعيقلي – الحرم المكي 24/7
-https://backup.qurango.net/radio/maher
+#EXTINF:-1 tvg-id="quran.sudais" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عبد الرحمن السديس – الحرم المكي 24/7
+https://backup.qurango.net/radio/abdulrahman_alsudaes
 
-#EXTINF:-1 tvg-id="quran.abbad" tvg-country="YE" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ فارس عباد 24/7
-https://backup.qurango.net/radio/fares_abbad
+#EXTINF:-1 tvg-id="quran.dosari" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ ياسر الدوسري – الحرم المكي 24/7
+https://backup.qurango.net/radio/yasser_aldosari
 
-#EXTINF:-1 tvg-id="quran.abkar" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ إدريس أبكر 24/7
-https://backup.qurango.net/radio/idrees_abkr
+#EXTINF:-1 tvg-id="quran.ali.jaber" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ علي جابر (رحمه الله) – الحرم المكي 24/7
+https://backup.qurango.net/radio/ali_jaber
+
+#EXTINF:-1 tvg-id="quran.huthaifi" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ علي بن عبد الرحمن الحذيفي – الحرم النبوي 24/7
+https://backup.qurango.net/radio/ali_alhuthaifi
+
+#EXTINF:-1 tvg-id="quran.qasim" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عبد المحسن القاسم – الحرم النبوي 24/7
+https://backup.qurango.net/radio/abdulmohsen_alqasim
+
+#EXTINF:-1 tvg-id="quran.budair" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ صلاح البدير – الحرم النبوي 24/7
+https://backup.qurango.net/radio/salah_albudair
 
 #EXTINF:-1 tvg-id="quran.ajmy" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ أحمد بن علي العجمي 24/7
 https://backup.qurango.net/radio/ahmad_alajmy
@@ -32,32 +133,173 @@ https://backup.qurango.net/radio/ahmad_alajmy
 #EXTINF:-1 tvg-id="quran.shatri" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ أبو بكر الشاطري 24/7
 https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri
 
-#EXTINF:-1 tvg-id="quran.dosari" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ ياسر الدوسري 24/7
-https://backup.qurango.net/radio/yasser_aldosari
-
 #EXTINF:-1 tvg-id="quran.qatami" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ ناصر القطامي 24/7
 https://backup.qurango.net/radio/nasser_alqatami
 
-#EXTINF:-1 tvg-id="quran.shuraim" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ سعود الشريم 24/7
-https://backup.qurango.net/radio/saud_alshuraim
+#EXTINF:-1 tvg-id="quran.abbad" tvg-country="YE" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ فارس عباد 24/7
+https://backup.qurango.net/radio/fares_abbad
 
-#EXTINF:-1 tvg-id="quran.sudais" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عبد الرحمن السديس 24/7
-https://backup.qurango.net/radio/abdulrahman_alsudaes
+#EXTINF:-1 tvg-id="quran.jaleel" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ خالد الجليل 24/7
+https://backup.qurango.net/radio/khalid_aljileel
 
-#EXTINF:-1 tvg-id="quran.tablawi" tvg-country="EG" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ محمد محمود الطبلاوي 24/7
-https://backup.qurango.net/radio/mohammad_altablaway
+#EXTINF:-1 tvg-id="quran.koushi" tvg-country="MA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة القارئ العيون الكوشي – ورش عن نافع 24/7
+https://backup.qurango.net/radio/aloyoon_alkoshi
 
-#EXTINF:-1 tvg-id="quran.alzain" tvg-country="SD" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ الزين محمد أحمد 24/7
-https://backup.qurango.net/radio/alzain_mohammad_ahmad
+#EXTINF:-1 tvg-id="quran.qazabri" tvg-country="MA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عمر القزابري – ورش عن نافع 24/7
+https://backup.qurango.net/radio/omar_alqazabri
 
-#EXTINF:-1 tvg-id="quran.salma" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة تلاوات خاشعة نادرة 24/7
-https://backup.qurango.net/radio/salma
+#EXTINF:-1 tvg-id="quran.soufi.susi" tvg-country="SO" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عبد الرشيد صوفي – السوسي عن أبي عمرو 24/7
+https://backup.qurango.net/radio/abdulrasheed_soufi_assosi
 
-#EXTINF:-1 tvg-id="quran.roqiah" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة آيات الرقية الشرعية 24/7
+#EXTINF:-1 tvg-id="quran.tunaiji" tvg-country="AE" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ خليفة الطنيجي 24/7
+https://backup.qurango.net/radio/khalifa_altunaiji
+
+#EXTINF:-1 tvg-id="quran.sayegh" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ توفيق الصايغ 24/7
+https://backup.qurango.net/radio/tawfeeq_assayegh
+
+#EXTINF:-1 tvg-id="quran.bukhatir" tvg-country="AE" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ صلاح بو خاطر 24/7
+https://backup.qurango.net/radio/slaah_bukhatir
+
+#EXTINF:-1 tvg-id="quran.qahtani" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ خالد القحطاني 24/7
+https://backup.qurango.net/radio/khaled_alqahtani
+
+#EXTINF:-1 tvg-id="quran.adel.rayan" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عادل ريان 24/7
+https://backup.qurango.net/radio/adel_ryyan
+
+#EXTINF:-1 tvg-id="quran.luhaidan" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ محمد اللحيدان 24/7
+https://backup.qurango.net/radio/mohammed_allohaidan
+
+#EXTINF:-1 tvg-id="quran.khayyat" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عبد الله خياط 24/7
+https://backup.qurango.net/radio/abdullah_khayyat
+
+#EXTINF:-1 tvg-id="quran.basfer" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ عبد الله بصفر 24/7
+https://backup.qurango.net/radio/abdullah_basfer
+
+#EXTINF:-1 tvg-id="quran.daghistani" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة الشيخ زكي داغستاني 24/7
+https://backup.qurango.net/radio/zaki_daghistani
+
+#EXTINF:-1 tvg-id="quran.bukhari" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة صحيح البخاري كامل 24/7
+https://backup.qurango.net/radio/saheh-bokharee
+
+#EXTINF:-1 tvg-id="quran.muslim" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة صحيح مسلم كامل 24/7
+https://backup.qurango.net/radio/saheh-muslim
+
+#EXTINF:-1 tvg-id="quran.riyad" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة رياض الصالحين 24/7
+https://backup.qurango.net/radio/riyad
+
+#EXTINF:-1 tvg-id="quran.roqyah" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة آيات الرقية الشرعية 24/7
 https://backup.qurango.net/radio/roqiah
 
-#EXTINF:-1 tvg-id="quran.tafseer" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة تفسير القرآن الكريم كاملاً 24/7
-https://backup.qurango.net/radio/tafseer
+#EXTINF:-1 tvg-id="quran.seerah" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة في ظلال السيرة النبوية العطرة 24/7
+https://backup.qurango.net/radio/fi_zilal_alsiyra
 
-#EXTINF:-1 tvg-id="quran.athkar" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة أذكار الصباح والمساء 24/7
-https://backup.qurango.net/radio/athkar_sabah
+#EXTINF:-1 tvg-id="quran.khashia" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة تلاوات خاشعة نادرة 24/7
+https://backup.qurango.net/radio/salma
+
+#EXTINF:-1 tvg-id="quran.mp3q.1" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة إبراهيم الأخضر 24/7
+https://backup.qurango.net/radio/ibrahim_alakdar
+
+#EXTINF:-1 tvg-id="quran.mp3q.4" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة أحمد الحواشي 24/7
+https://backup.qurango.net/radio/ahmad_alhawashi
+
+#EXTINF:-1 tvg-id="quran.mp3q.5" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة أحمد صابر 24/7
+https://backup.qurango.net/radio/ahmad_saber
+
+#EXTINF:-1 tvg-id="quran.mp3q.8" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة إدريس أبكر 24/7
+https://backup.qurango.net/radio/idrees_abkr
+
+#EXTINF:-1 tvg-id="quran.mp3q.10" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة القارئ ياسين 24/7
+https://backup.qurango.net/radio/alqaria_yassen
+
+#EXTINF:-1 tvg-id="quran.mp3q.13" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة جمال شاكر عبدالله 24/7
+https://backup.qurango.net/radio/jamal_shaker_abdullah
+
+#EXTINF:-1 tvg-id="quran.mp3q.15" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة خالد عبدالكافي 24/7
+https://backup.qurango.net/radio/khalid_abdulkafi
+
+#EXTINF:-1 tvg-id="quran.mp3q.17" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة سعد الغامدي 24/7
+https://backup.qurango.net/radio/saad_alghamdi
+
+#EXTINF:-1 tvg-id="quran.mp3q.19" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة سهل ياسين 24/7
+https://backup.qurango.net/radio/sahl_yassin
+
+#EXTINF:-1 tvg-id="quran.mp3q.21" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة سيد رمضان 24/7
+https://backup.qurango.net/radio/sayeed_ramadan
+
+#EXTINF:-1 tvg-id="quran.mp3q.22" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة شيرزاد عبدالرحمن طاهر 24/7
+https://backup.qurango.net/radio/shirazad_taher
+
+#EXTINF:-1 tvg-id="quran.mp3q.28" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالبارئ الثبيتي 24/7
+https://backup.qurango.net/radio/abdelbari_altoubayti
+
+#EXTINF:-1 tvg-id="quran.mp3q.29" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالبارئ محمد 24/7
+https://backup.qurango.net/radio/abdulbari_mohammad
+
+#EXTINF:-1 tvg-id="quran.mp3q.34" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالعزيز الأحمد 24/7
+https://backup.qurango.net/radio/abdul_aziz_alahmad
+
+#EXTINF:-1 tvg-id="quran.mp3q.35" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالله المطرود 24/7
+https://backup.qurango.net/radio/abdullah_almattrod
+
+#EXTINF:-1 tvg-id="quran.mp3q.38" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالله عواد الجهني 24/7
+https://backup.qurango.net/radio/abdullah_aljohany
+
+#EXTINF:-1 tvg-id="quran.mp3q.39" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالرشيد صوفي 24/7
+https://backup.qurango.net/radio/abdulrasheed_soufi_khalaf
+
+#EXTINF:-1 tvg-id="quran.mp3q.41" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالمحسن الحارثي 24/7
+https://backup.qurango.net/radio/abdulmohsin_alharthy
+
+#EXTINF:-1 tvg-id="quran.mp3q.43" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالمحسن العبيكان 24/7
+https://backup.qurango.net/radio/abdulmohsin_alobaikan
+
+#EXTINF:-1 tvg-id="quran.mp3q.44" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالهادي أحمد كناكري 24/7
+https://backup.qurango.net/radio/abdulhadi_kanakeri
+
+#EXTINF:-1 tvg-id="quran.mp3q.45" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عبدالودود حنيف 24/7
+https://backup.qurango.net/radio/abdulwadood_haneef
+
+#EXTINF:-1 tvg-id="quran.mp3q.47" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة علي الحذيفي 24/7
+https://backup.qurango.net/radio/ali_alhuthaifi_qalon
+
+#EXTINF:-1 tvg-id="quran.mp3q.49" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة علي حجاج السويسي 24/7
+https://backup.qurango.net/radio/ali_hajjaj_alsouasi
+
+#EXTINF:-1 tvg-id="quran.mp3q.56" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة هاني الرفاعي 24/7
+https://backup.qurango.net/radio/hani_arrifai
+
+#EXTINF:-1 tvg-id="quran.mp3q.57" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة وليد النائحي 24/7
+https://backup.qurango.net/radio/waleed_alnaehi
+
+#EXTINF:-1 tvg-id="quran.mp3q.59" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة ياسر القرشي 24/7
+https://backup.qurango.net/radio/yasser_alqurashi
+
+#EXTINF:-1 tvg-id="quran.mp3q.60" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة ياسر المزروعي 24/7
+https://backup.qurango.net/radio/yasser_almazroyee
+
+#EXTINF:-1 tvg-id="quran.mp3q.61" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة يحيى حوا 24/7
+https://backup.qurango.net/radio/yahya_hawwa
+
+#EXTINF:-1 tvg-id="quran.mp3q.62" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة يوسف الشويعي 24/7
+https://backup.qurango.net/radio/yousef_alshoaey
+
+#EXTINF:-1 tvg-id="quran.mp3q.67" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة محمد صالح عالم شاه 24/7
+https://backup.qurango.net/radio/mohammad_saleh_alim_shah
+
+#EXTINF:-1 tvg-id="quran.mp3q.68" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة محمد جبريل 24/7
+https://backup.qurango.net/radio/mohammed_jibreel
+
+#EXTINF:-1 tvg-id="quran.mp3q.71" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة محمد عبدالكريم 24/7
+https://backup.qurango.net/radio/mohammad_abdullkarem
+
+#EXTINF:-1 tvg-id="quran.mp3q.72" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة محمد عبدالحكيم سعيد العبدالله 24/7
+https://backup.qurango.net/radio/mohammad_alabdullah_albizi
+
+#EXTINF:-1 tvg-id="quran.mp3q.84" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة ماهر شخاشيرو 24/7
+https://backup.qurango.net/radio/maher_shakhashero
+
+#EXTINF:-1 tvg-id="quran.mp3q.86" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة خالد المهنا 24/7
+https://backup.qurango.net/radio/khalid_almohana
+
+#EXTINF:-1 tvg-id="quran.mp3q.87" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",إذاعة عادل الكلباني 24/7
+https://backup.qurango.net/radio/adel_alkhalbany

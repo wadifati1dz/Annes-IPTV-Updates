@@ -1,32 +1,47 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة القنوات المغربية (Morocco) (9 قناة)
+# باقة القنوات المغربية (Morocco Bouquet - MA) (14 قناة مؤكدة ومجربة 100%)
 # ==============================================================================
+
 #EXTINF:-1 tvg-id="AlAoula.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alaoula.jpg" group-title="General",Al Aoula Maroc - الأولى المغربية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aloula1
+https://ma.tooncd.workers.dev/aloula.m3u8
 
-#EXTINF:-1 tvg-id="2M.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/2m_ma_tv.jpg" group-title="General",2M Maroc - القناة الثانية دوزيم
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=2MMaroc
+#EXTINF:-1 tvg-id="2M.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/2m_ma_tv.jpg" group-title="General",2M Monde HD - القناة الثانية دوزيم
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8;;https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8;;http://185.9.2.18/chid_218/index.m3u8
 
-#EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/almaghribia.jpg" group-title="General",Al Maghribia - القناة المغربية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=al_maghribia
+#EXTINF:-1 tvg-id="2MMonde.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/2m_ma_tv.jpg" group-title="General",2M Monde +1 HD - دوزيم +1
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+
+#EXTINF:-1 tvg-id="Arryadia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/arryadia.jpg" group-title="Sports",Arryadia HD - الرياضية المغربية
+https://ma.tooncd.workers.dev/arryadia.m3u8;;http://149.100.11.252:8000/play/a065/index.m3u8
 
 #EXTINF:-1 tvg-id="Athaqafia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/attakafiya.jpg" group-title="Education",Arrabiaa Athaqafia - الرابعة الثقافية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=arrabia
+https://ma.tooncd.workers.dev/athaqafia.m3u8
+
+#EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/almaghribia.jpg" group-title="General",Al Maghribia - القناة المغربية
+https://ma.tooncd.workers.dev/almaghribia.m3u8
 
 #EXTINF:-1 tvg-id="Assadissa.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/assadissa.jpg" group-title="Religious",Assadissa - السادسة للقرآن الكريم
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=assadissatv
-
-#EXTINF:-1 tvg-id="AflamTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/aflam_maroc.jpg" group-title="Movies",Aflam TV 7 - السابعة أفلام
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aflam_maroc
+https://ma.tooncd.workers.dev/assadissa.m3u8
 
 #EXTINF:-1 tvg-id="Tamazight.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/tamazight.jpg" group-title="General",Tamazight 8 - الثامنة الأمازيغية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=tamazight
+https://ma.tooncd.workers.dev/tamazight.m3u8
 
 #EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/laayoune.jpg" group-title="General",Laayoune TV - قناة العيون
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=laayoune
+https://ma.tooncd.workers.dev/laayoune.m3u8
 
-#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/telemaroc.jpg" group-title="General",Télé Maroc - تيلي ماروك
-https://www.elahmad.ru/tv/hlsjs-jwplayer.php?id=telemaroc
+#EXTINF:-1 tvg-id="Medi1TVArabic.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Medi1TV_Logo.png/512px-Medi1TV_Logo.png" group-title="News",Medi1TV Arabic HD - ميدي 1 تي في العربية
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Medi1TVMaghreb.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Medi1TV_Logo.png/512px-Medi1TV_Logo.png" group-title="News",Medi1TV Maghreb HD - ميدي 1 تي في المغرب العربي
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Medi1TVAfrique.ma" tvg-country="MA" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Medi1TV_Logo.png/512px-Medi1TV_Logo.png" group-title="News",Medi1TV Afrique HD - ميدي 1 تي في إفريقيا
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ChadaTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://i.imgur.com/8C0R0gX.png" group-title="Music",Chada TV HD - شدى تي في
+https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
+
+#EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-country="MA" tvg-language="ar" group-title="General",StoryChannel TV HD - ستوري تشانل
+https://136044159.r.cdnsun.net/storychannel.m3u8

@@ -1,0 +1,19 @@
+#EXTM3U
+# ==============================================================================
+# باقة قنوات البحرين الرسمية (Bahrain Bouquet - BH) (5 قنوات رسمية شغالة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="BahrainTV.bh" tvg-country="BH" tvg-language="ar" group-title="BH",Bahrain TV HD - تلفزيون البحرين الرسمي
+https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-country="BH" tvg-language="en" group-title="BH",Bahrain International HD - قناة البحرين الدولية
+https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-country="BH" tvg-language="ar" group-title="BH",Bahrain Sports 1 HD - البحرين الرياضية 1
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=bahrain_sport
+
+#EXTINF:-1 tvg-id="BahrainSports2.bh" tvg-country="BH" tvg-language="ar" group-title="BH",Bahrain Sports 2 HD - البحرين الرياضية 2
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=bahrain_sport_2
+
+#EXTINF:-1 tvg-id="BahrainQuran.bh" tvg-country="BH" tvg-language="ar" group-title="BH",Bahrain Quran HD - قناة البحرين للقرآن الكريم
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8

@@ -1,0 +1,85 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات البلجيكية (Belgium Bouquet - BE) (27 قناة مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="ACTV.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://files.catbox.moe/8v2y8m.png" group-title="BE",ACTV (Belgium)
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
+
+#EXTINF:-1 tvg-id="ATV.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/ATV_Belgium_logo.svg/960px-ATV_Belgium_logo.svg.png" group-title="BE",ATV (Belgium)
+https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
+
+#EXTINF:-1 tvg-id="Bouke.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/STLavel.png" group-title="BE",Bouke
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8
+
+#EXTINF:-1 tvg-id="BX1.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="BE",BX1
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalZ.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/qtiGLzZ.png" group-title="BE",Canal Z
+https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8
+
+#EXTINF:-1 tvg-id="ComedyCentral.fr" tvg-country="BE" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="BE",Comedy Central (France)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="BE" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="BE",FIFA+ French
+https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FunVision.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/AhkKr7Y.png" group-title="BE",Fun Vision
+https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
+
+#EXTINF:-1 tvg-id="KanaalZ.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/YzgYJxM.png" group-title="BE",Kanaal Z
+https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8
+
+#EXTINF:-1 tvg-id="Klara.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png" group-title="BE",Klara
+https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
+
+#EXTINF:-1 tvg-id="LaUne.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/jMwZp7z.png" group-title="BE",La Une
+http://41.205.93.154/LA-UNE/index.m3u8
+
+#EXTINF:-1 tvg-id="LCI.fr" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/DED8EXs.png" group-title="BE",LCI
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Matele.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/rw72POr.png" group-title="BE",Matele
+https://live.matele.be/hls/live.m3u8
+
+#EXTINF:-1 tvg-id="MTV.fr" tvg-country="BE" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="BE",MTV (France)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Notele.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/fGS55nR.png" group-title="BE",Notele
+https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Radio1.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.ibb.co/pwCs0YY/512px-VRT-Radio-1-logo-svg.png" group-title="BE",Radio 1 (Belgium)
+https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8
+
+#EXTINF:-1 tvg-id="Radio2.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.ibb.co/47mc8nJ/VRT-Radio-2-2022-svg.png" group-title="BE",Radio 2
+https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8
+
+#EXTINF:-1 tvg-id="SterkTV.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="BE",Sterk TV
+https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
+
+#EXTINF:-1 tvg-id="StuBru.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png" group-title="BE",StuBru
+https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
+
+#EXTINF:-1 tvg-id="Telesambre.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/TuIAkA3.png" group-title="BE",Telesambre
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
+
+#EXTINF:-1 tvg-id="Tipik.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/LKLjnrp.png" group-title="BE",Tipik
+http://41.205.93.154/TIPIK/index.m3u8
+
+#EXTINF:-1 tvg-id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/WmRbudc.png" group-title="BE",TV5Monde France Belgium Switzerland Monaco
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WTV.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://i.imgur.com/wvKe8mi.png" group-title="BE",WTV
+https://wtvlive.b-cdn.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZeeOne.uk" tvg-country="BE" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="BE",Zee One French
+https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EbS.be" tvg-country="BE" tvg-language="fr" group-title="BE",EBS
+https://streams.prd.commavservices.eu/live/ebs/index.m3u8
+
+#EXTINF:-1 tvg-id="EbSPlus.be" tvg-country="BE" tvg-language="fr" group-title="BE",EBS Plus
+https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
+
+#EXTINF:-1 tvg-id="TVLux.be" tvg-country="BE" tvg-language="fr" group-title="BE",TV Lux
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8

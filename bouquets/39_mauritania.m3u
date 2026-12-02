@@ -1,0 +1,7 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات الموريتانية (Mauritania Bouquet - MR) (1 قناة مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="Sahara24.mr" tvg-country="MR" tvg-language="ar" tvg-logo="https://i.imgur.com/pnzWYwT.png" group-title="MR",Sahara 24 HD - صحراء 24 الموريتانية
+https://live.saharamedias.net:3317/live/shara24live.m3u8

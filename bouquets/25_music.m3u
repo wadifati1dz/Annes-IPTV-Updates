@@ -33,3 +33,575 @@ https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u
 
 #EXTINF:-1 tvg-id="QelloConcerts.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/qello.png" group-title="Music",Qello Concerts HD - كيلو كونسيرتس (حفلات موسيقية حية لكبار النجوم)
 https://jmp2.uk/plu-64240d3d466225000827412b.m3u8
+
+#EXTINF:-1 tvg-id="Mazzika.eg" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Mazzika - مزيكا (أحدث الكليبات المصرية والعربية)
+http://149.100.11.235:8080/Mazzika/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCMood.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",MBC Mood HD - إم بي سي مود (موسيقى عربية هادئة)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCFM.ae" tvg-country="AE" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",MBC FM HD - إم بي سي إف إم (الأغاني الخليجية)
+https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCLoud.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",MBC Loud FM - إم بي سي لاود (البوب العربي والعالمي)
+https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
+
+#EXTINF:-1 tvg-id="PanoramaFM.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Panorama FM HD - بانوراما إف إم
+https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8
+
+#EXTINF:-1 tvg-id="Tarab.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Tarab HD - قناة طرب (روائع الطرب العربي)
+https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Fairuz.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Fairuz HD - قناة فيروز 24/7
+https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MohammedAbdo.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Mohammed Abdo HD - قناة فنان العرب محمد عبده 24/7
+https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
+
+#EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Abdulmajeed Abdullah HD - قناة عبدالمجيد عبدالله 24/7
+https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
+
+#EXTINF:-1 tvg-id="RashidAlMajed.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Rashed Al Majed HD - قناة راشد الماجد 24/7
+https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8
+
+#EXTINF:-1 tvg-id="MajidAlMohandis.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Majid Al Mohandis HD - قناة ماجد المهندس 24/7
+https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RabehSaqer.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Rabeh Saqer HD - قناة رابح صقر 24/7
+https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JordanSongs.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Jordan Songs HD - أغاني أردنية 24/7
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArabicaTV.lb" tvg-country="LB" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Arabica TV - أرابيكا (الموسيقى العربية واللبنانية)
+http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
+
+#EXTINF:-1 tvg-id="mfm.lb" tvg-country="LB" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",MFM HD - إم إف إم لبنان
+https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OneFM.lb" tvg-country="LB" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",One FM - وان إف إم لبنان
+https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ElRadio9090FM.eg" tvg-country="EG" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",El Radio 9090 FM - الراديو 9090 (مصر)
+https://9090video.mobtada.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="JeddahRadio.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Jeddah Radio HD - إذاعة جدة (بث مرئي)
+https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8
+
+#EXTINF:-1 tvg-id="MosaiqueFM.tn" tvg-country="TN" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Mosaique FM HD - موزاييك إف إم تونس (بث مرئي)
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+
+#EXTINF:-1 tvg-id="MelodyFM.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Melody FM - ميلودي إف إم الأردن
+https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="M6Music.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",M6 Music HD - إم 6 ميوزيك (أشهر الأغاني الفرنسية والعالمية)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Melody.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",Melody FR - ميلودي (أغاني ومنوعات الزمن الجميل الفرنسية)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Mezzo.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",Mezzo - ميزو (الموسيقى الكلاسيكية والأوبرا والجاز)
+http://s7.merlive.am/Mezzo/index.m3u8
+
+#EXTINF:-1 tvg-id="TraceUrban.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",Trace Urban HD - تريس أوربان (هيب هوب وآر أند بي)
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FunVision.be" tvg-country="BE" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",Fun Radio Vision HD - فان راديو (الموسيقى الإلكترونية والدانس)
+https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
+
+#EXTINF:-1 tvg-id="DBMTV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",DBM TV HD - دي بي إم تي في
+https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="P2MTV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",P2M TV - بي 2 إم تي في
+https://vdo2.pro-fhi.net:3207/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="QwestTV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",Qwest TV HD - كويست تي في (الجاز والموسيقى العالمية)
+https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
+
+#EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",Qwest TV Jazz & Beyond HD - كويست جاز
+https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MTVLive.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",MTV Live HD - إم تي في لايف
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+
+#EXTINF:-1 tvg-id="VH1.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",VH1 HD - في إتش 1
+http://23.237.104.106:8080/USA_VH1/index.m3u8
+
+#EXTINF:-1 tvg-id="CMT.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",CMT HD - سي إم تي (موسيقى الكانتري)
+http://23.237.104.106:8080/USA_CMT/index.m3u8
+
+#EXTINF:-1 tvg-id="MTVBiggestPop.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",MTV Biggest Pop HD - إم تي في أكبر أغاني البوب
+https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+
+#EXTINF:-1 tvg-id="MTVSpankinNew.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",MTV Spankin' New HD - إم تي في الأغاني الجديدة
+https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
+
+#EXTINF:-1 tvg-id="MTVClassic.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",MTV Classic HD - إم تي في كلاسيك
+https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
+
+#EXTINF:-1 tvg-id="YoMTV.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Yo! MTV HD - يو إم تي في (هيب هوب كلاسيك)
+https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
+
+#EXTINF:-1 tvg-id="CMTEqualPlay.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",CMT Equal Play HD - سي إم تي إيكوال بلاي
+https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8
+
+#EXTINF:-1 tvg-id="VevoHipHop.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Vevo Hip Hop HD - فيفو هيب هوب
+https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8
+
+#EXTINF:-1 tvg-id="VevoRB.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Vevo R&B HD - فيفو آر أند بي
+https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
+
+#EXTINF:-1 tvg-id="VevoTrueSchool.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Vevo True School Hip-Hop - فيفو هيب هوب الكلاسيكي
+https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
+
+#EXTINF:-1 tvg-id="Totalmusic.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Totalmusic HD - توتال ميوزيك
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="Totalmusic80s.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Totalmusic 80s - توتال ميوزيك الثمانينات
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="Totalmusic2000s.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Totalmusic 2000s - توتال ميوزيك الألفينات
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="TotalmusicDance.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Totalmusic Dance - توتال ميوزيك دانس
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="TotalmusicConcerts.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Totalmusic Concerts - توتال ميوزيك حفلات
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="NOWRock.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",NOW Rock HD - ناو روك
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Now90s00s.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",NOW 90s & 00s HD - ناو التسعينات والألفينات
+https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Thats70s.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",That's 70s - أغاني السبعينات
+https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
+
+#EXTINF:-1 tvg-id="Thats80s.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",That's 80s - أغاني الثمانينات
+https://jmp2.uk/plu-69ef54f3c700cf0140272def.m3u8
+
+#EXTINF:-1 tvg-id="ClubbingTV.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Clubbing TV UK - كلابينغ تي في (موسيقى الدانس)
+https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="StingrayHitList.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Hit List HD - ستينغراي قائمة الأغاني الناجحة
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayPopAdult.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Pop Adult HD - ستينغراي بوب
+https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayNothinBut90s.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Nothin' But 90s HD - ستينغراي التسعينات
+https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayEverything80s.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Everything 80s HD - ستينغراي الثمانينات
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayRememberthe80s.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Remember the 80s - ستينغراي ذكريات الثمانينات
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
+
+#EXTINF:-1 tvg-id="StingrayFlashback70s.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Flashback 70s HD - ستينغراي السبعينات
+https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayJukeboxOldies.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Jukebox Oldies HD - ستينغراي الأغاني القديمة
+https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayClassicRock.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Classic Rock HD - ستينغراي روك كلاسيك
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayRockAlternative.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Rock Alternative HD - ستينغراي روك بديل
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayHotCountry.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Hot Country HD - ستينغراي كانتري
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingraySoulStorm.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Soul Storm HD - ستينغراي سول
+https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingraySmoothJazz.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Smooth Jazz HD - ستينغراي جاز هادئ
+https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayDJAZZ.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray DJAZZ HD - ستينغراي دي جاز
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayEasyListening.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Easy Listening HD - ستينغراي موسيقى هادئة
+https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayClassica.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Classica HD - ستينغراي الموسيقى الكلاسيكية
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayiConcerts.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray iConcerts HD - ستينغراي حفلات موسيقية
+https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
+
+#EXTINF:-1 tvg-id="StingrayKaraoke.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray Karaoke HD - ستينغراي كاريوكي
+https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="MovieMusicStingray.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Movie Music by Stingray HD - موسيقى الأفلام
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayTikTokRadio.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Stingray TikTok Radio HD - أغاني تيك توك
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594
+
+#EXTINF:-1 tvg-id="Classica.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",Classica HD - كلاسيكا (الموسيقى الكلاسيكية)
+https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8
+
+#EXTINF:-1 tvg-id="CaliforniaMusicChannel.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",California Music Channel HD - قناة كاليفورنيا للموسيقى
+https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CMCUSA.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",CMC-USA Country Music Channel - قناة الكانتري الأمريكية
+https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LIVExLIVE.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",LIVExLIVE HD - حفلات موسيقية مباشرة
+https://livestream.liveone.com/lc1/p1.m3u8
+
+#EXTINF:-1 tvg-id="30AMusic.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",30A Music - ثلاثون أ ميوزيك
+https://30a-tv.com/music.m3u8
+
+#EXTINF:-1 tvg-id="TVSMusicNetwork.us" tvg-country="US" tvg-language="en" tvg-logo="annes_music.png" group-title="Music",TVS Music Network - تي في إس ميوزيك
+https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
+
+# --- Global Music Channels (All Languages) ---
+#EXTINF:-1 tvg-id="4FunDance.pl" tvg-country="PL" tvg-logo="annes_music.png" group-title="Music",4 Fun Dance (PL)
+http://92.114.85.87:8018/play/a00k/index.m3u8
+
+#EXTINF:-1 tvg-id="4FunTV.pl" tvg-country="PL" tvg-logo="annes_music.png" group-title="Music",4 Fun TV (288p) (PL)
+https://stream.4fun.tv:8888/hls/4f.m3u8
+
+#EXTINF:-1 tvg-id="4Kurd.fr" tvg-country="FR" tvg-logo="annes_music.png" group-title="Music",4Kurd (FR)
+https://4kuhls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="4Music.fr" tvg-country="FR" tvg-logo="annes_music.png" group-title="Music",4 Music (FR)
+https://musichls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="7SMusic.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",7S Music (IN)
+https://cdn.pishow.tv/ott/live/1257/master.m3u8
+
+#EXTINF:-1 tvg-id="7XMusic.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",7X Music (IN)
+https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
+
+#EXTINF:-1 tvg-id="9XJalwa.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",9X Jalwa (IN)
+https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+
+#EXTINF:-1 tvg-id="9XM.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",9XM (IN)
+https://wiselp.wiseplayout.com/9XM/master.m3u8
+
+#EXTINF:-1 tvg-id="13Festival.cl" tvg-country="CL" tvg-logo="annes_music.png" group-title="Music",13 Festival (CL)
+https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
+
+#EXTINF:-1 tvg-id="7080TV.it" tvg-country="IT" tvg-logo="annes_music.png" group-title="Music",70-80 TV (IT)
+https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
+
+#EXTINF:-1 tvg-id="88Stereo.cr" tvg-country="CR" tvg-logo="annes_music.png" group-title="Music",88 Stereo (CR)
+http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="981PearlFM.sx" tvg-country="SX" tvg-logo="annes_music.png" group-title="Music",98.1 Pearl FM (SX)
+https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
+
+#EXTINF:-1 tvg-id="360TuneBox.nl" tvg-country="NL" tvg-logo="annes_music.png" group-title="Music",360TuneBox (NL)
+https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PlusMaisUm.br" tvg-country="BR" tvg-logo="annes_music.png" group-title="Music",+MaisUm (BR)
+https://stream.ichibansys.com:3230/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-id="A2iMusic.sn" tvg-country="SN" tvg-logo="annes_music.png" group-title="Music",A2i Music (SN)
+https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AaryaaTV.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",Aaryaa TV (IN)
+https://stream.ottlive.co.in/aryatvtamil/index.m3u8
+
+#EXTINF:-1 tvg-id="ACECountryRadio.us" tvg-country="US" tvg-logo="annes_music.png" group-title="Music",ACE Country Radio KPVM-LD (US)
+https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ActivaTV.es" tvg-country="ES" tvg-logo="annes_music.png" group-title="Music",Activa TV (ES)
+https://streamtv.mediasector.es/hls/activatv/index.m3u8
+
+#EXTINF:-1 tvg-id="AdriaMusicTelevision.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",Adria Music Television (DE)
+https://adriaapp.b-cdn.net/1080p/index.m3u8
+
+#EXTINF:-1 tvg-id="AFNTV.ir" tvg-country="IR" tvg-logo="annes_music.png" group-title="Music",AFN TV (IR)
+https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AfrobeatTVEntertainment.uk" tvg-country="UK" tvg-logo="annes_music.png" group-title="Music",Afrobeat TV Entertainment (UK)
+https://stream.ecable.tv/afrobeats/index.m3u8
+
+#EXTINF:-1 tvg-id="AlbKanaleMusicTV.al" tvg-country="AL" tvg-logo="annes_music.png" group-title="Music",AlbKanale Music TV HD (AL)
+https://albportal.net/albkanalemusic.m3u8
+
+#EXTINF:-1 tvg-id="AlcanceFMPLAYTV.py" tvg-country="PY" tvg-logo="annes_music.png" group-title="Music",Alcance FM PLAY TV (PY)
+https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
+
+#EXTINF:-1 tvg-id="AlternaTV.ar" tvg-country="AR" tvg-logo="annes_music.png" group-title="Music",AlternaTV (AR)
+https://tv.alterna.ar/web/live.m3u8
+
+#EXTINF:-1 tvg-id="AMC.af" tvg-country="AF" tvg-logo="annes_music.png" group-title="Music",AMC (Afghanistan) (AF)
+https://amchls.wns.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="AntenneKaernten.at" tvg-country="AT" tvg-logo="annes_music.png" group-title="Music",Antenne Kaernten (AT)
+https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AntenneSteiermark.at" tvg-country="AT" tvg-logo="annes_music.png" group-title="Music",Antenne Steiermark (AT)
+https://60efd7a2b4d02.streamlock.net/a_steiermark/ngrp:livestream_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AtomicAcademyTV.ro" tvg-country="RO" tvg-logo="annes_music.png" group-title="Music",Atomic Academy TV (RO)
+https://atomic.streamnet.ro/academia.m3u8
+
+#EXTINF:-1 tvg-id="AtomicTV.ro" tvg-country="RO" tvg-logo="annes_music.png" group-title="Music",Atomic TV (RO)
+https://atomic.streamnet.ro/atomictv.m3u8
+
+#EXTINF:-1 tvg-id="Audiokiss.bo" tvg-country="BO" tvg-logo="annes_music.png" group-title="Music",Audiokiss (BO)
+https://master.tucableip.com/audiokisstv/index.m3u8
+
+#EXTINF:-1 tvg-id="AvangTV.us" tvg-country="US" tvg-logo="annes_music.png" group-title="Music",Avang TV (US)
+https://hls.avang.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="AXSTV.us" tvg-country="US" tvg-logo="annes_music.png" group-title="Music",AXS TV (US)
+https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
+
+#EXTINF:-1 tvg-id="AzaharesRadiovisualMultimedia.ar" tvg-country="AR" tvg-logo="annes_music.png" group-title="Music",Azahares Radiovisual Multimedia (AR)
+https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BabyTime.ru" tvg-country="RU" tvg-logo="annes_music.png" group-title="Music",Baby Time (RU)
+http://178.134.1.158:8081/babytime/index.m3u8
+
+#EXTINF:-1 tvg-id="BalleBalle.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",Balle Balle (IN)
+https://mcncdndigital.com/worldpunjabitv/index.m3u8
+
+#EXTINF:-1 tvg-id="BalleBalle.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",Balle Balle HD (IN)
+https://mcncdndigital.com/balleballetv/index.m3u8
+
+#EXTINF:-1 tvg-id="Bandamax.mx" tvg-country="MX" tvg-logo="annes_music.png" group-title="Music",Bandamax (MX)
+http://181.78.106.127:5000/play/ca064/index.m3u8
+
+#EXTINF:-1 tvg-id="BarazaTV.gr" tvg-country="GR" tvg-logo="annes_music.png" group-title="Music",Baraza TV (GR)
+https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="BarazaTVDeepHouse.gr" tvg-country="GR" tvg-logo="annes_music.png" group-title="Music",Baraza TV Deep House (GR)
+https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BarazaTVRelaxing.gr" tvg-country="GR" tvg-logo="annes_music.png" group-title="Music",Baraza TV Relaxing (GR)
+https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BeatsRadio.ar" tvg-country="AR" tvg-logo="annes_music.png" group-title="Music",Beats Radio (AR)
+https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
+
+#EXTINF:-1 tvg-id="BEATTV.nl" tvg-country="NL" tvg-logo="annes_music.png" group-title="Music",BEATTV (NL)
+https://tv.beatfm.nl/live.m3u8
+
+#EXTINF:-1 tvg-id="BestofDanceTV.ee" tvg-country="EE" tvg-logo="annes_music.png" group-title="Music",Best of Dance TV (EE)
+https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
+
+#EXTINF:-1 tvg-id="BibelTVMusik.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",Bibel TV Musik (DE)
+https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BOKTV.za" tvg-country="ZA" tvg-logo="annes_music.png" group-title="Music",BOKTV (ZA)
+https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
+
+#EXTINF:-1 tvg-id="BoogleBollywood.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",Boogle Bollywood (IN)
+https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+
+#EXTINF:-1 tvg-id="BoomTV.ro" tvg-country="RO" tvg-logo="annes_music.png" group-title="Music",Boom TV (RO)
+https://tvboom.ro/live-tv/live.m3u8
+
+#EXTINF:-1 tvg-id="BotflixRadioo.us" tvg-country="US" tvg-logo="annes_music.png" group-title="Music",Botflix Radioo (US)
+https://hls.botflix.tv/radioo/index.m3u8
+
+#EXTINF:-1 tvg-id="BPXTVRadio.us" tvg-country="US" tvg-logo="annes_music.png" group-title="Music",BPX TV Radio (US)
+https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BRIDGE.ru" tvg-country="RU" tvg-logo="annes_music.png" group-title="Music",BRIDGE (RU)
+http://178.134.1.158:8081/BRIDGE/index.m3u8
+
+#EXTINF:-1 tvg-id="BRIDGERock.ru" tvg-country="RU" tvg-logo="annes_music.png" group-title="Music",BRIDGE Rock (RU)
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+
+#EXTINF:-1 tvg-id="BTATV.ve" tvg-country="VE" tvg-logo="annes_music.png" group-title="Music",BTA TV (VE)
+https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
+
+#EXTINF:-1 tvg-id="BuenisimaRadioTV.co" tvg-country="CO" tvg-logo="annes_music.png" group-title="Music",Buenisima Radio TV (CO)
+https://canal.mediaserver.com.co/live/buenisimatv.m3u8
+
+#EXTINF:-1 tvg-id="CadenaElite.es" tvg-country="ES" tvg-logo="annes_music.png" group-title="Music",Cadena Elite (ES)
+https://cloudvideo.servers10.com:8081/8004/index.m3u8
+
+#EXTINF:-1 tvg-id="CCTV11.cn" tvg-country="CN" tvg-logo="annes_music.png" group-title="Music",CCTV-11 (CN)
+http://74.91.26.218:82/live/cctv11hd.m3u8
+
+#EXTINF:-1 tvg-id="CCTV15.cn" tvg-country="CN" tvg-logo="annes_music.png" group-title="Music",CCTV-15 (CN)
+http://74.91.26.218:82/live/cctv15hd.m3u8
+
+#EXTINF:-1 tvg-id="CCTVStormMusic.cn" tvg-country="CN" tvg-logo="annes_music.png" group-title="Music",CCTV-Storm Music (CN)
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+
+#EXTINF:-1 tvg-id="CEACOMTV.bo" tvg-country="BO" tvg-logo="annes_music.png" group-title="Music",CEACOM TV (BO)
+https://eu1.servers10.com:8081/ceacom/index.m3u8
+
+#EXTINF:-1 tvg-id="ChamameTV.ar" tvg-country="AR" tvg-logo="annes_music.png" group-title="Music",Chamame TV (AR)
+https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ChocolateFM.cl" tvg-country="CL" tvg-logo="annes_music.png" group-title="Music",Chocolate FM (CL)
+https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CityEdenBirmaPlay.ru" tvg-country="RU" tvg-logo="annes_music.png" group-title="Music",City Eden Birma Play (RU)
+https://cityeden.catcast.tv/content/34364/index.m3u8
+
+#EXTINF:-1 tvg-id="CityEdenClassicMusic.ru" tvg-country="RU" tvg-logo="annes_music.png" group-title="Music",City Eden Classic Music (RU)
+https://cityeden.catcast.tv/content/47400/index.m3u8
+
+#EXTINF:-1 tvg-id="CityEdenPlay.ru" tvg-country="RU" tvg-logo="annes_music.png" group-title="Music",City Eden Play (RU)
+https://cityeden.catcast.tv/content/34100/index.m3u8
+
+#EXTINF:-1 tvg-id="CityEdenSirtakiTV.ru" tvg-country="RU" tvg-logo="annes_music.png" group-title="Music",City Eden Sirtaki TV (RU)
+https://cityeden.catcast.tv/content/46421/index.m3u8
+
+#EXTINF:-1 tvg-id="CityTV.bg" tvg-country="BG" tvg-logo="annes_music.png" group-title="Music",City TV (Bulgaria) (BG)
+https://tv.city.bg/play/tshls/citytv/index.m3u8
+
+#EXTINF:-1 tvg-id="CKNOFM.ca" tvg-country="CA" tvg-logo="annes_music.png" group-title="Music",CKNO-FM (616p) (CA)
+https://videostream.jpbgdigital.com/NOWTV.m3u8
+
+#EXTINF:-1 tvg-id="CMCTV.hr" tvg-country="HR" tvg-logo="annes_music.png" group-title="Music",CMC TV (HR)
+https://stream.cmctv.hr:49998/cmc/live.m3u8
+
+#EXTINF:-1 tvg-id="CompanyTV.it" tvg-country="IT" tvg-logo="annes_music.png" group-title="Music",Company TV (IT)
+https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
+
+#EXTINF:-1 tvg-id="ConectaTV.mx" tvg-country="MX" tvg-logo="annes_music.png" group-title="Music",Conecta TV (MX)
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+
+#EXTINF:-1 tvg-id="CoolFM989.aw" tvg-country="AW" tvg-logo="annes_music.png" group-title="Music",Cool FM 98.9 (AW)
+https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="CumbiaMix.ar" tvg-country="AR" tvg-logo="annes_music.png" group-title="Music",Cumbia Mix (AR)
+https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
+
+#EXTINF:-1 tvg-id="DanceFM.cl" tvg-country="CL" tvg-logo="annes_music.png" group-title="Music",Dance FM (CL)
+https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DanceTelevision.nl" tvg-country="NL" tvg-logo="annes_music.png" group-title="Music",Dance Television (NL)
+https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
+
+#EXTINF:-1 tvg-id="DanceHits80.ru" tvg-country="RU" tvg-logo="annes_music.png" group-title="Music",DanceHits80 (RU)
+http://dancehits80.denvs.ru:8080/index.m3u8
+
+#EXTINF:-1 tvg-id="DanceTVAlgorhythm.ee" tvg-country="EE" tvg-logo="annes_music.png" group-title="Music",DanceTV Algorhythm (EE)
+https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
+
+#EXTINF:-1 tvg-id="DanceTVDeepHouseDistrict.ee" tvg-country="EE" tvg-logo="annes_music.png" group-title="Music",DanceTV Deep House District (EE)
+https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
+
+#EXTINF:-1 tvg-id="DanceTVHouseFloor.ee" tvg-country="EE" tvg-logo="annes_music.png" group-title="Music",DanceTV House Floor (EE)
+https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
+
+#EXTINF:-1 tvg-id="DanceTVTechnoWarehouse.ee" tvg-country="EE" tvg-logo="annes_music.png" group-title="Music",DanceTV Techno Warehouse (EE)
+https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
+
+#EXTINF:-1 tvg-id="DASDING908.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",DASDING 90.8 (DE)
+https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
+
+#EXTINF:-1 tvg-id="DeluxeDance.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",Deluxe Dance (DE)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+
+#EXTINF:-1 tvg-id="DeluxeLounge.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",Deluxe Lounge (DE)
+https://jmp2.uk/stvp-CHAJ0500413A
+
+#EXTINF:-1 tvg-id="DeluxeMusic.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",Deluxe Music (DE)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+
+#EXTINF:-1 tvg-id="DeluxeRap.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",Deluxe Rap (DE)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+
+#EXTINF:-1 tvg-id="DhoolTV.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",Dhool TV (IN)
+https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DhoomMusic.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",Dhoom Music (IN)
+https://cdn.pishow.tv/ott/live/1456/master.m3u8
+
+#EXTINF:-1 tvg-id="DiscoPoloMusic.pl" tvg-country="PL" tvg-logo="annes_music.png" group-title="Music",Disco Polo Music (PL)
+http://92.114.85.87:8014/play/a007/index.m3u8
+
+#EXTINF:-1 tvg-id="DMF.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",DMF (DE)
+https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DreamTurk.tr" tvg-country="TR" tvg-logo="annes_music.png" group-title="Music",Dream Turk (TR)
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DSTV.bg" tvg-country="BG" tvg-logo="annes_music.png" group-title="Music",DSTV (Bulgaria) (614p) (BG)
+http://46.249.95.140:8081/hls/data.m3u8
+
+#EXTINF:-1 tvg-id="E40.py" tvg-country="PY" tvg-logo="annes_music.png" group-title="Music",E40 (PY)
+https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
+
+#EXTINF:-1 tvg-id="EBSMusika.us" tvg-country="US" tvg-logo="annes_music.png" group-title="Music",EBS Musika (US)
+https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8
+
+#EXTINF:-1 tvg-id="EllinikosFM.gr" tvg-country="GR" tvg-logo="annes_music.png" group-title="Music",Ellinikos FM (GR)
+https://rtmp.win:3603/live/ellinikosfmlive.m3u8
+
+#EXTINF:-1 tvg-id="EMITV.ro" tvg-country="RO" tvg-logo="annes_music.png" group-title="Music",EMI TV (RO)
+https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
+
+#EXTINF:-1 tvg-id="EpicMusic.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",Epic Music (IN)
+https://fta.ektv.in/live/469/master.m3u8
+
+#EXTINF:-1 tvg-id="EpicMusic.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",Epic Music Digital (IN)
+https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EskaRockTV.pl" tvg-country="PL" tvg-logo="annes_music.png" group-title="Music",Eska Rock TV (PL)
+http://92.114.85.87:8016/play/a005/index.m3u8
+
+#EXTINF:-1 tvg-id="EskaTV.pl" tvg-country="PL" tvg-logo="annes_music.png" group-title="Music",Eska TV (PL)
+http://92.114.85.87:8018/play/a00h/index.m3u8
+
+#EXTINF:-1 tvg-id="EskaTVExtra.pl" tvg-country="PL" tvg-logo="annes_music.png" group-title="Music",Eska TV Extra (PL)
+http://92.114.85.87:8016/play/a008/index.m3u8
+
+#EXTINF:-1 tvg-id="ETVBeats.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",ETV Beats (IN)
+https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ETVMusic.in" tvg-country="IN" tvg-logo="annes_music.png" group-title="Music",ETV Music (IN)
+https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
+
+#EXTINF:-1 tvg-id="EuroIndieMusicChartTV.it" tvg-country="IT" tvg-logo="annes_music.png" group-title="Music",Euro Indie Music Chart TV (IT)
+http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FalastiniTV.ps" tvg-country="PS" tvg-logo="annes_music.png" group-title="Music",Falastini TV (PS)
+https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Fame95FM.jm" tvg-country="JM" tvg-logo="annes_music.png" group-title="Music",Fame95 FM (614p) (JM)
+https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8
+
+#EXTINF:-1 tvg-id="FavoritTV2.ro" tvg-country="RO" tvg-logo="annes_music.png" group-title="Music",Favorit TV2 (RO)
+http://91.235.165.117:8002/play/a00o/index.m3u8
+
+#EXTINF:-1 tvg-id="FiestaTV.co" tvg-country="CO" tvg-logo="annes_music.png" group-title="Music",Fiesta TV (CO)
+https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
+
+#EXTINF:-1 tvg-id="FinestTV.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",Finest TV (288p) (DE)
+https://media.finest.tv/hls/live.m3u8
+
+#EXTINF:-1 tvg-id="FMITALIA.it" tvg-country="IT" tvg-logo="annes_music.png" group-title="Music",FM ITALIA (IT)
+https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FMMundo.ec" tvg-country="EC" tvg-logo="annes_music.png" group-title="Music",FM Mundo (EC)
+https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FMPlusTV.cl" tvg-country="CL" tvg-logo="annes_music.png" group-title="Music",FM Plus TV (CL)
+https://v2.tustreaming.cl/fmplus/index.m3u8
+
+#EXTINF:-1 tvg-id="FMTV.uk" tvg-country="UK" tvg-logo="annes_music.png" group-title="Music",FMTV (UK)
+https://s2.tvdatta.com:3307/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-id="FolkKlubTV.au" tvg-country="AU" tvg-logo="annes_music.png" group-title="Music",Folk Klub TV (AU)
+http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
+
+#EXTINF:-1 tvg-id="FolkTV.mk" tvg-country="MK" tvg-logo="annes_music.png" group-title="Music",Folk TV (MK)
+https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
+
+#EXTINF:-1 tvg-id="FolkloreTV.pe" tvg-country="PE" tvg-logo="annes_music.png" group-title="Music",Folklore TV (PE)
+https://play.folkloretv.pe/StreamSD/index.m3u8
+
+#EXTINF:-1 tvg-id="FolxMusicTelevision.de" tvg-country="DE" tvg-logo="annes_music.png" group-title="Music",Folx Music Television (DE)
+https://folxapp.b-cdn.net/1080p/index.m3u8
+
+#EXTINF:-1 tvg-id="FolxSlovenija.si" tvg-country="SI" tvg-logo="annes_music.png" group-title="Music",Folx Slovenija (SI)
+https://folxsloapp.b-cdn.net/1080p/index.m3u8
+

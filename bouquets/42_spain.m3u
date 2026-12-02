@@ -1,0 +1,304 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات الإسبانية (Spain Bouquet - ES) (100 قناة مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="24Horas.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="ES",24 Horas
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+
+#EXTINF:-1 tvg-id="24HorasCatalunya.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="ES",24 Horas Catalunya
+https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png" group-title="ES",3CatInfo
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="7TV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rnzMR9R.png" group-title="ES",7TV Malaga
+https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8
+
+#EXTINF:-1 tvg-id="7TV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rnzMR9R.png" group-title="ES",7TV Sevilla
+https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8
+
+#EXTINF:-1 tvg-id="APunt.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Logotip_d%27%C3%80_Punt_%282017-%29.svg/960px-Logotip_d%27%C3%80_Punt_%282017-%29.svg.png" group-title="ES",A Punt
+https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8
+
+#EXTINF:-1 tvg-id="BonDiaTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/VgRCu2U.png" group-title="ES",Bon Dia TV
+https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="CanalSur2.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Canal_Sur_2_-_2017_logo.png/500px-Canal_Sur_2_-_2017_logo.png" group-title="ES",Canal Sur 2
+https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CanalSurAndalucia.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/lznnA4v.png" group-title="ES",Canal Sur Andalucia
+https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
+
+#EXTINF:-1 tvg-id="CanalSurNoticias.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/A3JscwS.png" group-title="ES",Canal Sur Noticias
+https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ElToroTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png" group-title="ES",El Toro TV
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+
+#EXTINF:-1 tvg-id="ETB1On.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/52/Logo_ETB1_On_2026.svg" group-title="ES",ETB1 On
+https://cdn1.etbon.eus/etb1on/index.m3u8
+
+#EXTINF:-1 tvg-id="ETB2On.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_ETB2_On_2026.svg" group-title="ES",ETB2 On
+https://cdn1.etbon.eus/etb2on/index.m3u8
+
+#EXTINF:-1 tvg-id="GaliciaTVEuropa.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/dvkzH8n.png" group-title="ES",Galicia TV Europa
+https://crtvg-europa.flumotion.cloud/playlist.m3u8
+
+#EXTINF:-1 tvg-id="La2Canarias.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png" group-title="ES",La 2 Canarias
+https://ztnr.rtve.es/ztnr/5468585.m3u8
+
+#EXTINF:-1 tvg-id="La2Catalunya.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.ibb.co/Lztt9rgr/La-2-Catalunya.png" group-title="ES",La 2 Catalunya
+https://ztnr.rtve.es/ztnr/3987218.m3u8
+
+#EXTINF:-1 tvg-id="Telemadrid.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png" group-title="ES",Telemadrid HD
+https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="TelevisionCanaria.es" tvg-country="ES" tvg-language="es" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" group-title="ES",Television Canaria
+https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Esport3.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png" group-title="ES",Esport3 Originals
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="ES",FIFA+ Spain
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVGasolina.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/65bd0f53dc10a40008e68b96/colorLogoPNG_1747382175081.png" group-title="ES",Pluto TV Gasolina
+https://jmp2.uk/plu-65bd0f53dc10a40008e68b96.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVMotor.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoPNG.png" group-title="ES",Pluto TV Motor (Germany)
+https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
+
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="ES",Real Madrid TV English
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
+
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="ES",Red Bull TV ES
+https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SevillaFCTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/yujGVbm.png" group-title="ES",Sevilla FC TV
+https://open.http.mp.streamamg.com/p/3001314/sp/300131400/playManifest/entryId/0_ye0b8tc0/format/applehttp/protocol/https/uiConfId/30026292/a.m3u8
+
+#EXTINF:-1 tvg-id="VinxTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="ES",Vinx TV
+https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+
+#EXTINF:-1 tvg-id="ArchivosForenses.us" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/Pxrl9Ug.png" group-title="ES",Archivos Forenses
+https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
+
+#EXTINF:-1 tvg-id="AXNWhite.us" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="ES",AXN White (United States)
+https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8
+
+#EXTINF:-1 tvg-id="BBCDrama.uk" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="ES",BBC Drama
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CineFriki.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/b3Ospym.png" group-title="ES",Cine Friki
+https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+
+#EXTINF:-1 tvg-id="CineWestern.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/2UROzSc.png" group-title="ES",Cine Western (Spain)
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
+
+#EXTINF:-1 tvg-id="ComediaalobestiadePlutoTV.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/68de3db35fc0afe85de0b843/colorLogoPNG_1759402494389.png" group-title="ES",Comedia a lo bestia de Pluto TV
+https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVAnimales.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/600ae6a78d801e0007117d21/colorLogoPNG.png" group-title="ES",Pluto TV Animales
+https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVCineComedia.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/colorLogoPNG_1769092378955.png" group-title="ES",Pluto TV Cine Comedia (Germany)
+https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVCinedeautor.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/60cc807324d60a0007708dc8/colorLogoPNG.png" group-title="ES",Pluto TV Cine de autor
+https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVCineRomantico.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5f1ac9a2d3611d0007a844bb/colorLogoPNG_1747044085204.png" group-title="ES",Pluto TV Cine Romantico
+https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVCocina.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5f1acdaa8ba90f0007d5e760/colorLogoPNG.png" group-title="ES",Pluto TV Cocina
+https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVComediamadeinSpain.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5f1abce155a03d0007718834/colorLogoPNG.png" group-title="ES",Pluto TV Comedia made in Spain
+https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVComediasRomanticas.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/655b5d865812e80008843bd1/colorLogoPNG_1747044085522.png" group-title="ES",Pluto TV Comedias Romanticas
+https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVDiseno.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/64db2e0835425100080f2f5a/colorLogoPNG.png" group-title="ES",Pluto TV Diseno
+https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVGoreSlasher.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/66b0dfa1d512590008bfa7fd/colorLogoPNG.png" group-title="ES",Pluto TV Gore & Slasher
+https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVHistoria.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png" group-title="ES",Pluto TV Historia (Germany)
+https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVImpacto.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/68adc697116b783a33f99e6c/colorLogoPNG_1760448745473.png" group-title="ES",Pluto TV Impacto
+https://jmp2.uk/plu-68adc697116b783a33f99e6c.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVInvasionAlien.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/654a35ce346f420008d5c36e/colorLogoPNG.png" group-title="ES",Pluto TV Invasion Alien
+https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVKDrama.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/6475bfec536e0c0008858e9f/colorLogoPNG.png" group-title="ES",Pluto TV K-Drama
+https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVKidsClassics.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png" group-title="ES",Pluto TV Kids Classics
+https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVMelrosePlace.us" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/hXDj0fV.png" group-title="ES",Pluto TV Melrose Place
+https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVPsycho.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/65ce480a78df2200131c597b/colorLogoPNG.png" group-title="ES",Pluto TV Psycho
+https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVSeriescriminales.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/65cf6ab58145cb0008129ca8/colorLogoPNG.png" group-title="ES",Pluto TV Series criminales
+https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVTeen.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/63eb944dc111bc0008fe7021/colorLogoPNG_1761820520562.png" group-title="ES",Pluto TV Teen
+https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVTelenovelasClasicas.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoPNG.png" group-title="ES",Pluto TV Telenovelas Clasicas
+https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVWestern.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/630dd3b2605f140007e002f5/colorLogoPNG_1732030684562.png" group-title="ES",Pluto TV Western ES
+https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVZombies.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png" group-title="ES",Pluto TV Zombies
+https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
+
+#EXTINF:-1 tvg-id="SensaCineTVxPluto.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/676e7b4a4bd636000819c6a7/colorLogoPNG_1748957675934.png" group-title="ES",SensaCine TV x Pluto
+https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
+
+#EXTINF:-1 tvg-id="ActivaTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/VCUZKiw.png" group-title="ES",Activa TV
+https://streamtv.mediasector.es/hls/activatv/index.m3u8
+
+#EXTINF:-1 tvg-id="BobEsponja.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png" group-title="ES",Bob Esponja
+https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
+
+#EXTINF:-1 tvg-id="CadenaElite.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/3yeGDTP.png" group-title="ES",Cadena Elite
+https://cloudvideo.servers10.com:8081/8004/index.m3u8
+
+#EXTINF:-1 tvg-id="Clan.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="ES",Clan
+https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+
+#EXTINF:-1 tvg-id="DetectiveConan.us" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512" group-title="ES",Detective Conan
+https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
+
+#EXTINF:-1 tvg-id="LiraTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/hBswXYZ.png" group-title="ES",LiraTV
+https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-country="ES" tvg-language="es" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="ES",Mr Bean Animated ES
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MTVEmbarazadaalos16.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5f98537a5a4341000733aefe/colorLogoPNG.png" group-title="ES",MTV Embarazada a los 16
+https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8
+
+#EXTINF:-1 tvg-id="MTVJerseys.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/62ac3d7dc23b400008ae5b5a/colorLogoPNG.png" group-title="ES",MTV Jerseys
+https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8
+
+#EXTINF:-1 tvg-id="MTVOriginals.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5f1aadf373bed3000794d1d7/colorLogoPNG.png" group-title="ES",MTV Originals
+https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8
+
+#EXTINF:-1 tvg-id="MTVVerguenzaajena.de" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/63eb9495a8b227000841bf64/colorLogoPNG.png" group-title="ES",MTV Verguenza ajena
+https://jmp2.uk/plu-63eb9495a8b227000841bf64.m3u8
+
+#EXTINF:-1 tvg-id="MusicTVGranada.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.ibb.co/Swd9NP7n/music-tv-granada.png" group-title="ES",Music TV Granada
+https://cloudvideo.servers10.com:8081/8032/index.m3u8
+
+#EXTINF:-1 tvg-id="Onda15TV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/mUrZz9O.png" group-title="ES",Onda 15 TV
+https://cloudvideo.servers10.com:8081/8034/index.m3u8
+
+#EXTINF:-1 tvg-id="OndaValenciaTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/6HxLUQd.png" group-title="ES",Onda Valencia TV
+https://cloudvideo.servers10.com:8081/8116/index.m3u8
+
+#EXTINF:-1 tvg-id="POPWorldTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/LQB6G3s.jpg" group-title="ES",POP World TV
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+
+#EXTINF:-1 tvg-id="RTVVida.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/EqUfEAh.png" group-title="ES",RTV Vida
+https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
+
+#EXTINF:-1 tvg-id="SolMusica.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rbJrmPw.png" group-title="ES",Sol Musica
+https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
+
+#EXTINF:-1 tvg-id="SpektraTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/0zCt8e4.png" group-title="ES",SpektraTV
+https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
+
+#EXTINF:-1 tvg-id="TVGCativos.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rS9i9RL.png" group-title="ES",TVG Cativos
+https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVGMocinos.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rS9i9RL.png" group-title="ES",TVG Mocinos
+https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVGPequerrechos.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rS9i9RL.png" group-title="ES",TVG Pequerrechos
+https://crtvg-xabarinr1-schlive.flumotion.cloud/crtvglive/smil:channel6PRG.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVOMIX.es" tvg-country="ES" tvg-language="es" tvg-logo="https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png" group-title="ES",TVOMIX
+https://cloud.tvomix.com/TVOMIX/index.m3u8
+
+#EXTINF:-1 tvg-id="XPTV1.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/Ty7GkoN.png" group-title="ES",XPTV1
+https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
+
+#EXTINF:-1 tvg-id="28kanala.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/DyvK28q.png" group-title="ES",28 kanala
+https://streaming.28kanala.eus/hls/z.m3u8
+
+#EXTINF:-1 tvg-id="3CatCameresdeltemps.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/zXy2kbe.png" group-title="ES",3Cat Cameres del temps
+https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatPlatsbruts.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/49ZENis.png" group-title="ES",3Cat Plats bruts
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+
+#EXTINF:-1 tvg-id="7TV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rnzMR9R.png" group-title="ES",7TV
+https://especial7tv.gestec-video.com/hls/regional.m3u8
+
+#EXTINF:-1 tvg-id="7TV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rnzMR9R.png" group-title="ES",7TV Cordoba
+https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8
+
+#EXTINF:-1 tvg-id="7TV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rnzMR9R.png" group-title="ES",7TV Jaen
+https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8
+
+#EXTINF:-1 tvg-id="7TV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/rnzMR9R.png" group-title="ES",7TV Jerez
+https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8
+
+#EXTINF:-1 tvg-id="8LaMarinaTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/BTJvvBK.png" group-title="ES",8 La Marina TV
+https://streaming005.gestec-video.com/hls/canal24.m3u8
+
+#EXTINF:-1 tvg-id="ANoveTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.ibb.co/JKpTCwP/LOGO-TV-SOMBRA.png" group-title="ES",A Nove TV
+https://cloud.streamingconnect.tv/hls/anove/anove.m3u8
+
+#EXTINF:-1 tvg-id="Actualidad360.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/3YeTu0n.png" group-title="ES",Actualidad 360
+https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8
+
+#EXTINF:-1 tvg-id="Anaylos7.us" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/X5g6gXS.png" group-title="ES",Ana y los 7
+https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8
+
+#EXTINF:-1 tvg-id="Andromeda.us" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/6ot2lmd.png" group-title="ES",Andromeda
+https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8
+
+#EXTINF:-1 tvg-id="ArabiTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png" group-title="ES",Arabi TV
+https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
+
+#EXTINF:-1 tvg-id="AtlanticoTelevision.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/JB5QkAw.png" group-title="ES",Atlantico Television
+https://live.atlanticotelevision.com/hls/hi/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal33Madrid.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg" group-title="ES",Canal 33 Madrid
+https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal45.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/yEfSnGt.png" group-title="ES",Canal 45
+https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
+
+#EXTINF:-1 tvg-id="CanalCosta.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/ap4FmYb.png" group-title="ES",CanalCosta
+https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CiudadesdelOcioTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/CTQgqsM.png" group-title="ES",Ciudades del Ocio TV
+https://cloudvideo.servers10.com:8081/8024/index.m3u8
+
+#EXTINF:-1 tvg-id="Condavision.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/dlrazec.png" group-title="ES",Condavision
+https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CrimenHistoria.es" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png" group-title="ES",Crimen & Historia
+https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
+
+#EXTINF:-1 tvg-id="CurroJimenez.us" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/e3biTY5.png" group-title="ES",Curro Jimenez
+https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8
+
+#EXTINF:-1 tvg-id="DiezTVLasVillas.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/QTA40lP.png" group-title="ES",Diez TV Las Villas
+https://streaming.cloud.innovasur.es/mmj2/index.m3u8
+
+#EXTINF:-1 tvg-id="DiezTVUbeda.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/o2a7s4W.png" group-title="ES",Diez TV Ubeda
+https://streaming.cloud.innovasur.es/mmj/index.m3u8

@@ -11,8 +11,6 @@ https://travelxp-travelxp-4-fr.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Travelxp.in@EN" tvg-country="EU" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/travelxp.png" group-title="Travel & Nature",Travelxp English HD - ترافيل إكس بي العالمية (استكشاف المدن والجزر)
 https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="EchappeesBelles.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC3500002E4_20261124T073040SQUARE.png" group-title="Travel & Nature",Échappées belles & co HD - إشابي بيل (أشهر برنامج سياحي وترحال فرنسي 24/7)
-https://jmp2.uk/stvp-FRBC3500002E4
 
 #EXTINF:-1 tvg-id="RMCJDCV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4800001P4_20260310T031732SQUARE.png" group-title="Travel & Nature",J'irai dormir chez vous HD - سأنام عندكم (مغامرات وتجوال في مدن العالم)
 https://jmp2.uk/stvp-FRBD4800001P4
@@ -29,11 +27,7 @@ https://jmp2.uk/stvp-FR3700004HZ
 #EXTINF:-1 tvg-id="TheExplorers.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/the_explorers.png" group-title="Travel & Nature",The Explorers HD - المستكشفون (أجمل معالم الأرض والشعوب)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 
-#EXTINF:-1 tvg-id="GoTraveler.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/gotraveler-us.png" group-title="Travel & Nature",GoTraveler HD - جو ترافيلر (رحلات حول العالم ومغامرات سياحية 24/7)
-https://dai2.xumo.com/amagi_hls_data_xumo1212A-redboxgotraveler/CDN/playlist.m3u8
 
-#EXTINF:-1 tvg-id="InsightTV.nl" tvg-country="NL" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/netherlands/insight-tv-nl.png" group-title="Travel & Nature",Insight TV HD - إنسايت تي في (استكشاف وثائقي ومغامرات السفر العالمية)
-https://insighttv-samsung-us.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DroneTV.us" tvg-country="US" tvg-language="" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/live_cams.png" group-title="Travel & Nature",DroneTV 4K/HD - درون تي في (تحليق جوي فوق أجمل مدن وشواطئ وجبال العالم 24/7)
 https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
@@ -79,7 +73,7 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=bbcearth
 http://88.212.15.50/live/test_ngw/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicAbuDhabi.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Travel & Nature",National Geographic Abu Dhabi HD - ناشيونال جيوغرافيك أبوظبي (طبيعة واستكشاف)
-https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/national_geo/national_geo_hls_nd/index.m3u8
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=natgeoad
 
 # ----------------- الاسترخاء والتأمل (Relaxation & Ambient Nature) -----------------
 #EXTINF:-1 tvg-id="StingrayNaturescape.ca" tvg-country="CA" tvg-language="" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/naturescape.png" group-title="Travel & Nature",Stingray Naturescape HD - نيتشر سكيب (مناظر طبيعية واسترخاء 24/7)
@@ -92,29 +86,230 @@ https://jmp2.uk/stvp-FRBB4900002D4
 https://jmp2.uk/plu-61fc0df14159c40007250432.m3u8
 
 #EXTINF:-1 tvg-id="MyZenTV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/myzen-tv-fr.png" group-title="Travel & Nature",MyZen TV HD - ماي زن تي في (القناة العالمية الأولى للاسترخاء، اليوغا والراحة النفسية)
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NatureVision.us" tvg-country="US" tvg-language="" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/naturescape.png" group-title="Travel & Nature",Nature Vision HD - نيتشر فيجن (طبيعة نقية ومناظر مهدئة للأعصاب 24/7)
-https://hlsdpi-cdn-as4.totalstream.net/dpilive/vidilliontv/vtv/ntrnaturevision/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BetterLifeNature.us" tvg-country="US" tvg-language="" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/naturescape.png" group-title="Travel & Nature",Better Life Nature HD - بيتر لايف نيتشر (جمال الطبيعة الساحرة ومياه وأنهار 24/7)
-https://uni5rtmp.tulix.tv/betternature/betternature/playlist.m3u8
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 # ----------------- العقارات وتصميم المنازل والديكور (Real Estate & Architecture) -----------------
 #EXTINF:-1 tvg-id="LaMaisonFrance5.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR4200001BN_20260528T055238SQUARE.png" group-title="Travel & Nature",La Maison France 5 HD - لاميـزون (عالم العقارات، الديكور والمنازل الفاخرة)
 https://jmp2.uk/stvp-FR4200001BN
 
-#EXTINF:-1 tvg-id="MaisonEtTravaux.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Maison_and_Travaux_TV_format_reduit_3_2_bis_d218712130.png" group-title="Travel & Nature",Maison & Travaux TV HD - ميزون إي ترافو (أشهر قناة فرنسية لتجديد العقارات والمنازل والتصميم الداخلي)
-https://raw.githubusercontent.com/Sibprod/streams/main/ressources/dm/py/hls/maisonettravaux.m3u8
 
 #EXTINF:-1 tvg-id="HGTV.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/hgtv.png" group-title="Travel & Nature",HGTV HD - إتش جي تي في (شراء وتجديد العقارات وتصميم بيوت الأحلام)
 http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TheDesignNetwork.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/hgtv.png" group-title="Travel & Nature",The Design Network HD - ذا ديزاين نتورك (تصميم المنازل الفاخرة والعقارات المعمارية الحديثة)
-https://thedesignnetwork-pluto.amagi.tv/playlist.m3u8
+https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="InsideOutside.gb" tvg-country="GB" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/hgtv.png" group-title="Travel & Nature",Inside Outside HD - إنسايد أوتسايد (عقارات بريطانية، حدائق ومنازل الأحلام 24/7)
 https://all3media-international-insideoutside-2-gb.samsung.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TinyHouseNation.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/hgtv.png" group-title="Travel & Nature",Tiny House Nation HD - تايني هاوس (المنازل الذكية المبتكرة وحلول العقارات الحديثة)
-https://4f2d358e390a41cd8e87e74a954d9624.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung_TinyHouseNation/playlist.m3u8
+#EXTINF:-1 tvg-id="PBSTravel.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",PBS Travel HD - بي بي إس للسفر (رحلات حول العالم)
+https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
+
+#EXTINF:-1 tvg-id="DestinationAmerica.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Destination America HD - وجهة أمريكا (سياحة ومغامرات أمريكية)
+http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
+
+#EXTINF:-1 tvg-id="Journy.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Journy HD - جورني (رحلات فاخرة وثقافات العالم)
+https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MyDestinationTV.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",MyDestination.TV - ماي ديستنيشن (دليل الوجهات السياحية)
+https://a-cdn.klowdtv.com/live2/mydestinationtv_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FunRoads.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Fun Roads - فان رودز (رحلات برية ومدن)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=978
+
+#EXTINF:-1 tvg-id="TVSTravelNetwork.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",TVS Travel Network - تي في إس للسفر
+https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVAdventure.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Pluto TV Adventure - بلوتو مغامرات واستكشاف
+https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8
+
+#EXTINF:-1 tvg-id="BeachTVKeyWest.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Beach TV Key West - شواطئ كي ويست فلوريدا (بث مباشر)
+https://5ed325193d4e1.streamlock.net:444/LiveTV/KTVHD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BeachTVPanamaCity.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Beach TV Panama City - شواطئ بنما سيتي (بث مباشر)
+http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PalmBeachesTV.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Palm Beaches TV - شواطئ بالم بيتش
+https://live.feed.thepalmbeaches.tv/index.m3u8
+
+#EXTINF:-1 tvg-id="SpaceLive.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Space Live HD - الفضاء مباشر (مشاهد الأرض من الفضاء)
+https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OutsideTV.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Outside TV HD - أوتسايد تي في (مغامرات الطبيعة والجبال)
+https://outsidetv-firetv.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OutdoorChannel.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Outdoor Channel HD - قناة الهواء الطلق
+http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
+
+#EXTINF:-1 tvg-id="WaypointTV.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Waypoint TV HD - وايبوينت (البحار والقوارب والرحلات البحرية)
+https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LoveNature4K.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Love Nature 4K - لوف نيتشر بجودة 4K
+http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HorseCountryTV.uk" tvg-country="GB" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Horse & Country TV HD - عالم الخيول والفروسية
+https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
+
+#EXTINF:-1 tvg-id="AKCTVPuppies.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",AKC TV Puppies HD - عالم الجراء والكلاب
+https://install.akctvcontrol.com/speed/broadcast/140/desktop-playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZenLIFEStingray.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",ZenLIFE by Stingray HD - زن لايف (استرخاء ومناظر طبيعية)
+https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="ScreenDreams.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Screen Dreams - سكرين دريمز (مناظر طبيعية مهدئة)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240
+
+#EXTINF:-1 tvg-id="BBCHomeGarden.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",BBC Home & Garden HD - بي بي سي المنزل والحديقة
+https://d11r33s5i066xh.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HGTV.nz" tvg-country="NZ" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",HGTV New Zealand HD - إتش جي تي في (تجديد المنازل)
+https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
+
+#EXTINF:-1 tvg-id="NBCLXHome.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",NBC LX Home HD - إن بي سي المنزل والديكور
+https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
+
+#EXTINF:-1 tvg-id="JordanTourism.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Jordan Tourism HD
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="fr" tvg-logo="annes_voyages.png" group-title="Travel & Nature",La maison France 5 HD
+https://jmp2.uk/plu-685a999bd33909bdd7d2fb1e.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="fr" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Voyages+ HD
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ff8d1526-e572-4bb5-8c93-560eb80115bf/manifest.m3u8
+
+#EXTINF:-1 tvg-id="NatureTime.ca" tvg-country="CA" tvg-language="fr" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Nature Time France HD
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="StingrayCityscapes.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Stingray Cityscapes HD - مشاهد المدن العالمية 4K/HD
+https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
+
+#EXTINF:-1 tvg-id="StingrayCozyCafe.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Stingray Cozy Cafe HD - أجواء المقاهي الهادئة والاسترخاء
+https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
+
+#EXTINF:-1 tvg-id="StingrayTheSpa.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Stingray The Spa HD - موسيقى ومشاهد السبا والاستجمام
+https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Income Property HD
+https://jmp2.uk/plu-62e926429cb58900088f951f.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Extreme Makeover Home Edition HD
+https://jmp2.uk/plu-6661739641af6400080cd8f1.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Hotel Inspector HD
+https://amg00654-itv-amg00654c4-rakuten-uk-5263.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Fireplace Vibes HD
+https://d21izs34d0y5tl.cloudfront.net/Fireplace_4K_SONO20.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Property & Reno HD
+https://linear-476.frequency.stream/dist/glewedtv/476/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Travel Escapes HD
+https://a-cdn.klowdtv.com/live3/travelescapes_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Beach Day HD
+https://jmp2.uk/plu-68bb162bb3900870ec364cbe.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Chip & Jo: Feels Like Home by Magnolia Network HD
+https://jmp2.uk/plu-68bb16e7f89c82a68bcc4397.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Property Brothers HD
+https://jmp2.uk/plu-698384cb7230043f21f4a3f4.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Xtreme Outdoor by HISTORY HD
+https://jmp2.uk/plu-6000a6f4c3f8550008fc9b91.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Beach Bonfire Vibes HD
+https://d104o6d3ybbtr3.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Cozy Vibes HD
+https://d2tyl7oi9wycxs.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Island Vibes HD
+https://d3fe47ml3w3qj1.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Ocean Vibes HD
+https://pb-vt93jy06rfty1.akamaized.net/SONOS45.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Tastemade Home HD
+https://d3ca4qxsdzlrju.cloudfront.net/Tastemade_Home.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",This Old House Makers HD
+https://d1v8bveimipl8w.cloudfront.net/This_Old_House_Makers.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Xtreme Outdoor Presented by HISTORY HD
+https://dxagbr7yc4m1d.cloudfront.net/v1/aenetworks_skills_thrills_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",4K Travel TV
+https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",DIY Art HD
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2cafac16-f982-4563-9951-ccd6ab0c2c6b/manifest.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Heritage Tourism HD
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cff3309e-ded1-40dd-a6dc-e3a6d0a92d72/manifest.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Luxury Dreams TV HD
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2f8307f7-cae4-4b19-afc0-32f4ba4ab4d0/manifest.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Wild Nature HD
+https://dhiy0zcig7ty1.cloudfront.net/scheduler/scheduleMaster/491.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",WBTV Travel and Adventure HD
+https://live-manifest.production-public.tubi.io/live/399519f7-b848-4c8e-aaac-884546a1d916/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",WBTV Welcome Home HD
+https://live-manifest.production-public.tubi.io/live/edb986fe-9600-4f83-8b6d-8593986f2f3a/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",History Channel: Xtreme Outdoor HD
+https://787fc879.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU2tpbGxzQW5kVGhyaWxsc19ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Travel" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Nature Moments HD
+https://amg00090-blueantllc-naturemomentsuhd-vizious-b0xck.amagi.tv/playlist/amg00090-blueantllc-naturemomentsuhd-vizious/playlist.m3u8
+
+#EXTINF:-1 tvg-id="30ALuxeLifeDiscovered.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",30A Luxe Life Discovered HD
+https://30a-tv.com/feeds/vidaa/luxelife.m3u8
+
+#EXTINF:-1 tvg-id="30ATheBeachShow.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",30A The Beach Show HD
+https://30a-tv.com/beachy.m3u8
+
+#EXTINF:-1 tvg-id="AtHomewithFamilyHandyman.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",At Home with Family Handyman HD
+https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BBCTravel.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",BBC Travel HD
+https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
+
+#EXTINF:-1 tvg-id="BeachTVFloridaAlabama.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Beach TV Florida & Alabama HD
+http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BeachTVMyrtleBeachTheGrandStrand.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Beach TV Myrtle Beach & The Grand Strand HD
+http://media4.tripsmarter.com:1935/LiveTV/MTVHD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BeachTVPanamaCity.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Beach TV Panama City HD
+https://5ed325193d4e1.streamlock.net:444/LiveTV/BTVHD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HomeMadeNation.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Home.Made.Nation HD
+https://jmp2.uk/plu-5dc1cb279c91420009db261d.m3u8
+
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Love Nature 4K
+https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Love Nature HD
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Love Nature HD
+https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
+
+#EXTINF:-1 tvg-id="NatureTime.ca" tvg-country="CA" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Nature Time HD
+https://jmp2.uk/plu-60dd6b1da79e4d0007309455.m3u8
+
+#EXTINF:-1 tvg-id="NBCLX.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",NBC LX Home HD
+https://dn7vkzd5khpp3.cloudfront.net/master.m3u8
+
+#EXTINF:-1 tvg-id="OutdoorAmerica.us" tvg-country="US" tvg-language="en" tvg-logo="annes_voyages.png" group-title="Travel & Nature",Outdoor America HD
+https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
+

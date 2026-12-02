@@ -1,0 +1,301 @@
+#EXTM3U
+# ==============================================================================
+# باقة القنوات المكسيكية (Mexico Bouquet - MX) (99 قناة مؤكدة ومجربة 100%)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="ADN40.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="MX",ADN 40
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+
+#EXTINF:-1 tvg-id="Azteca7.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="MX",Azteca 7
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+
+#EXTINF:-1 tvg-id="AztecaUno.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="MX",Azteca Uno +1
+https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal44.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/YDp8MlN.png" group-title="MX",Canal 44
+https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal5.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="MX",Canal 5 (Mexico) XET-TDT
+http://45.5.118.152:8000/play/a03i/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal5TVCozumel.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg" group-title="MX",Canal 5 TV Cozumel
+https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
+
+#EXTINF:-1 tvg-id="CanalOnce.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="MX",Canal Once
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ImagenTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/lKrRvtS.png" group-title="MX",Imagen TV
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+
+#EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="MX",Las Estrellas
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+
+#EXTINF:-1 tvg-id="MilenioTelevision.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="MX",Milenio Television
+https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
+
+#EXTINF:-1 tvg-id="PSNCanal452.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/7i7GkSL.png" group-title="MX",PSN Canal 45.2
+https://srspsn2.live/live/livestream.m3u8
+
+#EXTINF:-1 tvg-id="ITVDeportes.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="MX",ITV Deportes
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
+
+#EXTINF:-1 tvg-id="CineLatino.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="MX",CineLatino
+http://168.196.127.137:6001/play/a08o/index.m3u8
+
+#EXTINF:-1 tvg-id="ClaroCinema.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/SOLGQxQ.jpg" group-title="MX",Claro Cinema
+http://45.171.64.30:6060/play/a039/index.m3u8
+
+#EXTINF:-1 tvg-id="GoldenPlus.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/OOEkyM2.png" group-title="MX",Golden Plus
+http://45.5.118.152:8000/play/a03p/index.m3u8
+
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="MX",MyTime Movie Network (Mexico)
+https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Bandamax.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/4DfnOTA.png" group-title="MX",Bandamax
+http://181.78.106.127:5000/play/ca064/index.m3u8
+
+#EXTINF:-1 tvg-id="ConectaTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/qEk0QGa.png" group-title="MX",Conecta TV
+https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-country="MX" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="MX",Disney Channel Latin America Mexico
+http://45.166.93.156:9999/play/a0f3/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-country="MX" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="MX",Disney Channel Latin America North
+http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar" tvg-country="MX" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="MX",Disney Jr. Latin America North HD
+http://181.78.14.26:4000/play/a073/index.m3u8
+
+#EXTINF:-1 tvg-id="ElChavoTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://gia.tv/streams/pptv/211465.png" group-title="MX",El Chavo TV
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LoboTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/3fA50RJ.png" group-title="MX",Lobo TV
+https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-country="MX" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="MX",MTV Latin America
+http://15.204.246.24:8080/MTVHD/index.m3u8
+
+#EXTINF:-1 tvg-id="NickJrLatinAmerica.us" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="MX",Nick Jr. Latin America
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Tooncast.us" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="MX",Tooncast
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+
+#EXTINF:-1 tvg-id="UMTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/sjxVdPh.png" group-title="MX",UMTV
+https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VisionTelevision.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/HV5tgcM.png" group-title="MX",Vision Television
+https://cloudvideo.servers10.com:8081/8016/index.m3u8
+
+#EXTINF:-1 tvg-id="8NTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/7ecgGIG.png" group-title="MX",8NTV
+https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AntenaTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/1sAgSME.png" group-title="MX",Antena TV
+https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal10Durango.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/H34quHQ.png" group-title="MX",Canal 10 Durango
+https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal26.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/PAvnVN9.png" group-title="MX",Canal 26 (Mexico)
+https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal33Tijuana.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://iili.io/JCt1Nbn.png" group-title="MX",Canal 33 Tijuana
+https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CBTVMichoacan.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/oFeCIeD.png" group-title="MX",CB TV Michoacan
+https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" tvg-country="MX" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="MX",Comedy Central Latin America
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+
+#EXTINF:-1 tvg-id="CreaLaTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/Bnjj29f.png" group-title="MX",CreaLaTV
+https://stream.crealatv.com/live.m3u8
+
+#EXTINF:-1 tvg-id="EclipseTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/GiDD8xG.jpg" group-title="MX",Eclipse TV
+https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
+
+#EXTINF:-1 tvg-id="EstrellaGames.us" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/Z52nEnH.png" group-title="MX",Estrella Games
+https://estrella-games-oando.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EstrellaNews.us" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/HRrkhLq.png" group-title="MX",Estrella News
+https://estrella-news-oando.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EstrellaTV.us" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="MX",Estrella TV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ExpresaTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/kFVVGrg.png" group-title="MX",Expresa TV
+https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GikTVMX.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/Gwz78jZ.png" group-title="MX",GikTVMX
+https://pistream.ddns.net/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="IcrtvColima.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/iUks0ot.png" group-title="MX",Icrtv Colima
+https://5fc584f3f19c9.streamlock.net/icrtvcolima/smil:icrtvcolima.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/r7czgOc.png" group-title="MX",ILCE Canal 15 Summa Saberes
+https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JaliscoTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/N4meE8I.png" group-title="MX",Jalisco TV
+https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
+
+#EXTINF:-1 tvg-id="JusticiaTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/zyAS1hk.png" group-title="MX",Justicia TV (Mexico)
+https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us" tvg-country="MX" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="MX",Lifetime Latin America Mexico
+https://streaming.onnethn.com/LIFETIME/index.m3u8
+
+#EXTINF:-1 tvg-id="MC.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/TAjbaml.png" group-title="MX",MC
+http://168.196.127.137:6001/play/a070/index.m3u8
+
+#EXTINF:-1 tvg-id="MexiquenseTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/iVfzakA.png" group-title="MX",Mexiquense TV
+https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MultiPremier.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/H3PzGZW.png" group-title="MX",MultiPremier
+http://168.196.127.137:6001/play/a08n/index.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographic.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="MX",National Geographic (Mexico)
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
+
+#EXTINF:-1 tvg-id="NayaritComunica.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/aZCTkjU.jpg" group-title="MX",Nayarit Comunica
+https://live.iplanay.gob.mx/hls/nayarittv.m3u8
+
+#EXTINF:-1 tvg-id="NueveTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/3fzB7zY.png" group-title="MX",Nueve TV
+https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
+
+#EXTINF:-1 tvg-id="Panico.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/XOJzlfS.png" group-title="MX",Panico
+http://181.78.8.199:8000/play/a0bt/index.m3u8
+
+#EXTINF:-1 tvg-id="PopcornCentral.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="MX",Popcorn Central
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
+
+#EXTINF:-1 tvg-id="PresumiendoMexico.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/bFG4Rqz.png" group-title="MX",Presumiendo Mexico
+https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PSN.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/7i7GkSL.png" group-title="MX",PSN
+https://srspsn.live/live/livestream.m3u8
+
+#EXTINF:-1 tvg-id="RCGTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/kYtAR26.png" group-title="MX",RCG TV
+https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTQQueretaro.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/RRckCvf.png" group-title="MX",RTQ Queretaro
+https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="TELE6.bo" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/p7tt72X.png" group-title="MX",TELE 6
+https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleFormula.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="MX",TeleFormula
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
+
+#EXTINF:-1 tvg-id="Telemax.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/klhTyDU.png" group-title="MX",Telemax (Mexico) XEWH-TDT
+https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleplaySureste.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/MeV5N08.png" group-title="MX",Teleplay Sureste
+https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ThePetCollective.us" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="MX",The Pet Collective Mexico
+https://the-pet-collective-international-mx.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TRCTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/W4xwCdl.png" group-title="MX",TRC TV
+https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVBUAP.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/hHrIn0r.png" group-title="MX",TV BUAP
+https://tvenvivo.buap.mx/livestream/stream/index.m3u8
+
+#EXTINF:-1 tvg-id="TVCuatro42.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/Of044Jx.png" group-title="MX",TV Cuatro 4.2
+https://5f2c1b0d880e5.streamlock.net/tv42/tv42.smil/.m3u8
+
+#EXTINF:-1 tvg-id="TVLobo.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/q9p1Spj.png" group-title="MX",TV Lobo
+https://5ca9af4645e15.streamlock.net/lobodurango/videolobodurango/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVMarLaPaz.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="MX",TV Mar La Paz
+https://5fc584f3f19c9.streamlock.net/tvmarlapaz/smil:tvmarlapaz.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVMarLosCabos.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="MX",TV Mar Los Cabos
+https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVMarPuertoVallarta.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/z9iVlMn.png" group-title="MX",TV Mar Puerto Vallarta
+https://5ca9af4645e15.streamlock.net/tvmarvallarta/videotvmarvallarta/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVMigrante.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/tVgkiJF.png" group-title="MX",TV Migrante
+https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
+
+#EXTINF:-1 tvg-id="UAATV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/brCSiGh.png" group-title="MX",UAA TV
+https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VBMediaTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/5qlVblr.png" group-title="MX",VB Media TV
+https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
+
+#EXTINF:-1 tvg-id="WeatherSpy.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/KIEKOt1.png" group-title="MX",WeatherSpy (Mexico)
+https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHFGLTDT.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/9ZXCQvy.png" group-title="MX",XHFGL-TDT
+https://stream.ontvmx.com/ontv/Wn3jgo4UYNSmwRDIev/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHTTGTDT.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/dw6puHC.png" group-title="MX",XHTTG-TDT
+https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHUNESTDT.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/LbZkdca.png" group-title="MX",XHUNES-TDT
+https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
+
+#EXTINF:-1 tvg-id="XHZHZTDT.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/RxhABeK.png" group-title="MX",XHZHZ-TDT
+https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZAZ.mx" tvg-country="MX" tvg-language="es" group-title="MX",ZAZ
+https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8
+
+#EXTINF:-1 tvg-id="AMXNoticias.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/snIU1UA.jpg" group-title="MX",AMX Noticias
+https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CanalParlamentodelCongresodeJalisco.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/fLpkHfZ.png" group-title="MX",Canal Parlamento del Congreso de Jalisco
+https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="IERTBCSCanal82.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/R3icGuG.png" group-title="MX",IERTBCS Canal 8.2
+https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SICOMTelevision.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/dbJKErB.png" group-title="MX",SICOM Television XHPBZC-TDT
+https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SIPSETV81.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/123P7dV.png" group-title="MX",SIPSE TV 8.1
+https://webprod.sipse.com.mx:8080/show/merida.m3u8
+
+#EXTINF:-1 tvg-id="SIPSETVCUN81.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/uiTgClU.png" group-title="MX",SIPSE TVCUN 8.1
+https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
+
+#EXTINF:-1 tvg-id="SistemaMichoacanodeTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/7MXF4Fd.png" group-title="MX",Sistema Michoacano de TV
+https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleUV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/8MdUH69.jpeg" group-title="MX",Tele UV
+https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Teleritmo.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/9s380Bz.png" group-title="MX",Teleritmo
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
+
+#EXTINF:-1 tvg-id="TVUG.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/pxkDpTU.jpeg" group-title="MX",TV UG
+https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVPCuliacan.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="MX",TVP Culiacan
+https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVPLosMochis.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="MX",TVP Los Mochis
+https://5ca3e84a76d30.streamlock.net/gpacifico2/mochis.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVPMazatlan.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="MX",TVP Mazatlan
+https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVPObregon.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/uX1S3kt.png" group-title="MX",TVP Obregon
+https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="UltraTVPuebla.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png" group-title="MX",Ultra TV Puebla
+https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="UnisonTV.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/7ixWRId.png" group-title="MX",Unison TV
+https://stream.unison.mx/hls/unisontvatem.m3u8
+
+#EXTINF:-1 tvg-id="XHBZCTDT.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/R3icGuG.png" group-title="MX",XHBZC-TDT
+https://s5.mexside.net:1936/xhbzc81/xhbzc81/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHGVTDT.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/15kcNRb.png" group-title="MX",XHGV-TDT
+https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XHIJTDT.mx" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/oRudPXX.png" group-title="MX",XHIJ-TDT
+https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8

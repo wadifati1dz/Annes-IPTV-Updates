@@ -1,80 +1,50 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة القنوات المصرية (Egypt) (25 قناة)
+# باقة القنوات المصرية (Egypt Bouquet - EG) (15 قناة مؤكدة ومجربة 100%)
 # ==============================================================================
-#EXTINF:-1 tvg-id="AlMasriyah.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/esc_egypt.jpg" group-title="General",Al Masriyah - الفضائية المصرية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=almasriyah
 
-#EXTINF:-1 tvg-id="ERTU1.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/almasriya_aloula.jpg" group-title="General",Channel 1 Egypt - القناة الأولى المصرية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=egypt_channel1
+#EXTINF:-1 tvg-id="MBCMasr.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc_masr.jpg" group-title="General",MBC Masr HD - إم بي سي مصر
+https://shd-gcp-live.lg.mncdn.com/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DMC.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dmc_live.jpg" group-title="General",dmc HD - دي إم سي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dmc_live_tv
+#EXTINF:-1 tvg-id="MBCMasr2.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc_masr2.jpg" group-title="General",MBC Masr 2 HD - إم بي سي مصر 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 
-#EXTINF:-1 tvg-id="DMCDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/dmc_drama.jpg" group-title="Entertainment",dmc Drama - دي إم سي دراما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dmc_drama_tv
-
-#EXTINF:-1 tvg-id="ONTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/ontveg.jpg" group-title="General",ON E - قناة أون
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ontv1
-
-#EXTINF:-1 tvg-id="ONDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/on_drama.jpg" group-title="Entertainment",ON Drama - أون دراما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=on_drama
-
-#EXTINF:-1 tvg-id="CBC.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/cbc.jpg" group-title="General",CBC Egypt - سي بي سي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_tv
-
-#EXTINF:-1 tvg-id="CBCDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/CBCDrama.jpg" group-title="Entertainment",CBC Drama - سي بي سي دراما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_drama
+#EXTINF:-1 tvg-id="MBCMasrDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc_masr.jpg" group-title="Entertainment",MBC Masr Drama HD - إم بي سي مصر دراما
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
 
 #EXTINF:-1 tvg-id="CBCSofra.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cbc_sofra.png" group-title="Lifestyle",CBC Sofra HD - سي بي سي سفرة
-https://api10.apiforyourbusiness.cfd/sokanorm/zsmsvchbffmy/index.html
+https://zoo12.zoommeadow.shop/miranorm2/bdjjmgvejyeu/index.html;;dramalive://live_tv_cbcsofra?server=0;;dramalive://live_tv_cbcsofra?server=1
 
-#EXTINF:-1 tvg-id="AlHayatTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alhayat_tv.jpg" group-title="General",Al Hayat TV Egypt - الحياة المصرية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alhayat_1
+#EXTINF:-1 tvg-id="RotanaCinemaMasr.eg" tvg-country="EG" tvg-language="ar" group-title="Movies",Rotana Cinema Masr HD - روتانا سينما مصر
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AlHayatDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alhayat_drama.jpg" group-title="Entertainment",Al Hayat المسلسلات - الحياة مسلسلات
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alhayat_drama
+#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mixbelaraby.jpg" group-title="Movies",Mix BelAraby HD - ميكس بالعربي
+https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8
 
-#EXTINF:-1 tvg-id="AlNahar.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alnaharlive.jpg" group-title="General",Al Nahar Egypt - النهار المصرية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nahar_tv1
+#EXTINF:-1 tvg-id="MixHollywood.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/1ENdbZn.png" group-title="Movies",Mix Hollywood HD - ميكس هوليود
+https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 
-#EXTINF:-1 tvg-id="AlNaharDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alnaharlive_drama.jpg" group-title="Entertainment",Al Nahar Drama - النهار دراما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nahar_drama1
+#EXTINF:-1 tvg-id="AlGhadTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/ga6NXb9.png" group-title="News",Al Ghad TV HD - قناة الغد الإخبارية
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 
-#EXTINF:-1 tvg-id="SadaElBalad.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/sada_el_balad_tv.jpg" group-title="General",Sada El Balad - صدى البلد
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sadaelbalad
+#EXTINF:-1 tvg-id="HyaTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="General",Hya TV HD - قناة هي
+https://freem3u.xyz/api/live/play.m3u8?vid=187
 
-#EXTINF:-1 tvg-id="SadaElBaladDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/sada_el_balad_drama.jpg" group-title="Entertainment",Sada El Balad Drama - صدى البلد دراما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sadadrama
+#EXTINF:-1 tvg-id="Mazzika.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/P7PUHIx.png" group-title="Music",Mazzika - قناة مزيكا
+http://149.100.11.235:8080/Mazzika/index.m3u8
 
-#EXTINF:-1 tvg-id="AlKaheraWalNas.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkaherawalnas.jpg" group-title="General",Al Kahera Wal Nas - القاهرة والناس
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alkaherawalnas1
+#EXTINF:-1 tvg-id="ElRadio9090FM.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.9090.fm/images/logo.png" group-title="Music",El Radio 9090 FM - الراديو 9090 (بث مرئي)
+https://9090video.mobtada.com/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="TeNTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/tentv.jpg" group-title="General",TeN TV - قناة تن
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=tentv
+#EXTINF:-1 tvg-id="WatanTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="General",Watan TV HD - قناة وطن
+https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ElMehwar.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/elmehwartv.jpg" group-title="General",El Mehwar TV - قناة المحور
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=elmehwar
+#EXTINF:-1 tvg-id="MekameleenTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/q7iVchl.png" group-title="News",Mekameleen TV HD - قناة مكملين
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MasperoZaman.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/maspero-zaman-eg.jpg" group-title="General",Maspero Zaman - ماسبيرو زمان
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=MasperoZaman
+#EXTINF:-1 tvg-id="ElsharqTV.eg" tvg-country="EG" tvg-language="ar" group-title="News",Elsharq TV HD - قناة الشرق
+https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NileCinema.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/nilecinema.jpg" group-title="Movies",Nile Cinema - نايل سينما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_cinema
-
-#EXTINF:-1 tvg-id="NileDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/niledrama.jpg" group-title="Entertainment",Nile Drama - نايل دراما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_drama
-
-#EXTINF:-1 tvg-id="NileComedy.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/nilecomedy.jpg" group-title="Entertainment",Nile Comedy - نايل كوميدي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_comedy
-
-#EXTINF:-1 tvg-id="PanoramaDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/panorama_drama.jpg" group-title="Entertainment",Panorama Drama - بانوراما دراما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_drama
-
-#EXTINF:-1 tvg-id="PanoramaFilm.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/panorama_film.jpg" group-title="Movies",Panorama Film - بانوراما فيلم
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_film
-
-#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mixbelaraby.jpg" group-title="Movies",Mix Bel Araby - ميكس بالعربي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mixbelaraby
-
+#EXTINF:-1 tvg-id="HudaTV.eg" tvg-country="EG" tvg-language="en" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="Religious",Huda TV HD - قناة الهدى الإسلامية
+https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
