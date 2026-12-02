@@ -7,9 +7,9 @@
   "sha256": "4fecd7d9c9a31e69e77d0ff4c8fbc68b46cf480291ebcbf9b06db6a2dd8e903d",
   "mandatory": false,
   "announcement": {
-    "id": "notice-v251-release",
-    "enabled": false,
-    "text": "",
+    "id": "notice-bein-fix-20261202",
+    "enabled": true,
+    "text": "✅ تم إصلاح قنوات beIN Sports و Alwan Sports وإضافة أكثر من 10 سيرفرات احتياطية! يرجى تحديث قائمة القنوات من الإعدادات لتشغيلها فوراً.\n✅ beIN Sports & Alwan Sports réparées (+10 serveurs) ! Actualisez la playlist dans Paramètres.",
     "type": "info"
   },
   "notes": {
