@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة الأخبار (عربية / فرنسية / إنجليزية) (News Bouquet) (45 قناة مؤكدة ومجربة 100%)
+# باقة الأخبار (عربية / فرنسية / إنجليزية / إسبانية / ألمانية) (News Bouquet) (54 قناة مؤكدة ومجربة 100%)
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="AlArabiya.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alarabiya.jpg" group-title="New",Al Arabiya HD - قناة العربية
@@ -138,3 +138,30 @@ https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/m
 
 #EXTINF:-1 tvg-id="AfricanewsEnglish.fr" tvg-country="FR" tvg-language="en" group-title="New",Africanews English HD
 https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
+
+#EXTINF:-1 tvg-id="France24Spanish.fr" tvg-country="ES" tvg-language="es" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/france24.jpg" group-title="New",France 24 Español HD
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-id="DWEspanol.de" tvg-country="ES" tvg-language="es" group-title="New",DW Español HD
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+
+#EXTINF:-1 tvg-id="24Horas.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="New",RTVE 24h HD
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-country="ES" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png" group-title="New",3CatInfo HD
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="DWDeutsch.de" tvg-country="DE" tvg-language="de" group-title="New",DW Deutsch HD
+https://dwamdstream105.akamaized.net/hls/live/2015531/dwstream105/index.m3u8
+
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-country="DE" tvg-language="de" tvg-logo="https://i.imgur.com/LH0Gctv.png" group-title="New",tagesschau24 HD
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+
+#EXTINF:-1 tvg-id="ntv.de" tvg-country="DE" tvg-language="de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png" group-title="New",n-tv HD
+https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WELT.de" tvg-country="DE" tvg-language="de" tvg-logo="https://i.imgur.com/s4TZoxx.png" group-title="New",WELT News HD
+https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZDFinfo.de" tvg-country="DE" tvg-language="de" tvg-logo="https://i.imgur.com/vtq1IWp.png" group-title="New",ZDFinfo HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
