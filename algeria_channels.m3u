@@ -103,7 +103,7 @@ http://185.9.2.18/chid_347/index.m3u8;;dramalive://live_tv_AlgerrieCanal?server=
 https://www.elahmad.ru/tv/algeria_live.php?id=algeria3;;dramalive://live_tv_aljeria3?server=0;;dramalive://live_tv_aljeria3?server=1;;dramalive://live_tv_aljeria3?server=2;;dramalive://live_tv_aljeria3?server=3;;dramalive://live_tv_aljeria3?server=4;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=thalitha
 
 #EXTINF:-1 tvg-id="TamazightTV4.dz" tvg-country="DZ" tvg-language="ber" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie4.jpg" group-title="DZ",القناة الرابعة الأمازيغية (TV4)
-https://www.elahmad.ru/tv/algeria_live.php?id=algerie4;;dramalive://live_tv_aljeria4?server=0;;dramalive://live_tv_aljeria4?server=1;;dramalive://live_tv_aljeria4?server=2;;dramalive://live_tv_aljeria4?server=3;;dramalive://live_tv_aljeria4?server=4;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=tamazight;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=tamazight
+https://www.elahmad.ru/tv/algeria_live.php?id=algerie4;;dramalive://live_tv_aljeria4?server=0;;dramalive://live_tv_aljeria4?server=1
 
 #EXTINF:-1 tvg-id="CoranTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie5.jpg" group-title="DZ",قناة القرآن الكريم الخامسة (TV5)
 https://www.elahmad.ru/tv/algeria_live.php?id=algerie5;;dramalive://live_tv_aljeria5?server=0;;dramalive://live_tv_aljeria5?server=1;;dramalive://live_tv_aljeria5?server=2;;dramalive://live_tv_aljeria5?server=3;;dramalive://live_tv_aljeria5?server=4;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=algerie5;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=coran
