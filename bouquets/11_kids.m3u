@@ -13,7 +13,7 @@ https://blcco.linkip.org/live/1917_.m3u8;;https://lb.oz-tv.store/channel/Baraem.
 #EXTINF:-1 tvg-id="JeemTV.qa" tvg-country="QA" tvg-language="ar" tvg-logo="jeem_tv.png" group-title="Kids",Jeem TV HD - تلفزيون ج للأطفال
 https://blcco.linkip.org/live/1903_.m3u8;;https://lb.oz-tv.store/channel/Jeem.m3u8
 
-#EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="Kids",beIN Junior HD - بي جونيور للأطفال
+#EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="Kids",Be Junior HD - بي جونيور للأطفال
 http://ar.ycncdn.online/live/082/index.m3u8;;https://lb.oz-tv.store/channel/Be_Junior.m3u8
 
 #EXTINF:-1 tvg-id="Spacetoon.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/spacetoon-ae.png" group-title="Kids",SpaceToon HD - قناة سبيس تون (شباب المستقبل)
