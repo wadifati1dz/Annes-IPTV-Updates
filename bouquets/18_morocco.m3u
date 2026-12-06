@@ -1,59 +1,59 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة القنوات المغربية (Morocco Bouquet - MA) (18 قناة مؤكدة 100% بسيرفرات بديلة متعددة)
+# باقة القنوات المغربية (Morocco Bouquet - MA) (18 قناة رسمية ومؤكدة 100% — SNRT EasyBroadcast + DramaLive)
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="AlAoula.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alaoula.jpg" group-title="General",Al Aoula Maroc HD - الأولى المغربية
-https://stream-lb.livemediama.com/aloula/hls/master.m3u8;;https://stream-lb.livemediama.com/alaoula/hls/master.m3u8;;https://stream-lb.livemediama.com/aloula-tnt/hls/master.m3u8;;https://stream-lb.livemediama.com/aloula-inter/hls/master.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=alaoula
+https://token.easybroadcast.io/all?url=https://cdn.live.easybroadcast.io/abr_corp/73_aloula_w1dqfwm/playlist_dvr.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=alaoula;;https://www.youtube.com/@astvstreamlive/live;;dramalive://live_tv_marrocow1?server=0
 
 #EXTINF:-1 tvg-id="2M.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/2m_ma_tv.jpg" group-title="General",2M Monde HD - القناة الثانية دوزيم
-https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8;;https://stream-lb.livemediama.com/2m-tnt/hls/master.m3u8;;https://stream-lb.livemediama.com/2m/hls/master.m3u8;;http://185.9.2.18/chid_218/index.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=2m_ma_tv;;dramalive://live_tv_marrocow2?server=0
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8;;http://185.9.2.18/chid_218/index.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=2m_ma_tv;;dramalive://live_tv_marrocow2?server=0
 
 #EXTINF:-1 tvg-id="Arryadia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/arryadia.jpg" group-title="Sports",Arryadia HD - الرياضية المغربية
-https://stream-lb.livemediama.com/arryadia/hls/master.m3u8;;https://vavoo.to/live2/play3/662901861.m3u8;;http://149.100.11.252:8000/play/a065/index.m3u8;;https://stream-lb.livemediama.com/arryadia-hd-01/hls/master.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=arryadia
+https://token.easybroadcast.io/all?url=https://cdn.live.easybroadcast.io/abr_corp/73_arryadia_k2tgcj0/playlist_dvr.m3u8;;https://vavoo.to/live2/play3/662901861.m3u8;;http://149.100.11.252:8000/play/a065/index.m3u8;;https://www.youtube.com/@ArryadiaTv/live;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=arryadia;;dramalive://live_tv_morrowcowsport?server=0
 
 #EXTINF:-1 tvg-id="ArryadiaTNT.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/arryadia.jpg" group-title="Sports",Arryadia TNT HD - الرياضية الأرضية
-https://stream-lb.livemediama.com/arryadia-tnt/hls/master.m3u8;;https://vavoo.to/live2/play3/662901861.m3u8;;https://stream-lb.livemediama.com/arryadia-hd-01/hls/master.m3u8;;https://stream-lb.livemediama.com/arryadia-hd-02/hls/master.m3u8;;https://stream-lb.livemediama.com/arryadia-hd-03/hls/master.m3u8
+https://vavoo.to/live2/play3/662901861.m3u8;;https://token.easybroadcast.io/all?url=https://cdn.live.easybroadcast.io/abr_corp/73_arryadia_k2tgcj0/playlist_dvr.m3u8;;http://149.100.11.252:8000/play/a065/index.m3u8;;https://www.youtube.com/@ArryadiaTv/live
 
 #EXTINF:-1 tvg-id="Athaqafia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/attakafiya.jpg" group-title="Education",Arrabiaa Athaqafia HD - الرابعة الثقافية
-https://stream-lb.livemediama.com/athaqafia/hls/master.m3u8;;https://stream-lb.livemediama.com/athaqafia-tnt/hls/master.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=arrabiaa
+https://token.easybroadcast.io/all?url=https://cdn.live.easybroadcast.io/abr_corp/73_arrabia_hthcj4p/playlist_dvr.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=arrabiaa;;dramalive://live_tv_morrowcow4?server=0
 
 #EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/almaghribia.jpg" group-title="General",Al Maghribia HD - القناة المغربية
-https://stream-lb.livemediama.com/almaghribia/hls/master.m3u8;;https://stream-lb.livemediama.com/almaghribia-tnt/hls/master.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=almaghribia
+https://token.easybroadcast.io/all?url=https://cdn.live.easybroadcast.io/abr_corp/73_almaghribia_83tz85q/playlist_dvr.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=almaghribia;;dramalive://live_tv_morrowcow5?server=0
 
 #EXTINF:-1 tvg-id="Assadissa.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/assadissa.jpg" group-title="Religious",Assadissa HD - السادسة للقرآن الكريم
-https://stream-lb.livemediama.com/assadissa/hls/master.m3u8;;https://stream-lb.livemediama.com/assadissa-tnt/hls/master.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=assadissa
+https://token.easybroadcast.io/all?url=https://cdn.live.easybroadcast.io/abr_corp/73_assadissa_7b7u5n1/playlist_dvr.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=assadissa;;dramalive://live_tv_morrowcow6?server=0
 
 #EXTINF:-1 tvg-id="AflamTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/morocco/aflam-tv-ma.png" group-title="Movies",Aflam TV HD - السابعة أفلام المغربية
-https://stream-lb.livemediama.com/aflam/hls/master.m3u8;;https://stream-lb.livemediama.com/aflam-tnt/hls/master.m3u8;;dramalive://live_tv_new_auto_11a25926ce15c1941695ef40426ff39d?server=0
-
-#EXTINF:-1 tvg-id="MBC5.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc5.jpg" group-title="General",MBC 5 HD - إم بي سي 5
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8;;https://shd-gcp-live-orng.shahid.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8;;https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
-
-#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/morocco/tele-maroc-ma.png" group-title="General",Télé Maroc HD - تيلي ماروك
-https://stream-lb.livemediama.com/tele-maroc/hls/master.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=telemaroc
-
-#EXTINF:-1 tvg-id="ChadaTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://i.imgur.com/8C0R0gX.png" group-title="Music",Chada TV HD - شدى تي في
-https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8;;https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8;;https://stream-lb.livemediama.com/chadatv/hls/master.m3u8;;https://stream-lb.livemediama.com/chada-tv/hls/master.m3u8
-
-#EXTINF:-1 tvg-id="M24Maroc.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/morocco/m24-maroc-ma.png" group-title="News",M24 Maroc HD - إم 24 المغرب
-https://stream-lb.livemediama.com/m24maroc/hls/master.m3u8;;https://stream-lb.livemediama.com/m24/hls/master.m3u8
+https://bac12.backendcloud.cyou/miranorm/lemupvrudxpz/index.html;;dramalive://live_tv_marrocow7?server=0
 
 #EXTINF:-1 tvg-id="Tamazight.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/tamazight.jpg" group-title="General",Tamazight 8 HD - الثامنة الأمازيغية
-https://stream-lb.livemediama.com/tamazight/hls/master.m3u8;;https://stream-lb.livemediama.com/tamazight-tnt/hls/master.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=tamazight
+https://token.easybroadcast.io/all?url=https://cdn.live.easybroadcast.io/abr_corp/73_tamazight_tccybxt/playlist_dvr.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=tamazight;;dramalive://live_tv_murTamazight?server=0
 
 #EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/laayoune.jpg" group-title="General",Laâyoune TV HD - قناة العيون
-https://stream-lb.livemediama.com/laayoune/hls/master.m3u8;;https://stream-lb.livemediama.com/laayoune-tnt/hls/master.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=laayoune
+https://token.easybroadcast.io/all?url=https://cdn.live.easybroadcast.io/abr_corp/73_laayoune_pgagr52/playlist_dvr.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=laayoune;;dramalive://live_tv_marrocow1laayounTv?server=0
+
+#EXTINF:-1 tvg-id="MBC5.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/mbc5.jpg" group-title="General",MBC 5 HD - إم بي سي 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8;;https://shd-gcp-live-orng.shahid.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8;;https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8;;dramalive://live_tv_mbc5?server=0
+
+#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/morocco/tele-maroc-ma.png" group-title="General",Télé Maroc HD - تيلي ماروك
+https://bac12.backendcloud.cyou/miranorm/nutabdrykyvj/index.html;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=telemaroc;;dramalive://live_tv_murtelemaroc?server=0
+
+#EXTINF:-1 tvg-id="ChadaTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://i.imgur.com/8C0R0gX.png" group-title="Music",Chada TV HD - شدى تي في
+https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8;;https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8;;dramalive://live_tv_chada?server=0
+
+#EXTINF:-1 tvg-id="M24Maroc.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/morocco/m24-maroc-ma.png" group-title="News",M24 Maroc HD - إم 24 المغرب
+https://bac12.backendcloud.cyou/miranorm/neopyunijqpc/index.html;;dramalive://live_tv_morrowcow24?server=0
 
 #EXTINF:-1 tvg-id="Medi1TVArabic.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Medi1TV_Logo.png/512px-Medi1TV_Logo.png" group-title="News",Medi1TV Arabic HD - ميدي 1 تي في العربية
-https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8;;https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist_dvr.m3u8
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8;;https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist_dvr.m3u8;;dramalive://live_tv_murmediar?server=0
 
 #EXTINF:-1 tvg-id="Medi1TVMaghreb.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Medi1TV_Logo.png/512px-Medi1TV_Logo.png" group-title="News",Medi1TV Maghreb HD - ميدي 1 تي في المغرب العربي
-https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8;;https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_dvr.m3u8
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8;;https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_dvr.m3u8;;dramalive://live_tv_murmedi?server=0
 
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma" tvg-country="MA" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Medi1TV_Logo.png/512px-Medi1TV_Logo.png" group-title="News",Medi1TV Afrique HD - ميدي 1 تي في إفريقيا
-https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8;;https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8;;https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8;;dramalive://live_tv_murmediaf?server=0
 
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-country="MA" tvg-language="ar" group-title="General",StoryChannel TV HD - ستوري تشانل
 https://136044159.r.cdnsun.net/storychannel.m3u8
