@@ -168,9 +168,6 @@ http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 tvg-id="QudsunaTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/qudsuna_tv.png" group-title="DZ",Qudsuna TV - قناة قدسنا الفضائية
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=0;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=1;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=2;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=3;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=4
 
-#EXTINF:-1 tvg-id="ZahraTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/zahra_tv.jpg" group-title="DZ",Zahra TV - قناة الزهرة الجزائرية
-https://www.elahmad.ru/tv/algeria_live.php?id=zahra_tv;;https://blcco.linkip.org/live/2244_.m3u8;;https://vavoo.to/live2/play3/208882947.m3u8;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=zahra_tv
-
 # ==============================================================================
 # Bouquet: 03_news.m3u
 # ==============================================================================
