@@ -1646,7 +1646,7 @@ https://fast.kwikmotion.com/roya/kids/playlist.m3u8;;dramalive://live_tv_panel_1
 #EXTINF:-1 tvg-id="MarayaKids.ae" tvg-country="AE" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Maraya Kids HD - مرايا أطفال
 dramalive://live_tv_panel_4636e33dccebc110ca838b2702ff7f7d?server=0
 
-#EXTINF:-1 tvg-id="AmouYazid.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amou_yazid.png" group-title="Kids",Amou Yazid HD - قناة عمو يزيد للأطفال
+#EXTINF:-1 tvg-id="AmouYazid.kids" tvg-country="AR" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amou_yazid.png" group-title="Kids",Amou Yazid HD - قناة عمو يزيد للأطفال
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AtfalMawaheb.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/8QG9vJ6.png" group-title="Kids",Atfal & Mawaheb HD - قناة أطفال ومواهب الفضائية
