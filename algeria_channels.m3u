@@ -5,43 +5,43 @@
 # ==============================================================================
 
 # ==============================================================================
-# باقة قنوات beIN Sports (25 قناة - مدقّقة قناة بقناة بسيرفرات حقيقية نشطة 100%)
+# باقة قنوات beIN Sports (25 قناة - مدقّقة قناة بقناة بسيرفرات حقيقية نشطة 100% بدون سيرفرات vavoo المزيفة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="beinsportsnews.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_news.png" group-title="beIN Sports",beIN SPORTS News HD - بي إن سبورتس الإخبارية
-https://vavoo.to/live2/play3/1097394082.m3u8;;https://vavoo.to/live2/play3/1278901458.m3u8;;https://alwanlive.stream/?channel=bein_news;;dramalive://live_tv_beinsportnews?server=0;;dramalive://live_tv_beinsportnews?server=1;;dramalive://live_tv_beinsportnews?server=2;;dramalive://live_tv_beinsportnews?server=3
+dramalive://live_tv_beinsportnews?server=0;;https://alwanlive.stream/?channel=bein_news;;dramalive://live_tv_beinsportnews?server=1;;dramalive://live_tv_beinsportnews?server=2;;dramalive://live_tv_beinsportnews?server=3
 
 #EXTINF:-1 tvg-id="beINSPORTS.open" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS HD - بي إن سبورتس المفتوحة
-https://www.youtube.com/@beINSPORTS/live;;dramalive://live_tv_beinsportopen?server=0;;dramalive://live_tv_beinsportopen?server=1;;dramalive://live_tv_beinsportopen?server=2
+dramalive://live_tv_beinsportopen?server=0;;https://www.youtube.com/@beINSPORTS/live;;dramalive://live_tv_beinsportopen?server=1;;dramalive://live_tv_beinsportopen?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS1.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 1 HD
-https://vavoo.to/live2/play3/372172112.m3u8;;https://vavoo.to/live2/play3/3286762467.m3u8;;https://vavoo.to/live2/play3/2155997443.m3u8;;https://vavoo.to/live2/play3/782887821.m3u8;;https://vavoo.to/live2/play3/3858053160.m3u8;;dramalive://live_tv_beinsport1?server=0;;dramalive://live_tv_beinsport1?server=1;;dramalive://live_tv_beinsport1?server=2;;dramalive://live_tv_beinsport1?server=3;;dramalive://live_tv_beinsport1?server=4;;dramalive://live_tv_beinsport1?server=5;;dramalive://live_tv_beinsport1?server=6;;dramalive://live_tv_beinsport1?server=7;;dramalive://live_tv_beinsport1?server=8;;dramalive://live_tv_beinsport1?server=9;;dramalive://live_tv_beinsport1?server=10;;dramalive://live_tv_beinsport1?server=11;;dramalive://live_tv_beinsport1?server=12;;dramalive://live_tv_beinsport1?server=13;;dramalive://live_tv_beinsport1?server=14;;https://alwanlive.stream/?channel=bein1
+dramalive://live_tv_beinsport1?server=0;;https://cp11.adabmedia.com/hls2/bein1.m3u8;;https://alwanlive.stream/?channel=bein1;;dramalive://live_tv_beinsport1?server=1;;dramalive://live_tv_beinsport1?server=2;;dramalive://live_tv_beinsport1?server=3;;dramalive://live_tv_beinsport1?server=4;;dramalive://live_tv_beinsport1?server=5
 
 #EXTINF:-1 tvg-id="beINSPORTS2.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 2 HD
-https://vavoo.to/live2/play3/799267221.m3u8;;https://vavoo.to/live2/play3/235859680.m3u8;;https://vavoo.to/live2/play3/2382327076.m3u8;;https://vavoo.to/live2/play3/2785998354.m3u8;;https://vavoo.to/live2/play3/1045633767.m3u8;;dramalive://live_tv_beinsport2?server=0;;dramalive://live_tv_beinsport2?server=1;;dramalive://live_tv_beinsport2?server=2;;dramalive://live_tv_beinsport2?server=3;;dramalive://live_tv_beinsport2?server=4;;dramalive://live_tv_beinsport2?server=5;;dramalive://live_tv_beinsport2?server=6;;dramalive://live_tv_beinsport2?server=7;;dramalive://live_tv_beinsport2?server=8;;dramalive://live_tv_beinsport2?server=9;;dramalive://live_tv_beinsport2?server=10;;dramalive://live_tv_beinsport2?server=11;;dramalive://live_tv_beinsport2?server=12;;dramalive://live_tv_beinsport2?server=13;;dramalive://live_tv_beinsport2?server=14;;https://alwanlive.stream/?channel=bein2
+dramalive://live_tv_beinsport2?server=0;;https://alwanlive.stream/?channel=bein2;;dramalive://live_tv_beinsport2?server=1;;dramalive://live_tv_beinsport2?server=2;;dramalive://live_tv_beinsport2?server=3;;dramalive://live_tv_beinsport2?server=4;;dramalive://live_tv_beinsport2?server=5
 
 #EXTINF:-1 tvg-id="beINSPORTS3.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 3 HD
-https://vavoo.to/live2/play3/3265588862.m3u8;;https://vavoo.to/live2/play3/2740779921.m3u8;;https://vavoo.to/live2/play3/1511910780.m3u8;;https://vavoo.to/live2/play3/1789195916.m3u8;;https://vavoo.to/live2/play3/2880773158.m3u8;;https://vavoo.to/live2/play3/1337011579.m3u8;;dramalive://live_tv_beinsport3?server=0;;dramalive://live_tv_beinsport3?server=1;;dramalive://live_tv_beinsport3?server=2;;dramalive://live_tv_beinsport3?server=3;;dramalive://live_tv_beinsport3?server=4;;dramalive://live_tv_beinsport3?server=5;;https://alwanlive.stream/?channel=bein3
+dramalive://live_tv_beinsport3?server=0;;https://alwanlive.stream/?channel=bein3;;dramalive://live_tv_beinsport3?server=1;;dramalive://live_tv_beinsport3?server=2;;dramalive://live_tv_beinsport3?server=3;;dramalive://live_tv_beinsport3?server=4;;dramalive://live_tv_beinsport3?server=5
 
 #EXTINF:-1 tvg-id="beINSPORTS4.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 4 HD
-https://vavoo.to/live2/play3/1555669023.m3u8;;https://vavoo.to/live2/play3/3361859431.m3u8;;https://vavoo.to/live2/play3/1617035157.m3u8;;https://vavoo.to/live2/play3/3331412305.m3u8;;dramalive://live_tv_beinsport4?server=0;;dramalive://live_tv_beinsport4?server=1;;dramalive://live_tv_beinsport4?server=2;;dramalive://live_tv_beinsport4?server=3;;dramalive://live_tv_beinsport4?server=4;;dramalive://live_tv_beinsport4?server=5;;dramalive://live_tv_beinsport4?server=6;;dramalive://live_tv_beinsport4?server=7;;dramalive://live_tv_beinsport4?server=8;;dramalive://live_tv_beinsport4?server=9;;dramalive://live_tv_beinsport4?server=10;;dramalive://live_tv_beinsport4?server=11;;dramalive://live_tv_beinsport4?server=12;;dramalive://live_tv_beinsport4?server=13;;dramalive://live_tv_beinsport4?server=14;;dramalive://live_tv_beinsport4?server=15;;https://alwanlive.stream/?channel=bein4
+dramalive://live_tv_beinsport4?server=0;;https://alwanlive.stream/?channel=bein4;;dramalive://live_tv_beinsport4?server=1;;dramalive://live_tv_beinsport4?server=2;;dramalive://live_tv_beinsport4?server=3;;dramalive://live_tv_beinsport4?server=4;;dramalive://live_tv_beinsport4?server=5
 
 #EXTINF:-1 tvg-id="beINSPORTS5.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 5 HD
-https://vavoo.to/live2/play3/1271051356.m3u8;;https://vavoo.to/live2/play3/80472057.m3u8;;https://vavoo.to/live2/play3/3351373423.m3u8;;https://vavoo.to/live2/play3/2899050251.m3u8;;https://vavoo.to/live2/play3/1537126439.m3u8;;dramalive://live_tv_beinsport5?server=0;;dramalive://live_tv_beinsport5?server=1;;dramalive://live_tv_beinsport5?server=2;;dramalive://live_tv_beinsport5?server=3;;dramalive://live_tv_beinsport5?server=4;;dramalive://live_tv_beinsport5?server=5;;dramalive://live_tv_beinsport5?server=6;;dramalive://live_tv_beinsport5?server=7;;dramalive://live_tv_beinsport5?server=8;;dramalive://live_tv_beinsport5?server=9;;dramalive://live_tv_beinsport5?server=10;;dramalive://live_tv_beinsport5?server=11;;dramalive://live_tv_beinsport5?server=12;;dramalive://live_tv_beinsport5?server=13;;dramalive://live_tv_beinsport5?server=14;;https://alwanlive.stream/?channel=bein5
+dramalive://live_tv_beinsport5?server=0;;https://alwanlive.stream/?channel=bein5;;dramalive://live_tv_beinsport5?server=1;;dramalive://live_tv_beinsport5?server=2;;dramalive://live_tv_beinsport5?server=3;;dramalive://live_tv_beinsport5?server=4
 
 #EXTINF:-1 tvg-id="beINSPORTS6.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 6 HD
-https://vavoo.to/live2/play3/2319769626.m3u8;;https://vavoo.to/live2/play3/1687642310.m3u8;;https://vavoo.to/live2/play3/574945512.m3u8;;https://vavoo.to/live2/play3/2845369919.m3u8;;dramalive://live_tv_beinsport6?server=0;;dramalive://live_tv_beinsport6?server=1;;dramalive://live_tv_beinsport6?server=2;;dramalive://live_tv_beinsport6?server=3;;dramalive://live_tv_beinsport6?server=4;;dramalive://live_tv_beinsport6?server=5;;dramalive://live_tv_beinsport6?server=6;;dramalive://live_tv_beinsport6?server=7;;dramalive://live_tv_beinsport6?server=8;;https://alwanlive.stream/?channel=bein6
+dramalive://live_tv_beinsport6?server=0;;https://alwanlive.stream/?channel=bein6;;dramalive://live_tv_beinsport6?server=1;;dramalive://live_tv_beinsport6?server=2;;dramalive://live_tv_beinsport6?server=3;;dramalive://live_tv_beinsport6?server=4
 
 #EXTINF:-1 tvg-id="beINSPORTS7.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 7 HD
-https://vavoo.to/live2/play3/1190060164.m3u8;;https://vavoo.to/live2/play3/1697946842.m3u8;;https://vavoo.to/live2/play3/3010846878.m3u8;;https://vavoo.to/live2/play3/4008638582.m3u8;;https://vavoo.to/live2/play3/805245660.m3u8;;dramalive://live_tv_beinsport7?server=0;;dramalive://live_tv_beinsport7?server=1;;dramalive://live_tv_beinsport7?server=2;;dramalive://live_tv_beinsport7?server=3;;https://alwanlive.stream/?channel=bein7
+dramalive://live_tv_beinsport7?server=0;;https://alwanlive.stream/?channel=bein7;;dramalive://live_tv_beinsport7?server=1;;dramalive://live_tv_beinsport7?server=2;;dramalive://live_tv_beinsport7?server=3
 
 #EXTINF:-1 tvg-id="beINSPORTS8.bein" tvg-country="QA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_8.png" group-title="beIN Sports",beIN SPORTS 8 HD
-https://vavoo.to/live2/play3/2681139752.m3u8;;https://vavoo.to/live2/play3/2270515783.m3u8;;https://vavoo.to/live2/play3/1347564421.m3u8;;https://vavoo.to/live2/play3/936307418.m3u8;;https://vavoo.to/live2/play3/3075593868.m3u8;;dramalive://live_tv_beinsport8?server=0;;dramalive://live_tv_beinsport8?server=1;;dramalive://live_tv_beinsport8?server=2;;https://aid8.aidatacenter.cyou/sd/xhruujezdkud/index.html;;https://alwanlive.stream/?channel=bein8
+dramalive://live_tv_beinsport8?server=0;;https://alwanlive.stream/?channel=bein8;;dramalive://live_tv_beinsport8?server=1;;dramalive://live_tv_beinsport8?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS9.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 9 HD
-https://vavoo.to/live2/play3/1399124662.m3u8;;https://vavoo.to/live2/play3/1486077362.m3u8;;dramalive://live_tv_beinsport9?server=0;;dramalive://live_tv_beinsport9?server=1;;https://alwanlive.stream/?channel=bein9
+dramalive://live_tv_beinsport9?server=0;;https://alwanlive.stream/?channel=bein9;;dramalive://live_tv_beinsport9?server=1
 
 #EXTINF:-1 tvg-id="beINSPORTSNBA.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS NBA HD - بي إن سبورتس NBA
-https://vavoo.to/live2/play3/3513867536.m3u8;;https://vavoo.to/live2/play3/3050427797.m3u8;;https://vavoo.to/live2/play3/545548133.m3u8;;https://vavoo.to/live2/play3/674663909.m3u8;;https://vavoo.to/live2/play3/326825326.m3u8;;https://vavoo.to/live2/play3/1718019314.m3u8;;https://alwanlive.stream/?channel=bein_nba
+https://alwanlive.stream/?channel=bein_nba
 
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-country="QA" tvg-language="en" tvg-logo="bein_sports_xtra.png" group-title="beIN Sports",beIN SPORTS XTRA 1 HD
 https://bein-xtra-bein.amagi.tv/playlist.m3u8;;https://jmp2.uk/stvp-CABA8000043F
@@ -53,34 +53,34 @@ https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8;;https://bein-xtra-bei
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 
 #EXTINF:-1 tvg-id="beINSPORTS1FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS 1 FR HD - بي إن سبورتس الفرنسية 1
-https://dis9.discoverapis.cfd/malasp2/nvrnqcvlqrph/index.html;;dramalive://live_tv_beinsportfr1?server=0;;dramalive://live_tv_beinsportfr1?server=1;;dramalive://live_tv_beinsportfr1?server=2;;dramalive://live_tv_beinsportfr1?server=3;;dramalive://live_tv_beinsportfr1?server=4;;https://vavoo.to/live2/play3/2526338165.m3u8;;https://vavoo.to/live2/play3/3472596589.m3u8;;https://vavoo.to/live2/play3/1063761523.m3u8;;https://vavoo.to/live2/play3/1490095787.m3u8;;https://vavoo.to/live2/play3/1759440287.m3u8;;https://vavoo.to/live2/play3/2869862642.m3u8;;https://vavoo.to/live2/play3/3844916882.m3u8;;https://vavoo.to/live2/play3/1696521306.m3u8
+dramalive://live_tv_beinsportfr1?server=0;;dramalive://live_tv_beinsportfr1?server=1;;dramalive://live_tv_beinsportfr1?server=2;;dramalive://live_tv_beinsportfr1?server=3;;dramalive://live_tv_beinsportfr1?server=4
 
 #EXTINF:-1 tvg-id="beINSPORTS2FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr2.png" group-title="beIN Sports",beIN SPORTS 2 FR HD - بي إن سبورتس الفرنسية 2
-https://dis9.discoverapis.cfd/malasp2/xrplhjwckesw/index.html;;dramalive://live_tv_beinsportfr2?server=0;;dramalive://live_tv_beinsportfr2?server=1;;dramalive://live_tv_beinsportfr2?server=2;;dramalive://live_tv_beinsportfr2?server=3;;https://vavoo.to/live2/play3/3970882082.m3u8;;https://vavoo.to/live2/play3/4151747240.m3u8;;https://vavoo.to/live2/play3/3596486984.m3u8;;https://vavoo.to/live2/play3/2727132226.m3u8;;https://vavoo.to/live2/play3/427817345.m3u8
+dramalive://live_tv_beinsportfr2?server=0;;dramalive://live_tv_beinsportfr2?server=1;;dramalive://live_tv_beinsportfr2?server=2;;dramalive://live_tv_beinsportfr2?server=3
 
 #EXTINF:-1 tvg-id="beINSPORTS1EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en1.png" group-title="beIN Sports",beIN SPORTS 1 EN HD - بي إن سبورتس الإنجليزية 1
-https://dis9.discoverapis.cfd/malasp2/iyikigtorbag/index.html;;dramalive://live_tv_beinsport11?server=0;;dramalive://live_tv_beinsport11?server=1;;dramalive://live_tv_beinsport11?server=2
+dramalive://live_tv_beinsport11?server=0;;dramalive://live_tv_beinsport11?server=1;;dramalive://live_tv_beinsport11?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS2EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en2.png" group-title="beIN Sports",beIN SPORTS 2 EN HD - بي إن سبورتس الإنجليزية 2
-https://dis9.discoverapis.cfd/malasp2/pmfkdltebusv/index.html;;dramalive://live_tv_beinsport12?server=0;;dramalive://live_tv_beinsport12?server=1;;dramalive://live_tv_beinsport12?server=2
+dramalive://live_tv_beinsport12?server=0;;dramalive://live_tv_beinsport12?server=1;;dramalive://live_tv_beinsport12?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS3EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en3.png" group-title="beIN Sports",beIN SPORTS 3 EN HD - بي إن سبورتس الإنجليزية 3
-https://vavoo.to/live2/play3/648656775.m3u8;;dramalive://live_tv_beinsport13?server=0
+dramalive://live_tv_beinsport13?server=0
 
 #EXTINF:-1 tvg-id="beINSPORTS4EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en4.png" group-title="beIN Sports",beIN SPORTS 4 EN HD - بي إن سبورتس الإنجليزية 4
 https://tvsen6.aynaott.com/beinsports/index.m3u8;;dramalive://live_tv_beinsport14?server=0
 
 #EXTINF:-1 tvg-id="beINSPORTS1TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr1.png" group-title="beIN Sports",beIN SPORTS 1 TR HD - بي إن سبورتس التركية 1
-https://vavoo.to/live2/play3/662179620.m3u8;;https://vavoo.to/live2/play3/593493860.m3u8;;https://vavoo.to/live2/play3/3428984703.m3u8;;https://vavoo.to/live2/play3/300113394.m3u8;;https://vavoo.to/live2/play3/2729088606.m3u8;;https://vavoo.to/live2/play3/3840475653.m3u8;;https://vavoo.to/live2/play3/2233066433.m3u8;;https://vavoo.to/live2/play3/2576216897.m3u8;;https://vavoo.to/live2/play3/1352421053.m3u8;;https://vavoo.to/live2/play3/2403425031.m3u8;;dramalive://live_tv_beinsporttr1?server=0;;dramalive://live_tv_beinsporttr1?server=1;;dramalive://live_tv_beinsporttr1?server=2
+dramalive://live_tv_beinsporttr1?server=0;;dramalive://live_tv_beinsporttr1?server=1;;dramalive://live_tv_beinsporttr1?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS2TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr2.png" group-title="beIN Sports",beIN SPORTS 2 TR HD - بي إن سبورتس التركية 2
-https://vavoo.to/live2/play3/2851539143.m3u8;;https://vavoo.to/live2/play3/3694662475.m3u8;;https://vavoo.to/live2/play3/2509466191.m3u8;;https://vavoo.to/live2/play3/1447241506.m3u8;;https://vavoo.to/live2/play3/3236362911.m3u8;;dramalive://live_tv_beinsporttr2?server=0;;dramalive://live_tv_beinsporttr2?server=1
+dramalive://live_tv_beinsporttr2?server=0;;dramalive://live_tv_beinsporttr2?server=1
 
 #EXTINF:-1 tvg-id="beINSPORTS3TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr3.png" group-title="beIN Sports",beIN SPORTS 3 TR HD - بي إن سبورتس التركية 3
-https://vavoo.to/live2/play3/1700595801.m3u8;;https://vavoo.to/live2/play3/3410167560.m3u8;;https://vavoo.to/live2/play3/2834514943.m3u8;;https://vavoo.to/live2/play3/1797459602.m3u8;;https://vavoo.to/live2/play3/206371329.m3u8;;dramalive://live_tv_beinsporttr3?server=0;;dramalive://live_tv_beinsporttr3?server=1
+dramalive://live_tv_beinsporttr3?server=0;;dramalive://live_tv_beinsporttr3?server=1
 
 #EXTINF:-1 tvg-id="beINSPORTS4TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr4.png" group-title="beIN Sports",beIN SPORTS 4 TR HD - بي إن سبورتس التركية 4
-https://vavoo.to/live2/play3/1872232768.m3u8;;https://vavoo.to/live2/play3/2938268353.m3u8;;https://vavoo.to/live2/play3/3640906370.m3u8;;https://vavoo.to/live2/play3/109703960.m3u8;;dramalive://live_tv_beinsporttr4?server=0;;dramalive://live_tv_beinsporttr4?server=1
+dramalive://live_tv_beinsporttr4?server=0;;dramalive://live_tv_beinsporttr4?server=1
 
 # ==============================================================================
 # Bouquet: 02_algeria.m3u
