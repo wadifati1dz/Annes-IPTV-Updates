@@ -1,19 +1,53 @@
-#EXTM3U
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
 # ==============================================================================
-# باقة القنوات التونسية (Tunisia Bouquet - TN) (5 قنوات مؤكدة ومجربة 100%)
+# باقة القنوات التونسية (Tunisia Bouquet - TN) (16 قناة بسيرفرات متعددة موثقة)
 # ==============================================================================
 
-#EXTINF:-1 tvg-id="ElWatania1.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Watania_1_logo.png/512px-Watania_1_logo.png" group-title="TN",El Watania 1 HD - الوطنية 1 التونسية
-https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR;;https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
+#EXTINF:-1 tvg-id="ElWatania1.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/gNr2V14.png" group-title="TN",Wataniya 1 HD - الوطنية 1
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR;;https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8;;dramalive://live_tv_tuniswatanya1?server=0;;dramalive://live_tv_tuniswatanya1?server=1;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=watania1;;https://www.elahmad.ru/tv/tunisiatv.php
 
-#EXTINF:-1 tvg-id="ElWatania2.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Watania_2_logo.png/512px-Watania_2_logo.png" group-title="TN",El Watania 2 HD - الوطنية 2 التونسية
-https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR;;https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
+#EXTINF:-1 tvg-id="ElWatania2.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/kgkrD3V.png" group-title="TN",Wataniya 2 HD - الوطنية 2
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR;;https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8;;dramalive://live_tv_tuniswatanya2?server=0;;dramalive://live_tv_tuniswatanya2?server=1;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=watania2;;https://www.elahmad.ru/tv/tunisia_watania2.php
 
-#EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-country="TN" tvg-language="ar" group-title="TN",Elyssa TV HD - قناة عليسة التونسية
-https://tv.elyssatv.com/live/master.m3u8
+#EXTINF:-1 tvg-id="WataniaSports.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/kU2x92q.png" group-title="TN",Wataniya Sports HD - الوطنية الرياضية
+dramalive://live_tv_panel_9fc42f4d613f510677c5fbc7cc18bece?server=0
 
-#EXTINF:-1 tvg-id="MosaiqueFM.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/8oF1C2A.png" group-title="TN",Mosaique FM HD - موزاييك إف إم (بث مرئي)
-https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="WataniaEducative.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/yAikuov.png" group-title="TN",Wataniya Educative - الوطنية التربوية
+https://www.youtube.com/@%D9%88%D8%B2%D8%A7%D8%B1%D8%A9%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%D8%A7%D9%84%D8%AA%D8%B1%D8%A8/live;;https://www.youtube.com/@WataniaReplay/live
 
-#EXTINF:-1 tvg-id="JawharaFM.tn" tvg-country="TN" tvg-language="ar" group-title="TN",Jawhara FM TV - جوهرة إف إم (بث مرئي)
-https://streaming.toutech.net/live/jfm/index.m3u8
+#EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/qYG1qLO.png" group-title="TN",El Hiwar Ettounsi HD - الحوار التونسي
+dramalive://live_tv_tunalhiwar?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=elhiwar_ettounsi;;https://www.elahmad.ru/tv/ettounsiatv.php;;https://www.elahmad.ru/tv/live/channels.php?id=760;;dramalive://live_tv_tunalhiwar?server=1;;dramalive://live_tv_tunalhiwar?server=2
+
+#EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/kmfRNVy.png" group-title="TN",Attessia TV HD - قناة التاسعة
+https://cdn.bestream.io:19360/alqanat9/alqanat9.m3u8;;dramalive://live_tv_tuntas9?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=attessia_tv;;https://www.elahmad.ru/tv/live/channels.php?id=772;;dramalive://live_tv_tuntas9?server=1;;dramalive://live_tv_tuntas9?server=2
+
+#EXTINF:-1 tvg-id="NessmaElJadida.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/66CJtdz.png" group-title="TN",Nessma El Jadida HD - نسمة الجديدة
+dramalive://live_tv_tunisnismah?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nessma;;https://www.elahmad.ru/tv/watchtv.php?id=nessma;;https://www.elahmad.ru/tv/nessmatv.php;;dramalive://live_tv_tunisnismah?server=1;;dramalive://live_tv_tunisnismah?server=2;;dramalive://live_tv_tunisnismah?server=3
+
+#EXTINF:-1 tvg-id="HannibalTV.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/sIMmkBo.png" group-title="TN",Hannibal TV HD - قناة حنبعل
+dramalive://live_tv_tunHANNIBAL?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=hannibal;;https://www.elahmad.ru/tv/live/channels.php?id=590;;dramalive://live_tv_tunHANNIBAL?server=1;;dramalive://live_tv_tunHANNIBAL?server=2
+
+#EXTINF:-1 tvg-id="CarthagePlus.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/5BsDW4B.png" group-title="TN",Carthage+ HD - قرطاج+
+dramalive://live_tv_tuncarthageplus?server=0;;dramalive://live_tv_tuncarthageplus?server=1;;dramalive://live_tv_tuncarthageplus?server=2;;dramalive://live_tv_tuncarthageplus?server=3
+
+#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/EePmh2R.png" group-title="TN",Tunisna TV HD - تونسنا
+dramalive://live_tv_tuntunisna?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=tunisna;;https://www.elahmad.ru/tv/live/channels.php?id=742;;dramalive://live_tv_tuntunisna?server=1;;dramalive://live_tv_tuntunisna?server=2
+
+#EXTINF:-1 tvg-id="TelvzaTV.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/3VTZ1QC.png" group-title="TN",Telvza TV - تلفزة تي في
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=telvza
+
+#EXTINF:-1 tvg-id="AlJanoubiyaTV.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/w1bZdap.png" group-title="TN",Al Janoubia TV - قناة الجنوبية
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aljanoubiya
+
+#EXTINF:-1 tvg-id="JawharaTV.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/mRSQ5bP.png" group-title="TN",Jawhara TV HD - جوهرة تي في
+https://streaming.toutech.net/live/jfm/index.m3u8;;dramalive://live_tv_tunjawhara?server=0
+
+#EXTINF:-1 tvg-id="ZitounaTV.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/cZX28lw.png" group-title="TN",Zitouna TV - قناة الزيتونة
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=zitounatv;;https://www.youtube.com/@zitouna_tv_officiel/live
+
+#EXTINF:-1 tvg-id="AlInsenTV.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/Hkdwoe8.png" group-title="TN",Al Insen TV - قناة الإنسان
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alinsen
+
+#EXTINF:-1 tvg-id="MosaiqueFM.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/GDUykah.png" group-title="TN",Mosaique FM TV HD - موزاييك إف إم
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR;;dramalive://live_tv_new_auto_1bace3386a4579661359355e224ff8fd?server=0
