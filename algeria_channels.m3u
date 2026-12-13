@@ -409,9 +409,9 @@ https://lb.oz-tv.store/channel/Infosport.m3u8
 #EXTINF:-1 tvg-id="CanalJ.fr" tvg-name="Canal J HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_J_color.png?h=100" group-title="France",Canal J HD
 https://lb.oz-tv.store/channel/Canal_J.m3u8
 #EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-name="Ciné+ Frisson HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Frisson_color.png?h=100" group-title="France",Ciné+ Frisson HD
-https://blcco.linkip.org/live/841_.m3u8;;https://lb.oz-tv.store/channel/Cine_+_Frisson.m3u8
+https://vavoo.to/live2/play3/3920260937.m3u8;;https://vavoo.to/live2/play3/336074375.m3u8;;https://vavoo.to/live2/play3/1649216218.m3u8;;https://vavoo.to/live2/play3/4123283900.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_frisson/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-name="Ciné+ Emotion HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Emotion_color.png?h=100" group-title="France",Ciné+ Émotion HD
-https://lb.oz-tv.store/channel/Cine_+_%C3%89motion.m3u8
+https://vavoo.to/live2/play3/2737270354.m3u8;;https://vavoo.to/live2/play3/4012587463.m3u8;;https://vavoo.to/live2/play3/227860977.m3u8;;https://vavoo.to/live2/play3/1356146615.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_emotion/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePlusFamily.fr" tvg-name="Ciné+ Family HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Famiz_color.png?h=100" group-title="France",Ciné+ Family HD
 https://vavoo.to/live2/play3/2182084046.m3u8;;https://vavoo.to/live2/play3/2755354291.m3u8;;https://vavoo.to/live2/play3/2833341917.m3u8;;https://vavoo.to/live2/play3/3406691536.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_family/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePlusFestival.fr" tvg-name="Ciné+ Festival HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Club_color.png?h=100" group-title="France",Ciné+ Festival HD
