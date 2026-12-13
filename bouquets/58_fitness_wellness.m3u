@@ -6,54 +6,54 @@
 
 # --- STRENGTH, BODYBUILDING & COMBAT FITNESS (القوة البدنية واللياقة القتالية) ---
 
-#EXTINF:-1 tvg-id="StrongmanChampionsLeague.us" tvg-country="INT" tvg-language="en" group-title="Fitness & Wellness",Strongman Champions League HD - القوة البدنية ورفع الأثقال
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague" tvg-language="en" group-title="Fitness & Wellness",Strongman Champions League HD - القوة البدنية ورفع الأثقال
 https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8;;https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8;;https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FUELTV.pt" tvg-country="INT" tvg-language="en" group-title="Fitness & Wellness",FUEL TV HD - رياضات الحركة واللياقة البدنية
+#EXTINF:-1 tvg-id="FUELTV" tvg-language="en" group-title="Fitness & Wellness",FUEL TV HD - رياضات الحركة واللياقة البدنية
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltv-emea-en/CDN/master.m3u8;;https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FightBox.nl" tvg-country="INT" tvg-language="en" group-title="Fitness & Wellness",FightBox HD - الفنون القتالية واللياقة
+#EXTINF:-1 tvg-id="FightBox" tvg-language="en" group-title="Fitness & Wellness",FightBox HD - الفنون القتالية واللياقة
 https://webtvstream.bhtelecom.ba/fightbox.m3u8;;https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8;;http://92.114.85.87:8003/play/a00b/index.m3u8
 
-#EXTINF:-1 tvg-id="GloryKickboxing.pl" tvg-country="INT" tvg-language="en" group-title="Fitness & Wellness",Glory Kickboxing HD - كيك بوكسينغ ولياقة قتالية
+#EXTINF:-1 tvg-id="GloryKickboxing" tvg-language="en" group-title="Fitness & Wellness",Glory Kickboxing HD - كيك بوكسينغ ولياقة قتالية
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MMATV.us" tvg-country="INT" tvg-language="en" group-title="Fitness & Wellness",MMA-TV.com HD - الفنون القتالية المختلطة
+#EXTINF:-1 tvg-id="MMATV" tvg-language="en" group-title="Fitness & Wellness",MMA-TV.com HD - الفنون القتالية المختلطة
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PFLMMA.us" tvg-country="INT" tvg-language="en" group-title="Fitness & Wellness",PFL MMA HD - دوري القتال المحترف
+#EXTINF:-1 tvg-id="PFLMMA" tvg-language="en" group-title="Fitness & Wellness",PFL MMA HD - دوري القتال المحترف
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 
-#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-country="INT" tvg-language="en" group-title="Fitness & Wellness",Bellator MMA HD - بيلاتور للفنون القتالية
+#EXTINF:-1 tvg-id="BellatorMMA" tvg-language="en" group-title="Fitness & Wellness",Bellator MMA HD - بيلاتور للفنون القتالية
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 
-#EXTINF:-1 tvg-id="PersianaFight.ir" tvg-country="INT" tvg-language="fa" group-title="Fitness & Wellness",Persiana Fight HD - رياضات قتالية
+#EXTINF:-1 tvg-id="PersianaFight" tvg-language="fa" group-title="Fitness & Wellness",Persiana Fight HD - رياضات قتالية
 https://fighthls.persiana.live/hls/stream.m3u8
 
 # --- HEALTH, HOME FITNESS & NUTRITION (الصحة والتغذية والرياضة المنزلية) ---
 
-#EXTINF:-1 tvg-id="DiscoveryHomeHealth.us" tvg-country="INT" tvg-language="es" group-title="Fitness & Wellness",Discovery Home & Health HD - الصحة ونمط الحياة الصحي
+#EXTINF:-1 tvg-id="DiscoveryHomeHealth" tvg-language="es" group-title="Fitness & Wellness",Discovery Home & Health HD - الصحة ونمط الحياة الصحي
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8;;http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 
-#EXTINF:-1 tvg-id="CodeHealthTV.bg" tvg-country="INT" tvg-language="bg" group-title="Fitness & Wellness",Code Health TV HD - الصحة واللياقة البدنية
+#EXTINF:-1 tvg-id="CodeHealthTV" tvg-language="bg" group-title="Fitness & Wellness",Code Health TV HD - الصحة واللياقة البدنية
 https://cdn2.invivo.bg/codehealth_test/index.m3u8
 
-#EXTINF:-1 tvg-id="CCTVHealth.cn" tvg-country="INT" tvg-language="zh" group-title="Fitness & Wellness",CCTV-Health HD - برامج الصحة والتمارين
+#EXTINF:-1 tvg-id="CCTVHealth" tvg-language="zh" group-title="Fitness & Wellness",CCTV-Health HD - برامج الصحة والتمارين
 http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
 
-#EXTINF:-1 tvg-id="CVRHealth.in" tvg-country="INT" tvg-language="te" group-title="Fitness & Wellness",CVR Health - الصحة واليوغا والعافية
+#EXTINF:-1 tvg-id="CVRHealth" tvg-language="te" group-title="Fitness & Wellness",CVR Health - الصحة واليوغا والعافية
 https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8
 
 # --- MEDITATION, STRETCHING & WELLNESS (التأمل والاستشفاء والعافية) ---
 
-#EXTINF:-1 tvg-id="ZenLIFE.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" group-title="Fitness & Wellness",ZenLIFE by Stingray HD - التأمل واليوغا والاسترخاء 24/7
+#EXTINF:-1 tvg-id="ZenLIFE" tvg-language="en" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" group-title="Fitness & Wellness",ZenLIFE by Stingray HD - التأمل واليوغا والاسترخاء 24/7
 https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CA600002VE;;https://jmp2.uk/plu-696998dfa2b623e8b20125a3.m3u8;;https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
 
-#EXTINF:-1 tvg-id="StingrayTheSpa.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200032N6_20250630T232956SQUARE.png" group-title="Fitness & Wellness",Stingray The Spa HD - الاستشفاء العضلي والسبا والهدوء
+#EXTINF:-1 tvg-id="StingrayTheSpa" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200032N6_20250630T232956SQUARE.png" group-title="Fitness & Wellness",Stingray The Spa HD - الاستشفاء العضلي والسبا والهدوء
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CABD1200032N6;;https://jmp2.uk/stvp-USBD3500013DG
 
-#EXTINF:-1 tvg-id="StingrayNaturescape.ca" tvg-country="INT" tvg-language="en" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Fitness & Wellness",Stingray Naturescape HD - الطبيعة والتأمل والاسترخاء
+#EXTINF:-1 tvg-id="StingrayNaturescape" tvg-language="en" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Fitness & Wellness",Stingray Naturescape HD - الطبيعة والتأمل والاسترخاء
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8;;https://jmp2.uk/stvp-CAAJ3400003T7;;https://jmp2.uk/rok-d12329eda6e3dcc1f42ce2a350a4623d.m3u8;;https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8;;https://jmp2.uk/plu-610a9ebe8c2ac2000734776e.m3u8
 
-#EXTINF:-1 tvg-id="EssentialCalm.kr" tvg-country="INT" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4200001YT_20261117T052514SQUARE.png" group-title="Fitness & Wellness",essential; calm HD - التأمل والتركيز والهدوء النفسي
+#EXTINF:-1 tvg-id="EssentialCalm" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4200001YT_20261117T052514SQUARE.png" group-title="Fitness & Wellness",essential; calm HD - التأمل والتركيز والهدوء النفسي
 https://jmp2.uk/stvp-KR4200001YT
