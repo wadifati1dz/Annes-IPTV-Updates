@@ -1,0 +1,38 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
+# ==============================================================================
+# باقة شاهد الرياضية (Shahid Sport Bouquet) (11 قناة رياضية: SSC، ثمانية، FIFA+، MBC Action)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="ShahidSport1.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport 1 (SSC 1 HD) - شاهد سبورت 1
+dramalive://live_tv_sassc1?server=0;;dramalive://live_tv_sassc1?server=1
+
+#EXTINF:-1 tvg-id="ShahidSport2.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport 2 (SSC 2 HD) - شاهد سبورت 2
+dramalive://live_tv_sassc2?server=0
+
+#EXTINF:-1 tvg-id="ShahidSport3.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport 3 (SSC 3 HD) - شاهد سبورت 3
+dramalive://live_tv_sassc3?server=0
+
+#EXTINF:-1 tvg-id="ShahidSport4K.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport 4K (SSC 4K) - شاهد سبورت 4K
+dramalive://live_tv_panel_72feda02cb2346203611e4173cbb916d?server=0
+
+#EXTINF:-1 tvg-id="ShahidSportAction.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport Action (SSC Action) - شاهد سبورت أكشن
+dramalive://live_tv_sasscactionwaleed?server=0
+
+#EXTINF:-1 tvg-id="Thmanyah1.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_9df3b16322fceee120cf2f1493d86bf6.png" group-title="Shahid Sport",Thmanyah 1 HD - ثمانية الرياضية 1
+dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=0;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=1;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=2
+
+#EXTINF:-1 tvg-id="Thmanyah2.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_3be9ec6c73ec25174edae53bca13d544.png" group-title="Shahid Sport",Thmanyah 2 HD - ثمانية الرياضية 2
+dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=0;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=1
+
+#EXTINF:-1 tvg-id="Thmanyah3.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d.png" group-title="Shahid Sport",Thmanyah 3 HD - ثمانية الرياضية 3
+dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=0
+
+#EXTINF:-1 tvg-id="FIFAPlus.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/bd062588-a18c-45bb-9b4a-ca5d902acf29?height=200&width=200" group-title="Shahid Sport",FIFA+ HD (Shahid) - فيفا بلس
+dramalive://live_tv_panel_b478fac47dc44f890400a50cd57d461f?server=0
+
+#EXTINF:-1 tvg-id="MBCActionSport.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_mbcaction.png" group-title="Shahid Sport",MBC Action HD - إم بي سي أكشن
+dramalive://live_tv_mbcaction?server=0;;dramalive://live_tv_mbcaction?server=1
+
+#EXTINF:-1 tvg-id="MBCPlusPower.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dec203cfd83680dbca3a0c650292b55d.png" group-title="Shahid Sport",MBC PLUS POWER HD - إم بي سي بلس باور
+dramalive://live_tv_panel_dec203cfd83680dbca3a0c650292b55d?server=0
