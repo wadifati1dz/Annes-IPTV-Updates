@@ -2310,20 +2310,11 @@ https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8;;https://shd-amg-fast.e
 #EXTINF:-1 tvg-id="ShahidArousBeirut.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Arous Beirut HD - شاهد عروس بيروت
 https://shd-amg-fast.edgenextcdn.net/tx024/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx024/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_bc36bda8c0182cfa711626dff770a7b7?server=0;;dramalive://live_tv_panel_bc36bda8c0182cfa711626dff770a7b7?server=1
 
-#EXTINF:-1 tvg-id="ShahidAlAssouf.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/8126950b-ead8-4736-8c05-423003e4d8c3?height=200&width=200" group-title="Shahid",Shahid Al Assouf HD - شاهد العاصوف
-dramalive://live_tv_panel_18551740ca4ee0e713ccffa9ff4a717c?server=0;;dramalive://live_tv_panel_18551740ca4ee0e713ccffa9ff4a717c?server=1
-
 #EXTINF:-1 tvg-id="ShahidNaserAlQassaby.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Naser Al Qassaby - شاهد ناصر القصبي
 https://shd-amg-fast.edgenextcdn.net/tx017/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx017/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_af70a3d260989694f6ad651ad6c71f8e?server=0;;dramalive://live_tv_panel_af70a3d260989694f6ad651ad6c71f8e?server=1
 
 #EXTINF:-1 tvg-id="ShahidLaba.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Al Laba HD - شاهد اللعبة
 https://2cd04cee17784cb2b72b4399b3444132.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/amagi-now-prod-live-hls-apps-prerolls/tx014/playlist.m3u8?aws.manifestfilter=video_height:144;;dramalive://live_tv_panel_739cd84367c6ef6f09553716f48d6438?server=0;;dramalive://live_tv_panel_739cd84367c6ef6f09553716f48d6438?server=1
-
-#EXTINF:-1 tvg-id="ShahidPodcasters.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Podcasters HD - شاهد البودكاست
-https://shd-amg-fast.edgenextcdn.net/tx028/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx028/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_def6235d6270fca1aa33dadaba2c6bab?server=0;;dramalive://live_tv_panel_def6235d6270fca1aa33dadaba2c6bab?server=1
-
-#EXTINF:-1 tvg-id="ShahidTarab.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Tarab HD - شاهد طرب
-dramalive://live_tv_panel_c810cb28c6493168714ec93bbc19b7ba?server=0;;dramalive://live_tv_panel_c810cb28c6493168714ec93bbc19b7ba?server=1
 
 #EXTINF:-1 tvg-id="ShahidFairoz.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Fairoz HD - شاهد فيروز
 https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_1ff6cd7988c21db592aa7a9154328e3b?server=0;;dramalive://live_tv_panel_1ff6cd7988c21db592aa7a9154328e3b?server=1
@@ -2351,23 +2342,8 @@ https://c78b2b245115439fa65004296fd1d93d.mediatailor.eu-west-1.amazonaws.com/v1/
 # ==============================================================================
 
 # ==============================================================================
-# باقة شاهد الرياضية (Shahid Sport Bouquet) (11 قناة رياضية: SSC، ثمانية، FIFA+، MBC Action)
+# باقة شاهد الرياضية (Shahid Sport Bouquet) (7 قنوات رياضية شغالة ومفتوحة)
 # ==============================================================================
-
-#EXTINF:-1 tvg-id="ShahidSport1.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport 1 (SSC 1 HD) - شاهد سبورت 1
-dramalive://live_tv_sassc1?server=0;;dramalive://live_tv_sassc1?server=1;;https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport
-
-#EXTINF:-1 tvg-id="ShahidSport2.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport 2 (SSC 2 HD) - شاهد سبورت 2
-dramalive://live_tv_sassc2?server=0;;dramalive://live_tv_sassc2?server=1;;https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport2
-
-#EXTINF:-1 tvg-id="ShahidSport3.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport 3 (SSC 3 HD) - شاهد سبورت 3
-dramalive://live_tv_sassc3?server=0;;dramalive://live_tv_sassc3?server=1;;https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport3
-
-#EXTINF:-1 tvg-id="ShahidSport4K.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport 4K (SSC 4K) - شاهد سبورت 4K
-dramalive://live_tv_panel_72feda02cb2346203611e4173cbb916d?server=0;;dramalive://live_tv_panel_72feda02cb2346203611e4173cbb916d?server=1
-
-#EXTINF:-1 tvg-id="ShahidSportAction.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_sassc1.jpg" group-title="Shahid Sport",Shahid Sport Action (SSC Action) - شاهد سبورت أكشن
-dramalive://live_tv_sasscactionwaleed?server=0;;dramalive://live_tv_sasscactionwaleed?server=1
 
 #EXTINF:-1 tvg-id="Thmanyah1.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_9df3b16322fceee120cf2f1493d86bf6.png" group-title="Shahid Sport",Thmanyah 1 HD - ثمانية الرياضية 1
 dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=0;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=1;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=2;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=3;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=4
@@ -2379,13 +2355,16 @@ dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=0;;dramalive:/
 dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=0;;dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=1
 
 #EXTINF:-1 tvg-id="FIFAPlus.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/bd062588-a18c-45bb-9b4a-ca5d902acf29?height=200&width=200" group-title="Shahid Sport",FIFA+ HD (Shahid) - فيفا بلس
-https://c78b2b245115439fa65004296fd1d93d.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/bitmovin-prod-live-apps/live/bitmovin-fifa-plus/cbf387ad92f13b24a3be8a5c99e77835/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_b478fac47dc44f890400a50cd57d461f?server=0;;dramalive://live_tv_panel_b478fac47dc44f890400a50cd57d461f?server=1
+https://c78b2b245115439fa65004296fd1d93d.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/bitmovin-prod-live-apps/live/bitmovin-fifa-plus/cbf387ad92f13b24a3be8a5c99e77835/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_b478fac47dc44f890400a50cd57d461f?server=0
 
 #EXTINF:-1 tvg-id="MBCActionSport.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_mbcaction.png" group-title="Shahid Sport",MBC Action HD - إم بي سي أكشن
-dramalive://live_tv_mbcaction?server=0;;dramalive://live_tv_mbcaction?server=1;;dramalive://live_tv_mbcaction?server=2;;dramalive://live_tv_mbcaction?server=3;;dramalive://live_tv_mbcaction?server=4;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/3007f5732620780793251011859500a0/index.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mbc_action
+dramalive://live_tv_mbcaction?server=0;;dramalive://live_tv_mbcaction?server=1;;dramalive://live_tv_mbcaction?server=2;;dramalive://live_tv_mbcaction?server=3;;dramalive://live_tv_mbcaction?server=4;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/3007f5732620780793251011859500a0/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCMasr2Sport.shd" tvg-language="ar" tvg-logo="https://i.imgur.com/1sM0bG8.png" group-title="Shahid Sport",MBC Masr 2 HD - إم بي سي مصر 2
+dramalive://live_tv_mbcmasr2?server=0;;dramalive://live_tv_mbcmasr2?server=1;;dramalive://live_tv_mbcmasr2?server=2;;dramalive://live_tv_mbcmasr2?server=3;;dramalive://live_tv_mbcmasr2?server=4
 
 #EXTINF:-1 tvg-id="MBCPlusPower.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dec203cfd83680dbca3a0c650292b55d.png" group-title="Shahid Sport",MBC PLUS POWER HD - إم بي سي بلس باور
-dramalive://live_tv_panel_dec203cfd83680dbca3a0c650292b55d?server=0;;dramalive://live_tv_panel_dec203cfd83680dbca3a0c650292b55d?server=1
+dramalive://live_tv_panel_dec203cfd83680dbca3a0c650292b55d?server=0
 
 # ==============================================================================
 # Bouquet: 17_egypt.m3u
