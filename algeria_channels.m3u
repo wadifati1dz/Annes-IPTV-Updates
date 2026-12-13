@@ -412,8 +412,12 @@ https://lb.oz-tv.store/channel/Canal_J.m3u8
 https://blcco.linkip.org/live/841_.m3u8;;https://lb.oz-tv.store/channel/Cine_+_Frisson.m3u8
 #EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-name="Ciné+ Emotion HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Emotion_color.png?h=100" group-title="France",Ciné+ Émotion HD
 https://lb.oz-tv.store/channel/Cine_+_%C3%89motion.m3u8
+#EXTINF:-1 tvg-id="CinePlusFamily.fr" tvg-name="Ciné+ Family HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Famiz_color.png?h=100" group-title="France",Ciné+ Family HD
+https://vavoo.to/live2/play3/2182084046.m3u8;;https://vavoo.to/live2/play3/2755354291.m3u8;;https://vavoo.to/live2/play3/2833341917.m3u8;;https://vavoo.to/live2/play3/3406691536.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_family/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="CinePlusFestival.fr" tvg-name="Ciné+ Festival HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Club_color.png?h=100" group-title="France",Ciné+ Festival HD
+https://vavoo.to/live2/play3/399822143.m3u8;;https://vavoo.to/live2/play3/2651402557.m3u8;;https://vavoo.to/live2/play3/1800537483.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_festival/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="Ciné+ Classic HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Classic_color.png?h=100" group-title="France",Ciné+ Classic HD
-https://lb.oz-tv.store/channel/Cine_+_Classic.m3u8
+https://vavoo.to/live2/play3/581219766.m3u8;;https://vavoo.to/live2/play3/3677483481.m3u8;;https://vavoo.to/live2/play3/3342642717.m3u8;;https://vavoo.to/live2/play3/3743809175.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_classic/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5Monde.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/tv5monde.png" group-title="France",TV5Monde France HD
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_life.png" group-title="Lifestyle",RMC Life HD
