@@ -21,10 +21,10 @@ dramalive://live_tv_egniledrama?server=0;;https://www.elahmad.ru/tv/mobiletv/gla
 dramalive://live_tv_egnilecinema?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_cinema;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=nilecinema;;dramalive://live_tv_egnilecinema?server=1
 
 #EXTINF:-1 tvg-id="NileComedy.eg" tvg-country="EG" tvg-language="ar" group-title="Comedy",Nile Comedy - نايل كوميدي
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_comedy;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=nilecomedy
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=nilecomedy;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_comedy
 
 #EXTINF:-1 tvg-id="NileLife.eg" tvg-country="EG" tvg-language="ar" group-title="Entertainment",Nile Life - نايل لايف
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_life;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=nilelife
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=nilelife;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_life
 
 #EXTINF:-1 tvg-id="NileSport.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/nile_sport.jpg" group-title="Sports",Nile Sport - نايل سبورت
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nilesport;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nile_sport
@@ -43,13 +43,13 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=MasperoZaman
 
 # --- شبكات DMC / CBC / ON / الحياة / MBC مصر ---
 #EXTINF:-1 tvg-id="DMC.eg" tvg-country="EG" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_egdmclive.png" group-title="General",DMC HD - دي إم سي
-dramalive://live_tv_egdmclive?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dmc_live_tv;;https://www.elahmad.ru/tv/watchtv.php?id=dmc;;https://www.elahmad.ru/tv/live/channels.php?id=774;;dramalive://live_tv_egdmclive?server=1
+https://vavoo.to/live2/play3/3709147423.m3u8;;dramalive://live_tv_egdmclive?server=3;;dramalive://live_tv_egdmclive?server=0;;dramalive://live_tv_egdmclive?server=1
 
 #EXTINF:-1 tvg-id="DMCDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_egdmcdrama.png" group-title="Series",DMC Drama HD - دي إم سي دراما
 dramalive://live_tv_egdmcdrama?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=dmc_drama_tv;;https://www.elahmad.ru/tv/watchtv.php?id=dmc_drama;;https://www.elahmad.ru/tv/live/channels.php?id=504;;dramalive://live_tv_egdmcdrama?server=1
 
 #EXTINF:-1 tvg-id="CBC.eg" tvg-country="EG" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_cbcegy.png" group-title="General",CBC HD - سي بي سي
-dramalive://live_tv_cbcegy?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_tv;;https://www.elahmad.ru/tv/live/sl.php?id=cbc;;https://www.elahmad.ru/tv/live/channels.php?id=482;;dramalive://live_tv_cbcegy?server=1
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=cbc;;dramalive://live_tv_cbcegy?server=0;;dramalive://live_tv_cbcegy?server=1
 
 #EXTINF:-1 tvg-id="CBCDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_cbcegydrama.png" group-title="Series",CBC Drama HD - سي بي سي دراما
 dramalive://live_tv_cbcegydrama?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_drama;;https://www.elahmad.ru/tv/live/sl.php?id=cbc_drama;;https://www.elahmad.ru/tv/live/channels.php?id=739;;dramalive://live_tv_cbcegydrama?server=1
@@ -58,7 +58,7 @@ dramalive://live_tv_cbcegydrama?server=0;;https://www.elahmad.ru/tv/mobiletv/gla
 dramalive://live_tv_cbcsofra?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_sofra;;https://www.elahmad.ru/tv/watchtv.php?id=cbc_sofra;;dramalive://live_tv_cbcsofra?server=1;;dramalive://live_tv_cbcsofra?server=2
 
 #EXTINF:-1 tvg-id="ONE.eg" tvg-country="EG" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_egyone.png" group-title="General",ON E HD - أون إي
-dramalive://live_tv_egyone?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=ontv1;;https://www.elahmad.ru/tv/on-live-egypt.php;;https://www.elahmad.ru/tv/live/sl.php?id=on_tv_eg;;dramalive://live_tv_egyone?server=1
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=ontv;;dramalive://live_tv_egyone?server=0;;dramalive://live_tv_egyone?server=1
 
 #EXTINF:-1 tvg-id="ONDrama.eg" tvg-country="EG" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_egyondrama.png" group-title="Series",ON Drama HD - أون دراما
 dramalive://live_tv_egyondrama?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=on_drama;;dramalive://live_tv_egyondrama?server=1
@@ -122,7 +122,7 @@ dramalive://live_tv_new_auto_2a6a989239b513d92e0c1d902956150d?server=0
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alshamstv
 
 #EXTINF:-1 tvg-id="AlHadathAlyoum.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/R7CJnPG.png" group-title="General",Al Hadath Al Youm - الحدث اليوم
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alhadath_alyoum
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=alhadath;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alhadath_alyoum
 
 # --- قنوات الأخبار والوثائقيات والأندية الرياضية ---
 #EXTINF:-1 tvg-id="ExtraNews.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="News",Extra News HD - إكسترا نيوز
@@ -154,7 +154,7 @@ dramalive://live_tv_egpncdrama2?server=0;;https://www.elahmad.ru/tv/mobiletv/gla
 dramalive://live_tv_egpncfilm?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_film;;dramalive://live_tv_egpncfilm?server=1
 
 #EXTINF:-1 tvg-id="PNCFood.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/mN5wZlP.png" group-title="Lifestyle",PNC Food - بانوراما فود
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_food
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=panoramafood;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_food
 
 #EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-title="Movies",Rotana Cinema Masr HD - روتانا سينما مصر
 https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8;;dramalive://live_tv_rotanacinema?server=0
@@ -167,16 +167,16 @@ https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8;;dramalive://live_tv_panel_7e5e
 
 # --- القنوات الدينية والروحية المصرية ---
 #EXTINF:-1 tvg-id="ElnasTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/AU8YNYN.png" group-title="Religious",Al Nas TV - قناة الناس
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=elnastv;;https://www.youtube.com/@alnasTV/live
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=alnas;;https://www.youtube.com/@alnasTV/live
 
 #EXTINF:-1 tvg-id="MisrQuranKareem.eg" tvg-country="EG" tvg-language="ar" group-title="Religious",Misr Quran Kareem - مصر قرآن كريم
 https://www.youtube.com/@QuranradioCairo/live;;https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
 
 #EXTINF:-1 tvg-id="AlRahma.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/bK9LWJp.png" group-title="Religious",Al Rahma TV - قناة الرحمة
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alrahma_1
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=alrahma;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=alrahma_1
 
 #EXTINF:-1 tvg-id="AlNadaTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/ai9wPUW.png" group-title="Religious",Al Nada TV - قناة الندى
-https://www.youtube.com/@AlNadaTV/live
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=alnada;;https://www.youtube.com/@AlNadaTV/live
 
 #EXTINF:-1 tvg-id="AghapyTV.eg" tvg-country="EG" tvg-language="ar" group-title="Religious",Aghapy TV HD - أغابي
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8;;dramalive://live_tv_new_auto_f41fe6146a04bb2c405869d83e22e0b0?server=0

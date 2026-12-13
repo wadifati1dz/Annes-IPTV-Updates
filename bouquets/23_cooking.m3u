@@ -17,7 +17,7 @@ https://blcco.linkip.org/live/2244_.m3u8;;https://www.youtube.com/channel/UCx0vQ
 dramalive://live_tv_cbcsofra?server=0;;dramalive://live_tv_cbcsofra?server=1;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=cbc_sofra
 
 #EXTINF:-1 tvg-id="PNCFood.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/mN5wZlP.png" group-title="Cooking",PNC Food HD - بانوراما فود (الطبخ المصري والعربي وبرامج الطهاة)
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_food
+https://www.elahmad.ru/tv/arabic-tv-online.php?id=panoramafood;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=panorama_food
 
 #EXTINF:-1 tvg-id="RoyaKitchen.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/roya_kitchen.png" group-title="Cooking",Roya Kitchen HD - رؤيا كيتشن (أشهى الأطباق والوصفات وبرامج الطهاة)
 https://fast.kwikmotion.com/roya/kitchen/playlist.m3u8
