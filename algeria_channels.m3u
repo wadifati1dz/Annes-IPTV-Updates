@@ -8272,10 +8272,16 @@ https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 # ==============================================================================
 
 # ==============================================================================
-# باقة اللياقة البدنية واليوغا والتأمل (Fitness & Wellness) (12 قناة شغالة 100% — بدون MMA)
+# باقة اللياقة البدنية واليوغا والتأمل (Fitness & Wellness) (16 قناة شغالة 100% — بدون MMA)
 # ==============================================================================
 
 # --- PILATES & YOGA (اليوغا والبيلاتس) ---
+
+#EXTINF:-1 tvg-id="IndiaTVYoga" tvg-language="hi" group-title="Fitness & Wellness",IndiaTV Yoga LIVE - اليوغا والتمارين اليومية
+https://www.youtube.com/@IndiaTVYoga/live
+
+#EXTINF:-1 tvg-id="CosmicKidsYoga" tvg-language="en" group-title="Fitness & Wellness",Cosmic Kids Yoga LIVE - يوغا الأطفال والعائلة
+https://www.youtube.com/@CosmicKidsYoga/live
 
 #EXTINF:-1 tvg-id="PilatesTV" tvg-language="en" group-title="Fitness & Wellness",Pilates TV Live - بيلاتس مباشر 24/7
 https://www.youtube.com/watch?v=lnP988dVswU
@@ -8303,6 +8309,12 @@ https://www.youtube.com/watch?v=Mg71qKLF9Fk
 https://www.youtube.com/watch?v=I9Kn7uYT9Vs
 
 # --- MEDITATION, RECOVERY & WELLNESS (التأمل والاستشفاء والعافية) ---
+
+#EXTINF:-1 tvg-id="TheHonestGuys" tvg-language="en" group-title="Fitness & Wellness",The Honest Guys LIVE - التأمل والاسترخاء الموجه
+https://www.youtube.com/@TheHonestGuys/live
+
+#EXTINF:-1 tvg-id="SahajaYogaMeditation" tvg-language="en" group-title="Fitness & Wellness",Sahaja Yoga Meditation 24/7 - التأمل واليوغا
+https://www.youtube.com/watch?v=jmPcXCzNUmw
 
 #EXTINF:-1 tvg-id="GuidedMeditationLive" tvg-language="en" group-title="Fitness & Wellness",Guided Meditation 24/7 - التأمل الموجه والعافية
 https://www.youtube.com/watch?v=bf9jN7FIzV4
