@@ -5,64 +5,64 @@
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="ShahidAflam.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Aflam HD - شاهد أفلام
-dramalive://live_tv_panel_722631e846d450cdfd7005236e983c36?server=0
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_722631e846d450cdfd7005236e983c36?server=0;;dramalive://live_tv_panel_722631e846d450cdfd7005236e983c36?server=1
 
 #EXTINF:-1 tvg-id="ShahidAction1.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Action 1 HD - شاهد أكشن 1
-dramalive://live_tv_shahidarabicaction1?server=0
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_shahidarabicaction1?server=0;;dramalive://live_tv_shahidarabicaction1?server=1
 
 #EXTINF:-1 tvg-id="ShahidThriller1.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Thriller 1 HD - شاهد إثارة 1
-dramalive://live_tv_shahidarabicthriller1?server=0
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_shahidarabicthriller1?server=0;;dramalive://live_tv_shahidarabicthriller1?server=1
 
 #EXTINF:-1 tvg-id="ShahidAlmasrah.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Almasrah HD - شاهد المسرح
-dramalive://live_tv_panel_4d24cee62a85513db4682daa98c7b4fb?server=0
+https://shd-amg-fast.edgenextcdn.net/tx009/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx009/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_4d24cee62a85513db4682daa98c7b4fb?server=0;;dramalive://live_tv_panel_4d24cee62a85513db4682daa98c7b4fb?server=1
 
 #EXTINF:-1 tvg-id="ShahidAlkaber.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Alkaber HD - شاهد الكبير
-dramalive://live_tv_panel_53e1b38420b3fec86169d6a7212455c2?server=0
+https://shd-amg-fast.edgenextcdn.net/tx013/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx013/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_53e1b38420b3fec86169d6a7212455c2?server=0;;dramalive://live_tv_panel_53e1b38420b3fec86169d6a7212455c2?server=1
 
 #EXTINF:-1 tvg-id="ShahidTash.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Tash HD - شاهد طاش
-dramalive://live_tv_panel_f6d13152b9df0e816404c098f89ddaf3?server=0
+https://shd-amg-fast.edgenextcdn.net/tx015/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx015/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_f6d13152b9df0e816404c098f89ddaf3?server=0;;dramalive://live_tv_panel_f6d13152b9df0e816404c098f89ddaf3?server=1
 
 #EXTINF:-1 tvg-id="ShahidMaraya.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Maraya HD - شاهد مرايا
-dramalive://live_tv_panel_37e3739aca14baad244955a185d9c97d?server=0
+https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_37e3739aca14baad244955a185d9c97d?server=0;;dramalive://live_tv_panel_37e3739aca14baad244955a185d9c97d?server=1
 
 #EXTINF:-1 tvg-id="ShahidAlsham.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Alsham HD - شاهد الشام
-dramalive://live_tv_panel_0774d8498da2b3f93371173c45dc9fad?server=0
+https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_0774d8498da2b3f93371173c45dc9fad?server=0;;dramalive://live_tv_panel_0774d8498da2b3f93371173c45dc9fad?server=1
 
 #EXTINF:-1 tvg-id="ShahidArousBeirut.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Arous Beirut HD - شاهد عروس بيروت
-dramalive://live_tv_panel_bc36bda8c0182cfa711626dff770a7b7?server=0
+https://shd-amg-fast.edgenextcdn.net/tx024/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx024/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_bc36bda8c0182cfa711626dff770a7b7?server=0;;dramalive://live_tv_panel_bc36bda8c0182cfa711626dff770a7b7?server=1
 
 #EXTINF:-1 tvg-id="ShahidAlAssouf.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/8126950b-ead8-4736-8c05-423003e4d8c3?height=200&width=200" group-title="Shahid",Shahid Al Assouf HD - شاهد العاصوف
-dramalive://live_tv_panel_18551740ca4ee0e713ccffa9ff4a717c?server=0
+dramalive://live_tv_panel_18551740ca4ee0e713ccffa9ff4a717c?server=0;;dramalive://live_tv_panel_18551740ca4ee0e713ccffa9ff4a717c?server=1
 
 #EXTINF:-1 tvg-id="ShahidNaserAlQassaby.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Naser Al Qassaby - شاهد ناصر القصبي
-dramalive://live_tv_panel_af70a3d260989694f6ad651ad6c71f8e?server=0
+https://shd-amg-fast.edgenextcdn.net/tx017/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx017/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_af70a3d260989694f6ad651ad6c71f8e?server=0;;dramalive://live_tv_panel_af70a3d260989694f6ad651ad6c71f8e?server=1
 
 #EXTINF:-1 tvg-id="ShahidLaba.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Al Laba HD - شاهد اللعبة
-dramalive://live_tv_panel_739cd84367c6ef6f09553716f48d6438?server=0
+https://2cd04cee17784cb2b72b4399b3444132.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/amagi-now-prod-live-hls-apps-prerolls/tx014/playlist.m3u8?aws.manifestfilter=video_height:144;;dramalive://live_tv_panel_739cd84367c6ef6f09553716f48d6438?server=0;;dramalive://live_tv_panel_739cd84367c6ef6f09553716f48d6438?server=1
 
 #EXTINF:-1 tvg-id="ShahidPodcasters.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Podcasters HD - شاهد البودكاست
-dramalive://live_tv_panel_def6235d6270fca1aa33dadaba2c6bab?server=0
+https://shd-amg-fast.edgenextcdn.net/tx028/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx028/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_def6235d6270fca1aa33dadaba2c6bab?server=0;;dramalive://live_tv_panel_def6235d6270fca1aa33dadaba2c6bab?server=1
 
 #EXTINF:-1 tvg-id="ShahidTarab.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Tarab HD - شاهد طرب
-dramalive://live_tv_panel_c810cb28c6493168714ec93bbc19b7ba?server=0
+dramalive://live_tv_panel_c810cb28c6493168714ec93bbc19b7ba?server=0;;dramalive://live_tv_panel_c810cb28c6493168714ec93bbc19b7ba?server=1
 
 #EXTINF:-1 tvg-id="ShahidFairoz.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/topics/shahid.jpg" group-title="Shahid",Shahid Fairoz HD - شاهد فيروز
-dramalive://live_tv_panel_1ff6cd7988c21db592aa7a9154328e3b?server=0
+https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8;;https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264;;dramalive://live_tv_panel_1ff6cd7988c21db592aa7a9154328e3b?server=0;;dramalive://live_tv_panel_1ff6cd7988c21db592aa7a9154328e3b?server=1
 
 #EXTINF:-1 tvg-id="ShahidMohammedAbdu.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/df3d20a9-b9a7-4d07-a96d-1a55f5fe79de?height=200&width=200" group-title="Shahid",Shahid Mohammed Abdu - محمد عبده
-dramalive://live_tv_panel_6aeeaa86997cd98ea22d2bb2e36d6650?server=0
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mohammed-abdou/ae9bed6024bb80026b2ab5a4de4754ef/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_6aeeaa86997cd98ea22d2bb2e36d6650?server=0;;dramalive://live_tv_panel_6aeeaa86997cd98ea22d2bb2e36d6650?server=1
 
 #EXTINF:-1 tvg-id="ShahidRashedAlMajed.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/d83a0912-18cf-43e6-a7ae-ab97b8e3b060?height=200&width=200" group-title="Shahid",Shahid Rashed Al Majed - راشد الماجد
-dramalive://live_tv_panel_accff44ffdae0cc401ef9ea20e0d22cb?server=0
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-rashed-almajed/5acf573bde2dd6f133cbd6a338b1f312/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_accff44ffdae0cc401ef9ea20e0d22cb?server=0;;dramalive://live_tv_panel_accff44ffdae0cc401ef9ea20e0d22cb?server=1
 
 #EXTINF:-1 tvg-id="ShahidRabehSaqer.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/b96e8146-0e05-4362-b6ec-e3c33f7b59c5?height=200&width=200" group-title="Shahid",Shahid Rabeh Saqer - رابح صقر
-dramalive://live_tv_panel_8fc2641cc1913bad3ee8b63b00a6d01c?server=0
+https://b641c63d8b804b078646779ef2b110a7.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/amagi-now-prod-live-hls-apps/tx004/playlist.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_8fc2641cc1913bad3ee8b63b00a6d01c?server=0;;dramalive://live_tv_panel_8fc2641cc1913bad3ee8b63b00a6d01c?server=1
 
 #EXTINF:-1 tvg-id="ShahidAbdulmajeed.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/77d8d385-8582-4d4f-bbb0-e49889cefaf4?height=200&width=200" group-title="Shahid",Shahid Abdulmajeed - عبدالمجيد عبدالله
-dramalive://live_tv_panel_70437ec1bb0da9c295641854c3e60287?server=0
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-abdulmajeed-abdullah/def450c25e1f2dd4379ca782e07c96a8/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_70437ec1bb0da9c295641854c3e60287?server=0;;dramalive://live_tv_panel_70437ec1bb0da9c295641854c3e60287?server=1
 
 #EXTINF:-1 tvg-id="ShahidMajidAlMohandis.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/120be426-b64c-41a0-a0dc-ee35bf5a298e?height=200&width=200" group-title="Shahid",Shahid Majid Al Mohandis - ماجد المهندس
-dramalive://live_tv_panel_eafc24b72d25f33e8b4e2d1aec295e93?server=0
+https://b641c63d8b804b078646779ef2b110a7.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/amagi-now-prod-live-hls-apps/tx019/playlist.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_eafc24b72d25f33e8b4e2d1aec295e93?server=0;;dramalive://live_tv_panel_eafc24b72d25f33e8b4e2d1aec295e93?server=1
 
 #EXTINF:-1 tvg-id="ShahidAlsuria.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_f09fffddf32a7988966fb69adb5bc5b9.webp" group-title="Shahid",Shahid Alsuria HD - شاهد السورية
-dramalive://live_tv_panel_f09fffddf32a7988966fb69adb5bc5b9?server=0
+https://c78b2b245115439fa65004296fd1d93d.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/bitmovin-prod-live-apps/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_f09fffddf32a7988966fb69adb5bc5b9?server=0;;dramalive://live_tv_panel_f09fffddf32a7988966fb69adb5bc5b9?server=1
