@@ -1,5 +1,5 @@
 ﻿{
-    "version":  5,
+    "version":  6,
     "channels":  [
                      {
                          "id":  "pod_0",
@@ -376,6 +376,249 @@
                          "subtitle":  "Business, markets \u0026 tech • Scott Galloway",
                          "language":  "en",
                          "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/06/46/c906468e-11b3-4864-38ae-302c042c3b9b/mza_4417741141265378429.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_100",
+                         "feedUrl":  "https://feeds.simplecast.com/YzVDtbov",
+                         "name":  "من زكاها - تطوير الذات",
+                         "subtitle":  "ثقافة ومجتمع • تطوير الذات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f6/b3/18/f6b3183b-6d08-8774-8d64-e3bc35bb94a7/mza_5962871467051522210.jpg/600x600bb.jpg",
+                         "episodeCount":  126
+                     },
+                     {
+                         "id":  "pod_ar_101",
+                         "feedUrl":  "https://anchor.fm/s/108ee1584/podcast/rss",
+                         "name":  "عَون مونوكاست",
+                         "subtitle":  "ثقافة ومجتمع • تطوير الذات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/07/ff/54/07ff54e5-5b96-e973-657b-6f543e0ecae9/1f973524-a92a-45c8-bd3c-bfec77ed678a.png/600x600bb.jpg",
+                         "episodeCount":  11
+                     },
+                     {
+                         "id":  "pod_ar_102",
+                         "feedUrl":  "https://anchor.fm/s/108148058/podcast/rss",
+                         "name":  "بودكاست وعي| podcast@wahe4",
+                         "subtitle":  "ثقافة ومجتمع • تطوير الذات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/7a/ca/a07acae5-8be6-3250-1147-c558efd56f88/mza_7440152408459235285.jpg/600x600bb.jpg",
+                         "episodeCount":  30
+                     },
+                     {
+                         "id":  "pod_ar_103",
+                         "feedUrl":  "https://media.podeo.co/rss/MjUxMDI",
+                         "name":  "قصص بودكاست",
+                         "subtitle":  "ثقافة ومجتمع • تطوير الذات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/34/70/b4/3470b4d6-2753-105f-598d-cb9b52e08ee6/mza_17060203054482952079.jpg/600x600bb.jpg",
+                         "episodeCount":  70
+                     },
+                     {
+                         "id":  "pod_ar_104",
+                         "feedUrl":  "https://anchor.fm/s/ed1d3df8/podcast/rss",
+                         "name":  "بودكاست جيرتنا",
+                         "subtitle":  "ثقافة ومجتمع • تطوير الذات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/57/96/a3/5796a315-8e12-252e-fdb9-a0aef32952a0/mza_4928349478148853786.jpg/600x600bb.jpg",
+                         "episodeCount":  11
+                     },
+                     {
+                         "id":  "pod_ar_105",
+                         "feedUrl":  "https://feeds.simplecast.com/kRf6iXpw",
+                         "name":  "البودكاست المفضل",
+                         "subtitle":  "ثقافة ومجتمع • تطوير الذات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/9c/68/f99c686b-9a61-c23e-2204-cd9130a1f02d/mza_14834582503919526841.jpg/600x600bb.jpg",
+                         "episodeCount":  14
+                     },
+                     {
+                         "id":  "pod_ar_106",
+                         "feedUrl":  "https://anchor.fm/s/c9b1f430/podcast/rss",
+                         "name":  "بودكاست مرفأ",
+                         "subtitle":  "ثقافة ومجتمع • تطوير الذات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/b4/49/28/b449281a-f173-867b-de15-c9309f255958/mza_14097476131175860593.jpg/600x600bb.jpg",
+                         "episodeCount":  12
+                     },
+                     {
+                         "id":  "pod_ar_107",
+                         "feedUrl":  "https://feeds.soundcloud.com/users/soundcloud:users:877640584/sounds.rss",
+                         "name":  "بودكاست جَنان",
+                         "subtitle":  "ثقافة ومجتمع • علم النفس",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ed/a8/5d/eda85d82-b038-d023-75b7-b00fe7e56d92/mza_7969563001031187172.jpg/600x600bb.jpg",
+                         "episodeCount":  9
+                     },
+                     {
+                         "id":  "pod_ar_108",
+                         "feedUrl":  "https://feeds.soundcloud.com/users/soundcloud:users:23937357/sounds.rss",
+                         "name":  "بودكاست حكاية",
+                         "subtitle":  "ثقافة ومجتمع • علم النفس",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/32/96/cb/3296cbcc-e62f-9454-e685-a8df21fc6221/mza_1720979388284461065.jpg/600x600bb.jpg",
+                         "episodeCount":  1
+                     },
+                     {
+                         "id":  "pod_ar_109",
+                         "feedUrl":  "https://anchor.fm/s/116bff3a8/podcast/rss",
+                         "name":  "Laha Podcast | لها بودكاست",
+                         "subtitle":  "ثقافة ومجتمع • علم النفس",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/c3/2e/e7c32e79-c51b-507d-7912-01685b0aee37/mza_14838885369580926967.jpg/600x600bb.jpg",
+                         "episodeCount":  12
+                     },
+                     {
+                         "id":  "pod_ar_110",
+                         "feedUrl":  "https://feeds.simplecast.com/zl4a2pug",
+                         "name":  "بودكاست الصحة النفسية",
+                         "subtitle":  "ثقافة ومجتمع • علم النفس",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/54/53/c3/5453c3c0-a078-8b90-d1b3-3a4d80e85de7/mza_16172422302770403581.jpeg/600x600bb.jpg",
+                         "episodeCount":  77
+                     },
+                     {
+                         "id":  "pod_ar_111",
+                         "feedUrl":  "https://media.rss.com/nfseetelshrekat/feed.xml",
+                         "name":  "بودكاست نفسية الشركات",
+                         "subtitle":  "ثقافة ومجتمع • علم النفس",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/26/b0/f0/26b0f007-215e-8dcb-0a41-feceb9fa4e20/mza_8906390808845462698.png/600x600bb.jpg",
+                         "episodeCount":  14
+                     },
+                     {
+                         "id":  "pod_ar_112",
+                         "feedUrl":  "https://anchor.fm/s/fdd25c8c/podcast/rss",
+                         "name":  "بودكاست شرقي",
+                         "subtitle":  "ثقافة ومجتمع • علم النفس",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/af/e2/56/afe2563f-a96f-b8d0-cf7a-afe6f88daafd/mza_17399385032586737071.jpg/600x600bb.jpg",
+                         "episodeCount":  4
+                     },
+                     {
+                         "id":  "pod_ar_113",
+                         "feedUrl":  "https://anchor.fm/s/3377d41c/podcast/rss",
+                         "name":  "Podcast Psycast 369 بودكاست بسيكاست",
+                         "subtitle":  "ثقافة ومجتمع • علم النفس",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/b6/00/ea/b600ea2e-6343-303d-bb7c-dfb90bc1af17/mza_12300553486954397357.jpg/600x600bb.jpg",
+                         "episodeCount":  213
+                     },
+                     {
+                         "id":  "pod_ar_114",
+                         "feedUrl":  "https://feeds.soundcloud.com/users/soundcloud:users:56465032/sounds.rss",
+                         "name":  "صرير بودكاست",
+                         "subtitle":  "ثقافة ومجتمع • علم النفس",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/49/14/63/4914638a-58b3-a1f6-6c08-5e543291b059/mza_4410925209159708583.jpg/600x600bb.jpg",
+                         "episodeCount":  12
+                     },
+                     {
+                         "id":  "pod_ar_115",
+                         "feedUrl":  "https://feeds.cohostpodcasting.com/1Kbw5c2K",
+                         "name":  "Dirham | درهم",
+                         "subtitle":  "رياضة • كرة قدم وتحليل",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6f/9e/6f/6f9e6fa7-21ea-98e2-cfec-ec8b1b826484/mza_448704083697978564.jpg/600x600bb.jpg",
+                         "episodeCount":  32
+                     },
+                     {
+                         "id":  "pod_ar_116",
+                         "feedUrl":  "https://www.omnycontent.com/d/playlist/f56c602d-de2a-489f-aa98-a6cc000a10e0/2f00a11e-b336-4ec6-bb57-aa4500858279/ff720660-2b5a-40f9-bd40-aa450085d494/podcast.rss",
+                         "name":  "شخصية بدقيقة – راديو الرابعة 107.8 FM",
+                         "subtitle":  "رياضة • كرة قدم وتحليل",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/c6/8f/9bc68f47-9d05-147d-a491-dbe0846a94b8/mza_18250871683736079300.jpg/600x600bb.jpg",
+                         "episodeCount":  726
+                     },
+                     {
+                         "id":  "pod_ar_117",
+                         "feedUrl":  "https://feeds.transistor.fm/2acfe40a-c5b4-4b44-9877-16b12028abc9",
+                         "name":  "More Than A Game | ليست مجرد لعبة",
+                         "subtitle":  "رياضة • كرة قدم وتحليل",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/15/ee/f3/15eef372-9790-1007-f526-1d35383907d2/mza_13533133185323370649.jpg/600x600bb.jpg",
+                         "episodeCount":  30
+                     },
+                     {
+                         "id":  "pod_ar_118",
+                         "feedUrl":  "https://www.omnycontent.com/d/playlist/f56c602d-de2a-489f-aa98-a6cc000a10e0/5c3bfe05-903a-4cb7-9b13-a71f00831e70/4d127be9-cb86-41eb-97e6-aa390090bb5a/podcast.rss",
+                         "name":  "برامجنا - راديو الرابعة 107.8 FM",
+                         "subtitle":  "رياضة • كرة قدم وتحليل",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/dc/13/0f/dc130fd7-578d-108c-956b-556f3427250f/mza_16526997224951742402.jpg/600x600bb.jpg",
+                         "episodeCount":  3656
+                     },
+                     {
+                         "id":  "pod_ar_119",
+                         "feedUrl":  "https://anchor.fm/s/e4b6fbf4/podcast/rss",
+                         "name":  "بودكاست مهنة",
+                         "subtitle":  "رياضة • كرة قدم وتحليل",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/ae/7b/df/ae7bdfda-68d4-f526-bdc1-8ed654f0258e/mza_12683168079282979706.jpg/600x600bb.jpg",
+                         "episodeCount":  5
+                     },
+                     {
+                         "id":  "pod_ar_120",
+                         "feedUrl":  "https://files.hosting.thmanyah.com/podcasts/75/1713323146840-432/rss-feed.rss",
+                         "name":  "بودكاست مربّع | مع حاتم النجار",
+                         "subtitle":  "رياضة • كرة قدم وتحليل",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/0b/c9/3a/0bc93a2e-1011-0dc8-7636-4a7e4120c0c0/mza_8614143594061881264.jpg/600x600bb.jpg",
+                         "episodeCount":  148
+                     },
+                     {
+                         "id":  "pod_ar_121",
+                         "feedUrl":  "https://anchor.fm/s/1005dedb8/podcast/rss",
+                         "name":  "بودكاست أخضر | Green Podcast.",
+                         "subtitle":  "رياضة • حوارات رياضية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/82/d6/ba/82d6badb-ad1d-8f55-4a3c-09b42078b254/mza_9439933712658801023.jpg/600x600bb.jpg",
+                         "episodeCount":  4
+                     },
+                     {
+                         "id":  "pod_ar_122",
+                         "feedUrl":  "https://feeds.transistor.fm/haki-tani",
+                         "name":  "Haki Tani - حكي ثاني",
+                         "subtitle":  "رياضة • حوارات رياضية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/6c/16/ec6c16d3-e56f-f6df-b84a-d160051d6a40/mza_11492658619771422108.jpg/600x600bb.jpg",
+                         "episodeCount":  262
+                     },
+                     {
+                         "id":  "pod_ar_123",
+                         "feedUrl":  "https://media.podeo.co/rss/MTE5NjM",
+                         "name":  "بودكاست أريـــكة",
+                         "subtitle":  "قصص وتاريخ • حكايات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/36/8c/00368c60-6651-33bc-962c-c16d174c0c9f/mza_4266572519186242146.jpg/600x600bb.jpg",
+                         "episodeCount":  148
+                     },
+                     {
+                         "id":  "pod_ar_124",
+                         "feedUrl":  "https://media.podeo.co/rss/Mjc3NzY",
+                         "name":  "بودكاست ومضات",
+                         "subtitle":  "قصص وتاريخ • حكايات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d2/96/0a/d2960af5-0449-3d48-64c6-8b3e2ec64bdd/mza_7312546118013019625.jpg/600x600bb.jpg",
+                         "episodeCount":  25
+                     },
+                     {
+                         "id":  "pod_ar_125",
+                         "feedUrl":  "https://media.podeo.co/rss/MjE4",
+                         "name":  "بودكاست تاريخ الإسلام",
+                         "subtitle":  "قصص وتاريخ • وثائقيات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7e/22/40/7e2240b7-41d5-bd75-6d71-385287678e2b/mza_4814457379779444429.jpg/600x600bb.jpg",
+                         "episodeCount":  12
+                     },
+                     {
+                         "id":  "pod_ar_126",
+                         "feedUrl":  "https://anchor.fm/s/cc1e4cc8/podcast/rss",
+                         "name":  "تأريخ بودكاست",
+                         "subtitle":  "قصص وتاريخ • وثائقيات",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/59/21/f7/5921f7e6-364f-3f20-21cb-6b42662b2000/mza_17624075021209118880.jpg/600x600bb.jpg",
+                         "episodeCount":  14
                      }
                  ]
 }
