@@ -1,5 +1,5 @@
 ﻿{
-    "version":  7,
+    "version":  8,
     "channels":  [
                      {
                          "id":  "pod_0",
@@ -889,6 +889,276 @@
                          "language":  "fr",
                          "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/43/5e/14/435e1429-d138-a02f-8e77-ca4185921ab5/mza_11100892083438067218.jpeg/600x600bb.jpg",
                          "episodeCount":  232
+                     },
+                     {
+                         "id":  "pod_en_100",
+                         "feedUrl":  "https://rss.buzzsprout.com/1801436.rss",
+                         "name":  "Stanford Psychology Podcast",
+                         "subtitle":  "Culture • Science \u0026 Psychology",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0d/78/7e/0d787eda-dabb-1e35-6eaa-53cb53306c89/mza_6107642233241530607.jpg/600x600bb.jpg",
+                         "episodeCount":  190
+                     },
+                     {
+                         "id":  "pod_en_101",
+                         "feedUrl":  "https://api.substack.com/feed/podcast/836533.rss",
+                         "name":  "Men\u0027s Psychology Podcast",
+                         "subtitle":  "Culture • Science \u0026 Psychology",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b7/91/47/b79147be-3abb-a0d7-85bb-cf520362369d/mza_13764817381727599712.jpeg/600x600bb.jpg",
+                         "episodeCount":  85
+                     },
+                     {
+                         "id":  "pod_en_102",
+                         "feedUrl":  "https://feeds.soundcloud.com/users/soundcloud:users:165323321/sounds.rss",
+                         "name":  "Rehabilitation Psychology Podcast",
+                         "subtitle":  "Culture • Science \u0026 Psychology",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts62/v4/8a/e7/68/8ae76856-ff56-09f8-b452-28abea497822/mza_3163815196939646155.jpg/600x600bb.jpg",
+                         "episodeCount":  2
+                     },
+                     {
+                         "id":  "pod_en_103",
+                         "feedUrl":  "https://rss.libsyn.com/shows/57105/destinations/214394.xml",
+                         "name":  "The Positive Psychology Podcast - Bringing the Science of Happiness to your Earbuds with Kristen Truempy",
+                         "subtitle":  "Culture • Science \u0026 Psychology",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/3a/89/5f/3a895f6b-bfc0-e4e4-163e-81a205b6b3f2/mza_17704863818198094296.png/600x600bb.jpg",
+                         "episodeCount":  134
+                     },
+                     {
+                         "id":  "pod_en_104",
+                         "feedUrl":  "https://anchor.fm/s/7d9f4a84/podcast/rss",
+                         "name":  "Leiden Psychology Podcast",
+                         "subtitle":  "Culture • Science \u0026 Psychology",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/18/be/b1/18beb1a6-4ed3-807b-c1a6-4c7682350b80/mza_263444461797605338.jpg/600x600bb.jpg",
+                         "episodeCount":  22
+                     },
+                     {
+                         "id":  "pod_en_105",
+                         "feedUrl":  "https://feeds.soundcloud.com/users/soundcloud:users:207676727/sounds.rss",
+                         "name":  "StartUp Burgh Pittsburgh Entrepreneurs, StartUps, Business and Resources",
+                         "subtitle":  "Business • Tech \u0026 Startups",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/17/ab/34/17ab3422-e33f-5277-8fc9-a76fde09df49/mza_9139240816622412333.jpg/600x600bb.jpg",
+                         "episodeCount":  7
+                     },
+                     {
+                         "id":  "pod_en_106",
+                         "feedUrl":  "https://feeds.captivate.fm/the-beat-austins-tech/",
+                         "name":  "The Beat: Austin\u0027s tech and startup podcast",
+                         "subtitle":  "Business • Tech \u0026 Startups",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/b7/de/acb7de2f-0b49-83c5-bebb-a657c85cd619/mza_9394953280602007214.jpg/600x600bb.jpg",
+                         "episodeCount":  12
+                     },
+                     {
+                         "id":  "pod_en_107",
+                         "feedUrl":  "https://omr.podigee.io/feed/mp3",
+                         "name":  "OMR Podcast",
+                         "subtitle":  "Business • Tech \u0026 Startups",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/05/26/e1052677-7242-8dee-615d-47e244e4975c/mza_612793993452847160.jpg/600x600bb.jpg",
+                         "episodeCount":  1034
+                     },
+                     {
+                         "id":  "pod_en_108",
+                         "feedUrl":  "https://anchor.fm/s/103ff04fc/podcast/rss",
+                         "name":  "Business Garage: Interviste e news su Imprese, Marketing, AI, StartUp, Affari e Tech",
+                         "subtitle":  "Business • Tech \u0026 Startups",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/66/c7/ed/66c7edfa-a7ec-a8e4-b8c0-df5d51d83348/mza_8488748222749350291.jpg/600x600bb.jpg",
+                         "episodeCount":  143
+                     },
+                     {
+                         "id":  "pod_en_109",
+                         "feedUrl":  "https://feeds.transistor.fm/women-startup-challenge-podcast",
+                         "name":  "Women Startup Challenge Podcast",
+                         "subtitle":  "Business • Tech \u0026 Startups",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d5/83/f3/d583f30c-9150-f83d-ad58-805e7582475c/mza_13466834306273776565.jpg/600x600bb.jpg",
+                         "episodeCount":  13
+                     },
+                     {
+                         "id":  "pod_en_110",
+                         "feedUrl":  "https://media.rss.com/business-startup-tech-news-laffaz/feed.xml",
+                         "name":  "Business, Startup \u0026 Tech News",
+                         "subtitle":  "Business • Tech \u0026 Startups",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/9a/19/909a1986-95d8-712a-8bf9-fcca24ccecf7/mza_79759093451167255.jpg/600x600bb.jpg",
+                         "episodeCount":  3
+                     },
+                     {
+                         "id":  "pod_en_111",
+                         "feedUrl":  "https://anchor.fm/s/7c61e50/podcast/rss",
+                         "name":  "\"On the Touchline\" - Football/Soccer Podcast",
+                         "subtitle":  "Sport • Football \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/9e/22/a1/9e22a1bc-4fc4-8b8d-71f0-769d45eb2479/mza_10976773619602704595.jpg/600x600bb.jpg",
+                         "episodeCount":  83
+                     },
+                     {
+                         "id":  "pod_en_112",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/681cccd63e6644d7a3b3065c",
+                         "name":  "Tifo Football Podcast",
+                         "subtitle":  "Sport • Football \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/80/4f/7b804f3b-e7c2-2f88-25c9-d18d85343610/mza_812861655884582315.jpeg/600x600bb.jpg",
+                         "episodeCount":  722
+                     },
+                     {
+                         "id":  "pod_en_113",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/693609c076f89ba373ca6ff7",
+                         "name":  "International Dribble",
+                         "subtitle":  "Sport • Football \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/c8/de/14c8de01-5208-8c8c-d1ed-ebc57c05d707/mza_11251819864873801105.jpeg/600x600bb.jpg",
+                         "episodeCount":  22
+                     },
+                     {
+                         "id":  "pod_en_114",
+                         "feedUrl":  "https://feeds.megaphone.fm/COMG5002914421",
+                         "name":  "The Extra Inch (Spurs Podcast)",
+                         "subtitle":  "Sport • Football \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/6c/fa/3d/6cfa3db5-2b84-c8af-ce52-48f066e986cb/mza_16408590267954435742.jpeg/600x600bb.jpg",
+                         "episodeCount":  521
+                     },
+                     {
+                         "id":  "pod_en_115",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/64be9eec0ea5360011fa0255",
+                         "name":  "On The Continent - A European Football Podcast",
+                         "subtitle":  "Sport • Football \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c8/4c/f5/c84cf544-8768-fa3e-000f-b589e3534acb/mza_11391282851294827730.jpeg/600x600bb.jpg",
+                         "episodeCount":  429
+                     },
+                     {
+                         "id":  "pod_en_116",
+                         "feedUrl":  "https://feeds.megaphone.fm/RPSL4840186255",
+                         "name":  "Royal Blue: The Everton FC Podcast",
+                         "subtitle":  "Sport • Football \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/61/4e/4d/614e4de1-0a29-64db-4669-e4172b48c84d/mza_8666488195015737465.jpeg/600x600bb.jpg",
+                         "episodeCount":  1406
+                     },
+                     {
+                         "id":  "pod_en_117",
+                         "feedUrl":  "https://rss.amperwave.net/v2/feed/audacynetwork/insoccerwetrust",
+                         "name":  "Call It What You Want: A CBS Sports Golazo Network Podcast",
+                         "subtitle":  "Sport • Football \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/15/4b/9b154b1d-fba8-eb22-100f-656af9b74553/mza_4271864966311901866.jpg/600x600bb.jpg",
+                         "episodeCount":  597
+                     },
+                     {
+                         "id":  "pod_en_118",
+                         "feedUrl":  "https://feeds.megaphone.fm/timeline-world-history-documentaries",
+                         "name":  "Timeline - World History Documentaries",
+                         "subtitle":  "Stories • History \u0026 Documentaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d3/6a/ac/d36aac27-b031-c01d-134a-8db5eb9690fc/mza_9813880148177476576.jpg/600x600bb.jpg",
+                         "episodeCount":  894
+                     },
+                     {
+                         "id":  "pod_en_119",
+                         "feedUrl":  "https://feeds.megaphone.fm/PFBV2863395054",
+                         "name":  "ago. | History Stories \u0026 Dark History Documentaries",
+                         "subtitle":  "Stories • History \u0026 Documentaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/58/c0/c9/58c0c9c1-f941-44cc-3efa-e3adbafc6949/mza_16857856390308040481.png/600x600bb.jpg",
+                         "episodeCount":  30
+                     },
+                     {
+                         "id":  "pod_en_120",
+                         "feedUrl":  "https://feeds.megaphone.fm/PFBV3026632832",
+                         "name":  "Military Stories \u0026 History | Wars \u0026 Military Documentaries",
+                         "subtitle":  "Stories • History \u0026 Documentaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/63/d1/5f/63d15fbb-e61a-4673-2127-8df55c8b9ee9/mza_17978594637621891381.png/600x600bb.jpg",
+                         "episodeCount":  185
+                     },
+                     {
+                         "id":  "pod_en_121",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/9ba8c026-9087-4cf6-adbb-bbb1e20fe535",
+                         "name":  "The Unfiltered History Tour",
+                         "subtitle":  "Stories • History \u0026 Documentaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/89/bb/0e/89bb0e5d-f9df-7141-42b9-8047fc8ed22f/mza_8590173730973883379.jpg/600x600bb.jpg",
+                         "episodeCount":  11
+                     },
+                     {
+                         "id":  "pod_en_122",
+                         "feedUrl":  "https://feeds.megaphone.fm/PFBV7245001518",
+                         "name":  "WW2 Dispatch | World War II Stories \u0026 War Documentaries",
+                         "subtitle":  "Stories • History \u0026 Documentaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/1b/38/a01b38e0-a895-4d26-d151-59d9b3fcbb54/mza_1288798367870579782.png/600x600bb.jpg",
+                         "episodeCount":  106
+                     },
+                     {
+                         "id":  "pod_en_123",
+                         "feedUrl":  "https://www.spreaker.com/show/7129602/episodes/feed",
+                         "name":  "One World Flight | Old Time Radio Documentary",
+                         "subtitle":  "Stories • History \u0026 Documentaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/77/fa/a8/77faa8dd-6716-09e8-8625-e8beaa449b5d/mza_6459374137244016473.jpg/600x600bb.jpg",
+                         "episodeCount":  10
+                     },
+                     {
+                         "id":  "pod_en_124",
+                         "feedUrl":  "https://feeds.megaphone.fm/timeghost-history",
+                         "name":  "TimeGhost History: World War History Documentaries",
+                         "subtitle":  "Stories • History \u0026 Documentaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/f2/01/22f201fc-33f3-6854-50c2-3928593e7420/mza_580162661270749850.jpg/600x600bb.jpg",
+                         "episodeCount":  193
+                     },
+                     {
+                         "id":  "pod_en_125",
+                         "feedUrl":  "https://media.rss.com/worldsnap-geopolitics/feed.xml",
+                         "name":  "WorldSnap – Geopolitics , Global Power Plays and International",
+                         "subtitle":  "News • Global Politics \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f7/20/40/f72040ad-f1ab-d294-9e54-a66e5c731c97/mza_8249176465353301939.png/600x600bb.jpg",
+                         "episodeCount":  99
+                     },
+                     {
+                         "id":  "pod_en_126",
+                         "feedUrl":  "https://anchor.fm/s/43668c10/podcast/rss",
+                         "name":  "Mensch-Kight Geopolitics: America, Israel, World",
+                         "subtitle":  "News • Global Politics \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0f/85/b5/0f85b569-8c17-f59a-c20f-92d438a158bf/mza_1522991598667921147.jpg/600x600bb.jpg",
+                         "episodeCount":  184
+                     },
+                     {
+                         "id":  "pod_en_127",
+                         "feedUrl":  "https://www.spreaker.com/show/5700337/episodes/feed",
+                         "name":  "Cult of Conspiracy",
+                         "subtitle":  "News • Global Politics \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f4/7f/da/f47fda3c-4208-4b61-f8bb-8aa898ae3b26/mza_14363799948265484988.jpg/600x600bb.jpg",
+                         "episodeCount":  1000
+                     },
+                     {
+                         "id":  "pod_en_128",
+                         "feedUrl":  "https://rss.libsyn.com/shows/41455/destinations/125334.xml",
+                         "name":  "Global Dispatches -- World News That Matters",
+                         "subtitle":  "News • Global Politics \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/7f/ac/b6/7facb67d-7385-5aa7-94f2-6e9da931ad1b/mza_17215320525054465166.jpg/600x600bb.jpg",
+                         "episodeCount":  1211
+                     },
+                     {
+                         "id":  "pod_en_129",
+                         "feedUrl":  "https://geopoliticsandempire.com/feed/podcast/",
+                         "name":  "Geopolitics \u0026 Empire",
+                         "subtitle":  "News • Global Politics \u0026 Analysis",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/53/e9/18/53e91843-9ea6-9de3-4bcf-22f88d5fcd6c/mza_7149201518794114297.jpg/600x600bb.jpg",
+                         "episodeCount":  760
                      }
                  ]
 }
