@@ -1,5 +1,5 @@
 ﻿{
-    "version":  4,
+    "version":  5,
     "channels":  [
                      {
                          "id":  "pod_0",
@@ -288,6 +288,94 @@
                          "subtitle":  "Littérature \u0026 écrivains • ARTE Radio",
                          "language":  "fr",
                          "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/0e/68/c3/0e68c37c-5c4d-e255-232a-bfa8327e7d68/mza_15623778386448550959.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_10",
+                         "feedUrl":  "https://feeds.npr.org/510289/podcast.xml",
+                         "name":  "Planet Money",
+                         "subtitle":  "Economics \u0026 business explained • NPR",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/85/df/53/85df5334-0fae-28a9-2bc4-b97b81061d0e/mza_10839245066228881011.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_11",
+                         "feedUrl":  "https://feeds.megaphone.fm/GLT4787413333",
+                         "name":  "The Rest Is History",
+                         "subtitle":  "World history \u0026 epic stories",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/e4/4e/12e44e6e-f250-0621-75c4-668fda6c48a3/mza_9347628783012573828.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_12",
+                         "feedUrl":  "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss",
+                         "name":  "Stuff You Should Know",
+                         "subtitle":  "How everything works • Science \u0026 culture",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/82/91/aa82912f-23ee-6f6a-583c-a4e993164d0e/mza_12111158076643383507.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_13",
+                         "feedUrl":  "https://www.thisamericanlife.org/podcast/rss.xml",
+                         "name":  "This American Life",
+                         "subtitle":  "Award-winning human stories",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b7/73/47/b773474c-0534-4e80-480c-b00aa32f25d4/mza_3756570108403768713.png/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_14",
+                         "feedUrl":  "https://feeds.simplecast.com/kwWc0lhf",
+                         "name":  "Hidden Brain",
+                         "subtitle":  "Psychology \u0026 human behavior",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/18/b8/e218b838-b790-3a33-441f-c3772d9abbbf/mza_6896085647855199484.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_15",
+                         "feedUrl":  "https://feeds.simplecast.com/Sl5CSM3S",
+                         "name":  "The Daily",
+                         "subtitle":  "Top global news \u0026 analysis • NYT",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ab/64/66/ab6466a9-9a7d-e20e-7a3d-bc5be37d29ce/mza_15084852813176276273.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_16",
+                         "feedUrl":  "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
+                         "name":  "Global News Podcast",
+                         "subtitle":  "World news twice a day • BBC",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_17",
+                         "feedUrl":  "https://feeds.simplecast.com/6HKOhNgS",
+                         "name":  "Hard Fork",
+                         "subtitle":  "Tech \u0026 AI deep dives • NYT",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/de/c5/20/dec52092-6be0-9007-875c-6aa8e690a905/mza_12490014444602578825.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_18",
+                         "feedUrl":  "https://rss.art19.com/masters-of-scale",
+                         "name":  "Masters of Scale",
+                         "subtitle":  "Founders, startups \u0026 leadership",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/4b/81/134b8173-d713-cbb2-2d3b-4a8692bd87c0/mza_996010941061703843.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_19",
+                         "feedUrl":  "https://podcasts.files.bbci.co.uk/p02nq0lx.rss",
+                         "name":  "The Documentary Podcast",
+                         "subtitle":  "Global audio documentaries • BBC",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/8b/5f/e78b5fcb-579d-82d0-dd2f-9d145e1c2f2f/mza_779123451913038707.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_en_20",
+                         "feedUrl":  "https://feeds.megaphone.fm/WWO6655869236",
+                         "name":  "The Prof G Pod with Scott Galloway",
+                         "subtitle":  "Business, markets \u0026 tech • Scott Galloway",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/06/46/c906468e-11b3-4864-38ae-302c042c3b9b/mza_4417741141265378429.jpeg/600x600bb.jpg"
                      }
                  ]
 }
