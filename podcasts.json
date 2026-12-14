@@ -1,141 +1,293 @@
-{
-  "version": 3,
-  "channels": [
-    {
-      "id": "pod_0",
-      "feedUrl": "https://files.hosting.thmanyah.com/podcasts/89/1713955813943-768/rss-feed.rss",
-      "name": "بودكاست فنجان • ثمانية",
-      "subtitle": "حوارات عميقة في الثقافة والمجتمع والحياة",
-      "language": "ar",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fa/cf/81/facf8123-54f3-caeb-8779-dc090bad60c1/mza_3145696609880249843.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "pod_1",
-      "feedUrl": "https://media.rss.com/modest/feed.xml",
-      "name": "بودكاست أريكة",
-      "subtitle": "سوالف وحوارات اجتماعية وثقافية ممتعة",
-      "language": "ar",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/63/c0/14/63c01404-4d5c-2757-b394-933cad199657/mza_3107734987245509867.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "pod_2",
-      "feedUrl": "https://feeds.simplecast.com/_rXD2gwQ",
-      "name": "بودكاست بدون ورق",
-      "subtitle": "حوارات صريحة وشيقة مع شخصيات بارزة",
-      "language": "ar",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/e7/00/53/e7005374-4ab0-51a5-cc5c-5e031edeb6e3/mza_17250193512233458278.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "pod_3",
-      "feedUrl": "https://files.hosting.thmanyah.com/podcasts/87/1713892895500-429/rss-feed.rss",
-      "name": "بودكاست سقراط • ثمانية",
-      "subtitle": "حوارات مع قادة التحول وصناع القرار",
-      "language": "ar",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/83/c1/af83c182-c1fe-2b22-ae7a-19a7119ceef5/mza_11011506470849485523.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "pod_4",
-      "feedUrl": "https://www.omnycontent.com/d/playlist/9c074afa-3313-47e8-b802-a9f900789975/e54931fc-28a8-4b63-85fa-ab05007b29a8/13f1f6de-b3cf-436f-adce-ab0500824437/podcast.rss",
-      "name": "بعد أمس • الجزيرة بودكاست",
-      "subtitle": "تحليلات وحوارات يومية معمقة",
-      "language": "ar",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/04/35/c5/0435c593-0b1e-cac2-2da4-153468585065/mza_5466649657650283383.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "yt_mishkat_alnoor",
-      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLL4VaEkolcmczDelirzbeg",
-      "name": "مِشْكَاةُ النُّور",
-      "subtitle": "مقاطع إيمانية ودروس نافعة • يوتيوب",
-      "language": "ar",
-      "logo": "https://i.ytimg.com/vi/LTIwMEvlx5M/hqdefault.jpg"
-    },
-    {
-      "id": "thinkerview",
-      "feedUrl": "https://www.thinkerview.com/feed/podcast/thinkerview/",
-      "name": "Thinkerview",
-      "subtitle": "Interviews longues et indépendantes sans filtre",
-      "language": "fr",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/b4/00/fd/b400fdfa-6253-875e-f58d-715d994e9c4d/mza_17830958679990196098.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "g_n_ration_do_it_yoursel",
-      "feedUrl": "https://feeds.audiomeans.fr/feed/b4a5ee3a-9230-4f9f-988d-2ae156a2d5a9.xml",
-      "name": "Génération Do It Yourself",
-      "subtitle": "Podcast entrepreneurs et parcours inspirants",
-      "language": "fr",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/c3/2b/6ec32b79-2560-40a5-3f5a-3fe7e677fa70/mza_7744718912297422250.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "legend_guillaume_pley",
-      "feedUrl": "https://feeds.acast.com/public/shows/646cbb0bb160e00011df3980",
-      "name": "LEGEND (Guillaume Pley)",
-      "subtitle": "Témoignages extraordinaires et rencontres",
-      "language": "fr",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f7/6d/29/f76d2923-87f9-a3e0-6f5e-7525fabd394d/mza_1280667782715215121.jpeg/600x600bb.jpg"
-    },
-    {
-      "id": "transfert_slate",
-      "feedUrl": "https://feeds.audiomeans.fr/feed/f02d124c-01fa-4ddc-a6fe-9363f52c58bc.xml",
-      "name": "Transfert (Slate)",
-      "subtitle": "Histoires vraies et récits captivants",
-      "language": "fr",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/34/1f/3a341fd1-41ac-401b-2721-50e2245be56d/mza_7797341130086209673.png/600x600bb.jpg"
-    },
-    {
-      "id": "underscore",
-      "feedUrl": "https://feeds.acast.com/public/shows/43160adc-fadd-4764-b93f-aa1ca93f22bf",
-      "name": "Underscore_",
-      "subtitle": "Le talk-show tech, IA et cybersécurité",
-      "language": "fr",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/1b/52/491b523c-404c-9d8e-f810-beedcdd2d8b1/mza_12879556782584196351.jpeg/600x600bb.jpg"
-    },
-    {
-      "id": "lex_fridman_podcast",
-      "feedUrl": "https://lexfridman.com/feed/podcast/",
-      "name": "Lex Fridman Podcast",
-      "subtitle": "Deep conversations on AI, science, history & life",
-      "language": "en",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "the_diary_of_a_ceo",
-      "feedUrl": "https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn",
-      "name": "The Diary Of A CEO",
-      "subtitle": "Unfiltered interviews with world-class thinkers",
-      "language": "en",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/af/0d/69af0ddd-1e0f-7ae3-c84b-88f18e31ad0c/mza_14445920128472365296.png/600x600bb.jpg"
-    },
-    {
-      "id": "huberman_lab",
-      "feedUrl": "https://feeds.megaphone.fm/hubermanlab",
-      "name": "Huberman Lab",
-      "subtitle": "Science-based tools for health & everyday life",
-      "language": "en",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/d3/19/9ad31912-0b5a-a16e-2d7c-9fd074698b9c/mza_8994222203629500925.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "ted_talks_daily",
-      "feedUrl": "https://feeds.acast.com/public/shows/67587e77c705e441797aff96",
-      "name": "TED Talks Daily",
-      "subtitle": "Every weekday, thought-provoking ideas",
-      "language": "en",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/2e/cf/99/2ecf996f-71f7-604f-b0a0-43116b9d6619/mza_10257768296573848480.png/600x600bb.jpg"
-    },
-    {
-      "id": "modern_wisdom",
-      "feedUrl": "https://feeds.megaphone.fm/modernwisdom",
-      "name": "Modern Wisdom",
-      "subtitle": "Life lessons from the greatest thinkers",
-      "language": "en",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/73/99/7f739968-f65e-f679-d1fd-c727118c69f0/mza_17156407142775783271.jpg/600x600bb.jpg"
-    },
-    {
-      "id": "the_tim_ferriss_show",
-      "feedUrl": "https://rss.art19.com/tim-ferriss-show",
-      "name": "The Tim Ferriss Show",
-      "subtitle": "Deconstructing world-class performers",
-      "language": "en",
-      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/18/39/b4/1839b420-7aff-c501-5d0d-af2842fba013/mza_6255154260686997849.jpeg/600x600bb.jpg"
-    }
-  ]
+﻿{
+    "version":  4,
+    "channels":  [
+                     {
+                         "id":  "pod_0",
+                         "feedUrl":  "https://files.hosting.thmanyah.com/podcasts/89/1713955813943-768/rss-feed.rss",
+                         "name":  "بودكاست فنجان • ثمانية",
+                         "subtitle":  "حوارات عميقة في الثقافة والمجتمع والحياة",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fa/cf/81/facf8123-54f3-caeb-8779-dc090bad60c1/mza_3145696609880249843.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_1",
+                         "feedUrl":  "https://media.rss.com/modest/feed.xml",
+                         "name":  "بودكاست أريكة",
+                         "subtitle":  "سوالف وحوارات اجتماعية وثقافية ممتعة",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/63/c0/14/63c01404-4d5c-2757-b394-933cad199657/mza_3107734987245509867.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_2",
+                         "feedUrl":  "https://feeds.simplecast.com/_rXD2gwQ",
+                         "name":  "بودكاست بدون ورق",
+                         "subtitle":  "حوارات صريحة وشيقة مع شخصيات بارزة",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/e7/00/53/e7005374-4ab0-51a5-cc5c-5e031edeb6e3/mza_17250193512233458278.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_3",
+                         "feedUrl":  "https://files.hosting.thmanyah.com/podcasts/87/1713892895500-429/rss-feed.rss",
+                         "name":  "بودكاست سقراط • ثمانية",
+                         "subtitle":  "حوارات مع قادة التحول وصناع القرار",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/83/c1/af83c182-c1fe-2b22-ae7a-19a7119ceef5/mza_11011506470849485523.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_4",
+                         "feedUrl":  "https://www.omnycontent.com/d/playlist/9c074afa-3313-47e8-b802-a9f900789975/e54931fc-28a8-4b63-85fa-ab05007b29a8/13f1f6de-b3cf-436f-adce-ab0500824437/podcast.rss",
+                         "name":  "بعد أمس • الجزيرة بودكاست",
+                         "subtitle":  "تحليلات وحوارات يومية معمقة",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/04/35/c5/0435c593-0b1e-cac2-2da4-153468585065/mza_5466649657650283383.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "yt_mishkat_alnoor",
+                         "feedUrl":  "https://www.youtube.com/feeds/videos.xml?channel_id=UCLL4VaEkolcmczDelirzbeg",
+                         "name":  "مِشْكَاةُ النُّور",
+                         "subtitle":  "مقاطع إيمانية ودروس نافعة • يوتيوب",
+                         "language":  "ar",
+                         "logo":  "https://i.ytimg.com/vi/LTIwMEvlx5M/hqdefault.jpg"
+                     },
+                     {
+                         "id":  "thinkerview",
+                         "feedUrl":  "https://www.thinkerview.com/feed/podcast/thinkerview/",
+                         "name":  "Thinkerview",
+                         "subtitle":  "Interviews longues et indépendantes sans filtre",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/b4/00/fd/b400fdfa-6253-875e-f58d-715d994e9c4d/mza_17830958679990196098.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "g_n_ration_do_it_yoursel",
+                         "feedUrl":  "https://feeds.audiomeans.fr/feed/b4a5ee3a-9230-4f9f-988d-2ae156a2d5a9.xml",
+                         "name":  "Génération Do It Yourself",
+                         "subtitle":  "Podcast entrepreneurs et parcours inspirants",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/c3/2b/6ec32b79-2560-40a5-3f5a-3fe7e677fa70/mza_7744718912297422250.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "legend_guillaume_pley",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/646cbb0bb160e00011df3980",
+                         "name":  "LEGEND (Guillaume Pley)",
+                         "subtitle":  "Témoignages extraordinaires et rencontres",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f7/6d/29/f76d2923-87f9-a3e0-6f5e-7525fabd394d/mza_1280667782715215121.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "transfert_slate",
+                         "feedUrl":  "https://feeds.audiomeans.fr/feed/f02d124c-01fa-4ddc-a6fe-9363f52c58bc.xml",
+                         "name":  "Transfert (Slate)",
+                         "subtitle":  "Histoires vraies et récits captivants",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/34/1f/3a341fd1-41ac-401b-2721-50e2245be56d/mza_7797341130086209673.png/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "underscore",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/43160adc-fadd-4764-b93f-aa1ca93f22bf",
+                         "name":  "Underscore_",
+                         "subtitle":  "Le talk-show tech, IA et cybersécurité",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/1b/52/491b523c-404c-9d8e-f810-beedcdd2d8b1/mza_12879556782584196351.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "lex_fridman_podcast",
+                         "feedUrl":  "https://lexfridman.com/feed/podcast/",
+                         "name":  "Lex Fridman Podcast",
+                         "subtitle":  "Deep conversations on AI, science, history \u0026 life",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "the_diary_of_a_ceo",
+                         "feedUrl":  "https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn",
+                         "name":  "The Diary Of A CEO",
+                         "subtitle":  "Unfiltered interviews with world-class thinkers",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/af/0d/69af0ddd-1e0f-7ae3-c84b-88f18e31ad0c/mza_14445920128472365296.png/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "huberman_lab",
+                         "feedUrl":  "https://feeds.megaphone.fm/hubermanlab",
+                         "name":  "Huberman Lab",
+                         "subtitle":  "Science-based tools for health \u0026 everyday life",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/d3/19/9ad31912-0b5a-a16e-2d7c-9fd074698b9c/mza_8994222203629500925.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "ted_talks_daily",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/67587e77c705e441797aff96",
+                         "name":  "TED Talks Daily",
+                         "subtitle":  "Every weekday, thought-provoking ideas",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/2e/cf/99/2ecf996f-71f7-604f-b0a0-43116b9d6619/mza_10257768296573848480.png/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "modern_wisdom",
+                         "feedUrl":  "https://feeds.megaphone.fm/modernwisdom",
+                         "name":  "Modern Wisdom",
+                         "subtitle":  "Life lessons from the greatest thinkers",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/73/99/7f739968-f65e-f679-d1fd-c727118c69f0/mza_17156407142775783271.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "the_tim_ferriss_show",
+                         "feedUrl":  "https://rss.art19.com/tim-ferriss-show",
+                         "name":  "The Tim Ferriss Show",
+                         "subtitle":  "Deconstructing world-class performers",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/18/39/b4/1839b420-7aff-c501-5d0d-af2842fba013/mza_6255154260686997849.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_10",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/66b69b4dbda5e2df147feba2",
+                         "name":  "DUPAMICAFFEINE | دوباميكافين",
+                         "subtitle":  "ثقافة وتطوير الذات • الجزائر",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/44/19/34441963-47f7-420f-db2b-020ffb255f4b/mza_7871366845668662446.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_11",
+                         "feedUrl":  "https://rss.buzzsprout.com/2142720.rss",
+                         "name":  "بودكاست شنو القصة؟ مع مهند مجيد",
+                         "subtitle":  "حوارات وتجارب جزائرية • الجزائر",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/70/3d/ce/703dcec9-9430-4f05-2c9a-754894a225d9/mza_14083067140462880027.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_12",
+                         "feedUrl":  "https://files.hosting.thmanyah.com/podcasts/71/1711997528372-292/rss-feed.rss",
+                         "name":  "سوالف بزنس مع مشهور الدبيان",
+                         "subtitle":  "أعمال وريادة • ثمانية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f5/b7/a3/f5b7a32e-8399-2805-39a1-81b73cc38249/mza_7200104986691667518.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_13",
+                         "feedUrl":  "https://feeds.simplecast.com/uZIupbZ9",
+                         "name":  "بترولي",
+                         "subtitle":  "تجارب مهنية وقيادة • السعودية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8f/ca/31/8fca31d7-d506-21c8-1aa7-34a41f78673d/mza_2534224143554606553.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_14",
+                         "feedUrl":  "https://feeds.soundcloud.com/users/soundcloud:users:92059239/sounds.rss",
+                         "name":  "بودكاست أبجورة",
+                         "subtitle":  "ثقافة وأدب وفكر • السعودية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/63/0e/12/630e1229-d3bd-a1c6-ab36-ec21854e26cc/mza_15223005214352073060.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_15",
+                         "feedUrl":  "https://files.hosting.thmanyah.com/podcasts/82/1713788770433-974/rss-feed.rss",
+                         "name":  "مرتدة",
+                         "subtitle":  "كرة قدم ورياضة • ثمانية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5f/dc/d2/5fdcd25a-a597-6884-62a8-532d8044d494/mza_11874703145376413529.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_16",
+                         "feedUrl":  "https://media.podeo.co/rss/MjIzNTA",
+                         "name":  "جناية",
+                         "subtitle":  "قصص وتحقيقات مثيرة",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b6/7b/87/b67b87b3-27ae-5d62-d4eb-882915e3686d/mza_13698824529504964039.png/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_17",
+                         "feedUrl":  "https://media.podeo.co/rss/MTU2NzI",
+                         "name":  "سوالف طريق - ابو طلال الحمراني",
+                         "subtitle":  "قصص وتحقيقات • أبو طلال الحمراني",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c4/21/23/c4212314-2f88-fe7e-437c-c46c48a0e7c1/mza_12386914378479725566.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_18",
+                         "feedUrl":  "https://anchor.fm/s/97004e10/podcast/rss",
+                         "name":  "HIKMAT WEHBI PODCAST",
+                         "subtitle":  "حوارات وشخصيات • لبنان",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c7/22/75/c7227529-e306-4695-52ea-c87a15c6cdb7/mza_8444710091417302958.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_19",
+                         "feedUrl":  "https://rss.buzzsprout.com/2274342.rss",
+                         "name":  "Conversations with Ricardo Karam",
+                         "subtitle":  "حوارات وتجارب إنسانية • لبنان",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b2/81/56/b28156c6-8bd4-9b38-54a1-7b09a3aaaa0d/mza_16658684803293365854.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_20",
+                         "feedUrl":  "https://files.hosting.thmanyah.com/podcasts/628/1781093638023-737/rss-feed.rss",
+                         "name":  "الكاجولز",
+                         "subtitle":  "رياضة وكرة قدم • الكويت",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/07/22/41/07224185-82c3-bc44-7ded-37e12540d974/mza_7073153797671559896.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_ar_21",
+                         "feedUrl":  "https://feeds.transistor.fm/nabd-al-balad",
+                         "name":  "نبض البلد - Nabd Al Balad",
+                         "subtitle":  "أخبار وسياسة ومجتمع • الأردن",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/67/eb/2c/67eb2cef-4539-5fe9-d691-e0ff6bacb3df/mza_14351111837751174911.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_fr_10",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/6737ba65efa89af0b58e854e",
+                         "name":  "TED en Français",
+                         "subtitle":  "Idées, sciences \u0026 technologie",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/86/fd/e086fd3e-685d-1a4e-d491-ebaed531389b/mza_16558552561708503462.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_fr_11",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/60d08901011c680012d146fc",
+                         "name":  "Nota Bene",
+                         "subtitle":  "Histoire, civilisations \u0026 culture",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5c/b4/36/5cb436ce-61ae-8ead-0879-081d30614064/mza_11535895720036623694.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_fr_12",
+                         "feedUrl":  "https://feeds.audiomeans.fr/feed/6054dcbc-e621-4922-9639-ce9dc00a8a93.xml",
+                         "name":  "Secrets d\u0027Histoire",
+                         "subtitle":  "Personnages \u0026 grands récits historiques",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/61/3a/11/613a116d-d013-6f1d-97aa-8737fde2e65d/mza_679663832358408913.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_fr_13",
+                         "feedUrl":  "https://feeds.audiomeans.fr/feed/c8088ac5-bb3e-42e5-889c-0cee1909b701.xml",
+                         "name":  "C\u0027est plus compliqué que ça",
+                         "subtitle":  "Histoire \u0026 décryptage",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ca/e0/53/cae05393-5fb5-044b-2c9f-3cdea2c60ee4/mza_9170782352720019235.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_fr_14",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/85b0db36-e94b-4f90-a1ef-6d5919e60498",
+                         "name":  "Extraterrien - Sport",
+                         "subtitle":  "Interviews d\u0027athlètes \u0026 performance",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/78/28/26/782826a5-c7e6-11c3-f50e-703451bb95df/mza_14314103954776671159.jpeg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_fr_15",
+                         "feedUrl":  "https://feeds.audiomeans.fr/feed/8ca7aac1-479f-471c-b3a4-8b487e552bff.xml",
+                         "name":  "Vlan!",
+                         "subtitle":  "Société, tech \u0026 économie",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/c4/aa/ee/c4aaee92-1125-4ab8-af04-9868d76cf724/mza_15556838180734526445.jpg/600x600bb.jpg"
+                     },
+                     {
+                         "id":  "pod_fr_16",
+                         "feedUrl":  "https://www.arteradio.com/xml_sound_serie?seriename=%22Bookmakers%22\u0026partner=applepodcast",
+                         "name":  "Bookmakers : le making-of de la littérature",
+                         "subtitle":  "Littérature \u0026 écrivains • ARTE Radio",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/0e/68/c3/0e68c37c-5c4d-e255-232a-bfa8327e7d68/mza_15623778386448550959.jpg/600x600bb.jpg"
+                     }
+                 ]
 }
