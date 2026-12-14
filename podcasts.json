@@ -42,6 +42,14 @@
       "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/04/35/c5/0435c593-0b1e-cac2-2da4-153468585065/mza_5466649657650283383.jpg/600x600bb.jpg"
     },
     {
+      "id": "yt_mishkat_alnoor",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLL4VaEkolcmczDelirzbeg",
+      "name": "مِشْكَاةُ النُّور",
+      "subtitle": "مقاطع إيمانية ودروس نافعة • يوتيوب",
+      "language": "ar",
+      "logo": "https://i.ytimg.com/vi/LTIwMEvlx5M/hqdefault.jpg"
+    },
+    {
       "id": "thinkerview",
       "feedUrl": "https://www.thinkerview.com/feed/podcast/thinkerview/",
       "name": "Thinkerview",
