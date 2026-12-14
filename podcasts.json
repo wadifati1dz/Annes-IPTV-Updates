@@ -1,5 +1,5 @@
 ﻿{
-    "version":  8,
+    "version":  9,
     "channels":  [
                      {
                          "id":  "pod_0",
@@ -1159,6 +1159,213 @@
                          "language":  "en",
                          "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/53/e9/18/53e91843-9ea6-9de3-4bcf-22f88d5fcd6c/mza_7149201518794114297.jpg/600x600bb.jpg",
                          "episodeCount":  760
+                     },
+                     {
+                         "id":  "pod_book_200",
+                         "feedUrl":  "https://anchor.fm/s/10c2f4bdc/podcast/rss",
+                         "name":  "مسموع الكتب",
+                         "subtitle":  "الكتب الصوتية • كتب مسموعة",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/2a/df/3a2adf48-20f0-6901-f8c6-6d555d9ad17d/mza_16156216069294535649.jpg/600x600bb.jpg",
+                         "episodeCount":  1
+                     },
+                     {
+                         "id":  "pod_book_201",
+                         "feedUrl":  "https://media.podeo.co/rss/MTgwMTQ",
+                         "name":  "بودكاست خير جليس",
+                         "subtitle":  "الكتب الصوتية • ملخصات كتب",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/64/a7/d064a7ed-77cf-a494-9352-618051b437cc/mza_3480588902354487252.jpg/600x600bb.jpg",
+                         "episodeCount":  352
+                     },
+                     {
+                         "id":  "pod_book_202",
+                         "feedUrl":  "https://mmm-91523080.podomatic.com/rss2.xml",
+                         "name":  "كتاب رياض الصالحين - صوتي",
+                         "subtitle":  "الكتب الصوتية • قراءات مختارة",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/9e/86/24/9e86249f-a92d-e6df-867e-02be67007221/mza_14255784439466007847.jpg/600x600bb.jpg",
+                         "episodeCount":  254
+                     },
+                     {
+                         "id":  "pod_book_203",
+                         "feedUrl":  "https://anchor.fm/s/11a88dc48/podcast/rss",
+                         "name":  "كتاب افهم سوق العمل | كتاب صوتي",
+                         "subtitle":  "الكتب الصوتية • قراءات مختارة",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/82/c7/fb/82c7fb7f-87fa-929a-bc5d-6eabea0fa6c7/mza_9671047048131600268.jpg/600x600bb.jpg",
+                         "episodeCount":  6
+                     },
+                     {
+                         "id":  "pod_book_204",
+                         "feedUrl":  "https://anchor.fm/s/4c044d80/podcast/rss",
+                         "name":  "صَوتٌ فَصيح",
+                         "subtitle":  "الكتب الصوتية • قراءات مختارة",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/d8/a2/c2/d8a2c243-01fd-6150-2652-f1d9780e2600/mza_964960929904978447.jpg/600x600bb.jpg",
+                         "episodeCount":  73
+                     },
+                     {
+                         "id":  "pod_book_205",
+                         "feedUrl":  "https://anchor.fm/s/10fb98b78/podcast/rss",
+                         "name":  "Ahmet.dll - Guide L\u0027ossature Philosophique-Voix Off en Français Le Livre Audio-🇫🇷🇨🇩🇨🇦🇧",
+                         "subtitle":  "Livres Audio • Littérature \u0026 Lecture",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/e9/34/7be934b8-e7bc-a42c-ea09-295e68dee5e9/mza_8066250638264229635.jpg/600x600bb.jpg",
+                         "episodeCount":  50
+                     },
+                     {
+                         "id":  "pod_book_206",
+                         "feedUrl":  "https://cantobooks.com/podcast/fr.xml",
+                         "name":  "CantoBooks — Livres audio classiques (Français) | Des livres que je lis à ma fille",
+                         "subtitle":  "Livres Audio • Littérature \u0026 Lecture",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fb/8a/56/fb8a56bf-eac3-a042-eeaf-4ddf149c9d09/mza_1175132926515360969.jpg/600x600bb.jpg",
+                         "episodeCount":  34
+                     },
+                     {
+                         "id":  "pod_book_207",
+                         "feedUrl":  "https://audio.loreaudio.org/fr/feed.xml",
+                         "name":  "LoreAudio · Livres audio en français",
+                         "subtitle":  "Livres Audio • Littérature \u0026 Lecture",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fa/38/0c/fa380cc3-ae7d-5119-1497-42c196ea2258/mza_9597406625751939678.jpg/600x600bb.jpg",
+                         "episodeCount":  94
+                     },
+                     {
+                         "id":  "pod_book_208",
+                         "feedUrl":  "https://feeds.audiomeans.fr/feed/081607e4-99ac-4468-8b94-a90bf89d738a.xml",
+                         "name":  "Aventure \u0026 grands voyages — Les classiques (livres audio)",
+                         "subtitle":  "Livres Audio • Classiques",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/39/b5/d1/39b5d1c1-f9b6-fcab-fa1d-5fab6b596c67/mza_2441616285107471493.jpg/600x600bb.jpg",
+                         "episodeCount":  288
+                     },
+                     {
+                         "id":  "pod_book_209",
+                         "feedUrl":  "https://feeds.audiomeans.fr/feed/f411ddaa-d164-482d-89c2-910c4b75d779.xml",
+                         "name":  "Les grandes autrices — Les classiques (livres audio)",
+                         "subtitle":  "Livres Audio • Classiques",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8e/e2/94/8ee294a5-f3be-9ea3-2ba0-dad1dbc6d856/mza_10852532010442973217.jpg/600x600bb.jpg",
+                         "episodeCount":  168
+                     },
+                     {
+                         "id":  "pod_book_210",
+                         "feedUrl":  "https://feeds.audiomeans.fr/feed/3ebc6a10-45bd-4aeb-a8f3-24a1a44cd8b5.xml",
+                         "name":  "Les Grands Classiques de la Littérature – Livre Audio Complet",
+                         "subtitle":  "Livres Audio • Classiques",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c3/93/52/c393525d-bf5c-8ca9-691d-38e784efcabf/mza_14709400432231827998.png/600x600bb.jpg",
+                         "episodeCount":  1000
+                     },
+                     {
+                         "id":  "pod_book_211",
+                         "feedUrl":  "https://anchor.fm/s/c2f1f370/podcast/rss",
+                         "name":  "Librivox Audiobooks",
+                         "subtitle":  "Audiobooks • Classic Literature",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/5f/5e/375f5ee4-291f-e69c-b45f-2439a8bc9f94/mza_18055215956703632788.jpg/600x600bb.jpg",
+                         "episodeCount":  706
+                     },
+                     {
+                         "id":  "pod_book_212",
+                         "feedUrl":  "https://www.spreaker.com/show/6778374/episodes/feed",
+                         "name":  "Librivox Community Podcast – LibriVox",
+                         "subtitle":  "Audiobooks • Classic Literature",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ff/5c/e7/ff5ce7c0-c2a1-5d91-1ebe-212721c634d7/mza_1148609897799421223.jpg/600x600bb.jpg",
+                         "episodeCount":  21
+                     },
+                     {
+                         "id":  "pod_book_213",
+                         "feedUrl":  "https://feeds.feedburner.com/LibrivoxCommunityPodcast",
+                         "name":  "Librivox Community Podcast – LibriVox",
+                         "subtitle":  "Audiobooks • Classic Literature",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts2/v4/64/bd/65/64bd652c-180e-8687-77d6-bacec4854cf4/mza_7042823672686999515.jpg/600x600bb.jpg",
+                         "episodeCount":  25
+                     },
+                     {
+                         "id":  "pod_book_214",
+                         "feedUrl":  "https://anchor.fm/s/41ce180/podcast/rss",
+                         "name":  "Apologia Center",
+                         "subtitle":  "Audiobooks • Classic Literature",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/05/2f/dd/052fdd40-fd6d-c084-2d1e-dde3292c543a/mza_21950954324914646.jpg/600x600bb.jpg",
+                         "episodeCount":  55
+                     },
+                     {
+                         "id":  "pod_book_215",
+                         "feedUrl":  "https://eu2.contabostorage.com/cb2fc04bbe2a4cb7a76f0e69bff59865:feed/it/users/197/index.xml",
+                         "name":  "Experience the Magic of Storytelling Without Turning a Single Page With Free Audiobook",
+                         "subtitle":  "Audiobooks • Classic Literature",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/09/3e/ce/093ece3a-084f-fb4f-ded6-1f492791ae08/mza_18117339238024994202.jpg/600x600bb.jpg",
+                         "episodeCount":  2000
+                     },
+                     {
+                         "id":  "pod_book_216",
+                         "feedUrl":  "https://www.spreaker.com/show/7250634/episodes/feed",
+                         "name":  "A Bid For Fortune; Or, Dr Nikola\u0027s Vendetta, Guy Boothby",
+                         "subtitle":  "Audiobooks • Classic Literature",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f8/59/c6/f859c6f5-9004-b719-e49e-1d342bd77cfe/mza_14568009837967123702.jpg/600x600bb.jpg",
+                         "episodeCount":  16
+                     },
+                     {
+                         "id":  "pod_book_217",
+                         "feedUrl":  "https://eu2.contabostorage.com/cb2fc04bbe2a4cb7a76f0e69bff59865:feed/it/users/37/index.xml",
+                         "name":  "Transform Your Commute Into a Captivating Journey With Free Audiobook",
+                         "subtitle":  "Audiobooks • Classic Literature",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/b0/a7/98b0a7f6-afe4-5b0e-741f-1adf2246dae5/mza_3857196105526924045.jpg/600x600bb.jpg",
+                         "episodeCount":  2000
+                     },
+                     {
+                         "id":  "pod_book_218",
+                         "feedUrl":  "https://www.spreaker.com/show/6437767/episodes/feed",
+                         "name":  "Abraham Lincoln: A History (Volume 1), John Hay",
+                         "subtitle":  "Audiobooks • Classic Literature",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/95/21/d7/9521d725-5f80-ef9b-9e97-48928f0d4749/mza_12899222777412868046.jpg/600x600bb.jpg",
+                         "episodeCount":  199
+                     },
+                     {
+                         "id":  "pod_book_219",
+                         "feedUrl":  "https://anchor.fm/s/102e7af9c/podcast/rss",
+                         "name":  "🎧 Eternal Minds – Hindi AudioBook Summary Podcast",
+                         "subtitle":  "Audiobooks • Book Summaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/0e/bb/e80ebb28-615e-9eec-7c44-7fc38d4a8815/mza_15824159100317675619.jpg/600x600bb.jpg",
+                         "episodeCount":  17
+                     },
+                     {
+                         "id":  "pod_book_220",
+                         "feedUrl":  "https://anchor.fm/s/106738e74/podcast/rss",
+                         "name":  "Tell Me More presents 5 Minute Book Summary Audiobook Show | English |",
+                         "subtitle":  "Audiobooks • Book Summaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/97/34/ed973473-0a4e-62d0-2bb9-574d204c87f4/mza_1032847630494912394.jpg/600x600bb.jpg",
+                         "episodeCount":  30
+                     },
+                     {
+                         "id":  "pod_book_221",
+                         "feedUrl":  "https://feeds.hubhopper.com/96a95bae6d9c80b15442f13cf300a74b.rss",
+                         "name":  "The 48 Laws of Power Audiobook-Book Summary in Hindi",
+                         "subtitle":  "Audiobooks • Book Summaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1e/02/dc/1e02dc26-0924-1222-37b0-2fdf75ad4786/mza_12330124460528867193.png/600x600bb.jpg",
+                         "episodeCount":  1
+                     },
+                     {
+                         "id":  "pod_book_222",
+                         "feedUrl":  "https://anchor.fm/s/10a3d41d0/podcast/rss",
+                         "name":  "Book Digest - Audio Books Summary in Hindi",
+                         "subtitle":  "Audiobooks • Book Summaries",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f9/b9/e4/f9b9e43e-08ea-ee13-93bb-b9a84ee5712b/mza_12689039957830259679.jpg/600x600bb.jpg",
+                         "episodeCount":  143
                      }
                  ]
 }
