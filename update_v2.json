@@ -1,25 +1,25 @@
 {
-  "versionCode": 104,
-  "versionName": "2.5.5",
-  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.5.5.apk",
+  "versionCode": 105,
+  "versionName": "2.5.6",
+  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.5.6.apk",
   "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
-  "downloaderCode": "3578493",
-  "sha256": "d015b167fa6a6519f5aa297fc10078e4fef3170be7227b8db99ee357a57299dd",
+  "downloaderCode": "2478729",
+  "sha256": "9f961fb44c01d1eacc822e7a19729c62d0e3e2145aea3b75c9893cd6bb2ed2a2",
   "mandatory": false,
   "announcement": {
-    "id": "notice-bein-fix-20261202",
+    "id": "notice-v256-20261214",
     "enabled": false,
     "text": "",
     "type": "info"
   },
   "notes": {
-    "ar": "تحديث Annes IPTV V2 (الإصدار 2.5.5):\n📌 كود Downloader للتحميل المباشر: 3578493\n• التحضير المسبق الذكي للقنوات (Instant Zapping): تجهيز القنوات الـ 3 الموالية وفحص السيرفر الجاهز في الخلفية لانتقال فوري بين القنوات.\n• دعم 5 لغات كاملة للواجهة مع الأعلام: 🇩🇿 العربية، 🇫🇷 الفرنسية، 🇬🇧 الإنجليزية، 🇪🇸 الإسبانية، 🇩🇪 الألمانية.\n• تجديد كامل لبطاقة مواقيت الصلاة وتنبيه الأذان بتصميم إسلامي فاخر، مع بحث عالمي عن جميع مدن ودول العالم من الإعدادات.\n• 7 خلفيات جزائرية متجددة تلقائياً، وإعادة ضبط الشاشة الرئيسية بذكاء لكل جهاز (هاتف، تابلت، تلفاز Android TV).\n• تصميم جديد كلياً لقسم المباريات مع سهولة الوصول للتنبيهات عبر الريموت كنترول وإشعارات الأهداف والمباريات القادمة.\n• مزامنة سحابية صامتة وتلقائية لقائمة القنوات كل 10 دقائق، مع تحديث باقات beIN Sports والمغرب والأخبار وتسمية الباقة الدينية.",
-    "fr": "Mise à jour Annes IPTV V2 (v2.5.5) :\n📌 Code Downloader : 3578493\n• Zapping Instantané intelligent : pré-chargement en arrière-plan des 3 chaînes suivantes et sélection automatique du serveur actif.\n• Interface complète en 5 langues : 🇩🇿 Arabe, 🇫🇷 Français, 🇬🇧 English, 🇪🇸 Español, 🇩🇪 Deutsch.\n• Nouveau widget Horaires de Prière & alerte Adhan au design royal, avec recherche mondiale de villes dans Paramètres.\n• 7 fonds d'écran algériens rotatifs et mise en page adaptative sur Téléphone, Tablette et Android TV.\n• Section Matchs entièrement repensée (navigation télécommande fluide, rappels 10 min avant coup d'envoi et alertes buts en direct).\n• Synchronisation cloud silencieuse toutes les 10 minutes + mise à jour des bouquets beIN Sports, Religion, Maroc et Infos."
+    "ar": "تحديث Annes IPTV V2 (الإصدار 2.5.6):\n📌 كود Downloader للتحميل المباشر: 2478729 (أو 3578493)\n• زخرفة الزليج الجزائري الأصيلة (60fps) في الشاشة الرئيسية والتلفاز وبطاقات الإعدادات والمباريات والإحصائيات والراديو.\n• إضافة خلفية مدينة تيارت (17 خلفية لمدن الجزائر) + شاشة التوقف الاختيارية (Écran de veille) بساعة ذهبية ثابتة.\n• تحكم كامل في حجم قائمة القنوات وحجم الشريط السفلي (للبث المباشر والراديو — مثالي لشاشات السيارات وضعفاء البصر).\n• تحكم كامل في بطاقة مواقيت الصلاة (إظهار/إخفاء، تكبير/تصغير، تعطيل التنبيهات).\n• تطوير مشغل الراديو: معادل صوت احترافي من 5 نطاقات، أيقونة الميكروفون الذهبي، تثبيت شريط التحكم على التلفاز، وترجمة كاملة للـ 5 لغات.\n• تحسين قسم المباريات (الضغط المطوّل لتنبيه البطولة، تنبيهات التلفاز، ترجمة تشكيلة الملعب، وشعار التطبيق في الإشعارات) + رابط التلغرام في الإعدادات.",
+    "fr": "Mise à jour Annes IPTV V2 (v2.5.6) :\n📌 Code Downloader : 2478729 (ou 3578493)\n• Zellige algérien authentique (60fps) sur l'Accueil, TV, Paramètres, Matchs, Statistiques et Radio.\n• Ajout du fond d'écran de Tiaret (17 villes d'Algérie) + Écran de veille optionnel avec horloge dorée fixe.\n• Contrôle indépendant de la taille de la liste des chaînes et de la barre du lecteur (Live TV & Radio — idéal voiture & malvoyants).\n• Contrôle complet de la carte Prière (afficher/masquer, taille 80%–130%, alertes).\n• Radio Pro : Égaliseur 5 bandes animé, micro doré, barre de contrôle fixe sur TV et traduction 5 langues.\n• Matchs & Notifications : appui long sur les ligues, alertes sur TV, composition traduite et lien Telegram dans Paramètres."
   },
-  "apkSize": 43172144,
-  "releaseDate": "2026-12-07",
+  "apkSize": 44826779,
+  "releaseDate": "2026-12-14",
   "releaseNotes": {
-    "ar": "تحديث Annes IPTV V2 (الإصدار 2.5.5):\n📌 كود Downloader للتحميل المباشر: 3578493\n• التحضير المسبق الذكي للقنوات (Instant Zapping): تجهيز القنوات الـ 3 الموالية وفحص السيرفر الجاهز في الخلفية لانتقال فوري بين القنوات.\n• دعم 5 لغات كاملة للواجهة مع الأعلام: 🇩🇿 العربية، 🇫🇷 الفرنسية، 🇬🇧 الإنجليزية، 🇪🇸 الإسبانية، 🇩🇪 الألمانية.\n• تجديد كامل لبطاقة مواقيت الصلاة وتنبيه الأذان بتصميم إسلامي فاخر، مع بحث عالمي عن جميع مدن ودول العالم من الإعدادات.\n• 7 خلفيات جزائرية متجددة تلقائياً، وإعادة ضبط الشاشة الرئيسية بذكاء لكل جهاز (هاتف، تابلت، تلفاز Android TV).\n• تصميم جديد كلياً لقسم المباريات مع سهولة الوصول للتنبيهات عبر الريموت كنترول وإشعارات الأهداف والمباريات القادمة.\n• مزامنة سحابية صامتة وتلقائية لقائمة القنوات كل 10 دقائق، مع تحديث باقات beIN Sports والمغرب والأخبار وتسمية الباقة الدينية.",
-    "fr": "Mise à jour Annes IPTV V2 (v2.5.5) :\n📌 Code Downloader : 3578493\n• Zapping Instantané intelligent : pré-chargement en arrière-plan des 3 chaînes suivantes et sélection automatique du serveur actif.\n• Interface complète en 5 langues : 🇩🇿 Arabe, 🇫🇷 Français, 🇬🇧 English, 🇪🇸 Español, 🇩🇪 Deutsch.\n• Nouveau widget Horaires de Prière & alerte Adhan au design royal, avec recherche mondiale de villes dans Paramètres.\n• 7 fonds d'écran algériens rotatifs et mise en page adaptative sur Téléphone, Tablette et Android TV.\n• Section Matchs entièrement repensée (navigation télécommande fluide, rappels 10 min avant coup d'envoi et alertes buts en direct).\n• Synchronisation cloud silencieuse toutes les 10 minutes + mise à jour des bouquets beIN Sports, Religion, Maroc et Infos."
+    "ar": "تحديث Annes IPTV V2 (الإصدار 2.5.6):\n📌 كود Downloader للتحميل المباشر: 2478729 (أو 3578493)\n• زخرفة الزليج الجزائري الأصيلة (60fps) في الشاشة الرئيسية والتلفاز وبطاقات الإعدادات والمباريات والإحصائيات والراديو.\n• إضافة خلفية مدينة تيارت (17 خلفية لمدن الجزائر) + شاشة التوقف الاختيارية (Écran de veille) بساعة ذهبية ثابتة.\n• تحكم كامل في حجم قائمة القنوات وحجم الشريط السفلي (للبث المباشر والراديو — مثالي لشاشات السيارات وضعفاء البصر).\n• تحكم كامل في بطاقة مواقيت الصلاة (إظهار/إخفاء، تكبير/تصغير، تعطيل التنبيهات).\n• تطوير مشغل الراديو: معادل صوت احترافي من 5 نطاقات، أيقونة الميكروفون الذهبي، تثبيت شريط التحكم على التلفاز، وترجمة كاملة للـ 5 لغات.\n• تحسين قسم المباريات (الضغط المطوّل لتنبيه البطولة، تنبيهات التلفاز، ترجمة تشكيلة الملعب، وشعار التطبيق في الإشعارات) + رابط التلغرام في الإعدادات.",
+    "fr": "Mise à jour Annes IPTV V2 (v2.5.6) :\n📌 Code Downloader : 2478729 (ou 3578493)\n• Zellige algérien authentique (60fps) sur l'Accueil, TV, Paramètres, Matchs, Statistiques et Radio.\n• Ajout du fond d'écran de Tiaret (17 villes d'Algérie) + Écran de veille optionnel avec horloge dorée fixe.\n• Contrôle indépendant de la taille de la liste des chaînes et de la barre du lecteur (Live TV & Radio — idéal voiture & malvoyants).\n• Contrôle complet de la carte Prière (afficher/masquer, taille 80%–130%, alertes).\n• Radio Pro : Égaliseur 5 bandes animé, micro doré, barre de contrôle fixe sur TV et traduction 5 langues.\n• Matchs & Notifications : appui long sur les ligues, alertes sur TV, composition traduite et lien Telegram dans Paramètres."
   }
 }
