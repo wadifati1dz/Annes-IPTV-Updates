@@ -1,5 +1,5 @@
 ﻿{
-    "version":  9,
+    "version":  10,
     "channels":  [
                      {
                          "id":  "pod_0",
@@ -1366,6 +1366,249 @@
                          "language":  "en",
                          "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f9/b9/e4/f9b9e43e-08ea-ee13-93bb-b9a84ee5712b/mza_12689039957830259679.jpg/600x600bb.jpg",
                          "episodeCount":  143
+                     },
+                     {
+                         "id":  "pod_learn_300",
+                         "feedUrl":  "https://podcasts.synapse-lingo.de/feeds/synapselingo-talam-al-lagha-allinglesya.xml",
+                         "name":  "SynapseLingo تعلم اللغة الإنجليزية",
+                         "subtitle":  "تعليم اللغات • الإنجليزية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b3/52/ba/b352ba11-ec1b-87b0-740e-3a4eedeffb4d/mza_8162830355241181046.jpg/600x600bb.jpg",
+                         "episodeCount":  910
+                     },
+                     {
+                         "id":  "pod_learn_301",
+                         "feedUrl":  "https://anchor.fm/s/5ff00348/podcast/rss",
+                         "name":  "Learn English With Farah تعلم اللغة الإنجليزية مع فرح",
+                         "subtitle":  "تعليم اللغات • الإنجليزية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/9e/01/6e/9e016ea4-6d15-9db1-62f4-672b87cac5c1/mza_8176356996360945702.jpg/600x600bb.jpg",
+                         "episodeCount":  5
+                     },
+                     {
+                         "id":  "pod_learn_302",
+                         "feedUrl":  "https://feeds.sbs.com.au/sbs-tlm-llg-lnjlyzy",
+                         "name":  "SBS تعلم اللغة الإنجليزية",
+                         "subtitle":  "تعليم اللغات • الإنجليزية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/85/83/9d/85839d62-53d9-c8f6-9c8c-d23eaa37e87b/mza_4579509969861265948.jpg/600x600bb.jpg",
+                         "episodeCount":  185
+                     },
+                     {
+                         "id":  "pod_learn_303",
+                         "feedUrl":  "https://feeds.captivate.fm/english-learning-accelerator-ar-eg-to-en-us/",
+                         "name":  "مسرع تعلم اللغة الإنجليزية",
+                         "subtitle":  "تعليم اللغات • الإنجليزية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/d8/6b/3f/d86b3f3b-06f8-79cb-f1d8-3d768d8c9e14/mza_6042950584044310880.png/600x600bb.jpg",
+                         "episodeCount":  70
+                     },
+                     {
+                         "id":  "pod_learn_304",
+                         "feedUrl":  "https://www.spreaker.com/show/5741843/episodes/feed",
+                         "name":  "تعلم اللغة الإنجليزية من الصفر",
+                         "subtitle":  "تعليم اللغات • الإنجليزية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/9d/34/e89d3401-d875-2ef6-ef1a-3606dd6d6c99/mza_8263236429725303525.jpg/600x600bb.jpg",
+                         "episodeCount":  72
+                     },
+                     {
+                         "id":  "pod_learn_305",
+                         "feedUrl":  "https://feeds.captivate.fm/french-learning-accelerator-ar-eg-to-fr-fr/",
+                         "name":  "مسرع تعلم اللغة الفرنسية",
+                         "subtitle":  "تعليم اللغات • الفرنسية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/0e/1f/69/0e1f69a1-934c-b31a-374e-671baaf80acd/mza_5276101931433715636.png/600x600bb.jpg",
+                         "episodeCount":  70
+                     },
+                     {
+                         "id":  "pod_learn_306",
+                         "feedUrl":  "https://anchor.fm/s/5ff4f808/podcast/rss",
+                         "name":  "Français avec Farah تعلم اللغة الفرنسية مع فرح",
+                         "subtitle":  "تعليم اللغات • الفرنسية",
+                         "language":  "ar",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/30/37/b6/3037b653-3927-b37f-126a-079442316a83/mza_4894858520468821378.jpg/600x600bb.jpg",
+                         "episodeCount":  3
+                     },
+                     {
+                         "id":  "pod_learn_307",
+                         "feedUrl":  "https://anchor.fm/s/fe7cd338/podcast/rss",
+                         "name":  "La Fabrique à Polyglottes",
+                         "subtitle":  "Langues • Apprendre \u0026 Pratiquer",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/91/0d/11/910d11c4-ddf3-2ae1-2daf-e8ad70d2b09a/mza_2906017280045876624.jpeg/600x600bb.jpg",
+                         "episodeCount":  78
+                     },
+                     {
+                         "id":  "pod_learn_308",
+                         "feedUrl":  "https://rss.libsyn.com/shows/19653/destinations/17324.xml",
+                         "name":  "Apprendre l\u0027anglais avec AnglaisCours Club",
+                         "subtitle":  "Langues • Apprendre \u0026 Pratiquer",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/aa/cb/50/aacb50ec-5c9a-a4cb-423c-f122da757f1e/mza_3134667083598497612.png/600x600bb.jpg",
+                         "episodeCount":  715
+                     },
+                     {
+                         "id":  "pod_learn_309",
+                         "feedUrl":  "https://feed.ausha.co/BqJ9uZ2Z1Dgo",
+                         "name":  "COACHS EN MISSION : Créer un business et une vie épanouissante",
+                         "subtitle":  "Langues • Apprendre \u0026 Pratiquer",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/ef/32/f2/ef32f2e2-0e60-d065-7e1a-29a1f793ad92/mza_10675767721200035643.jpeg/600x600bb.jpg",
+                         "episodeCount":  358
+                     },
+                     {
+                         "id":  "pod_learn_310",
+                         "feedUrl":  "https://feeds.captivate.fm/the-language-of-success/",
+                         "name":  "The Language of Success : Réussir en anglais, dans sa vie professionnelle et au-delà",
+                         "subtitle":  "Langues • Apprendre \u0026 Pratiquer",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/55/70/38/5570385e-6533-61ac-2ef1-34de963cd238/mza_2489719620634839936.png/600x600bb.jpg",
+                         "episodeCount":  37
+                     },
+                     {
+                         "id":  "pod_learn_311",
+                         "feedUrl":  "https://francaisauthentique.libsyn.com/rss",
+                         "name":  "Podcast Francais Authentique",
+                         "subtitle":  "Langues • Apprendre \u0026 Pratiquer",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/e8/5c/ac/e85cacb6-6ef2-e0fa-bbc3-e4bfc135b2bf/mza_10847007516377223831.jpg/600x600bb.jpg",
+                         "episodeCount":  100
+                     },
+                     {
+                         "id":  "pod_learn_312",
+                         "feedUrl":  "https://feed.podbean.com/thefrenchinstinct/feed.xml",
+                         "name":  "The French Instinct B2-C2 : from intermediate to advanced",
+                         "subtitle":  "Langues • Apprendre \u0026 Pratiquer",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/eb/18/51/eb185148-332d-0bbb-c211-3131cabb18b8/mza_862804889140414931.jpg/600x600bb.jpg",
+                         "episodeCount":  172
+                     },
+                     {
+                         "id":  "pod_learn_313",
+                         "feedUrl":  "https://rss.buzzsprout.com/2000932.rss",
+                         "name":  "L\u0027anglais votre meilleur bagage",
+                         "subtitle":  "Langues • Apprendre \u0026 Pratiquer",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c5/9e/df/c59edfa5-7163-93b3-9096-110d84644427/mza_16567905454922297003.jpg/600x600bb.jpg",
+                         "episodeCount":  44
+                     },
+                     {
+                         "id":  "pod_learn_314",
+                         "feedUrl":  "https://feeds.fireside.fm/easyfrench/rss",
+                         "name":  "Easy French: Learn French through authentic conversations | Conversations authentiques pour apprendre le français",
+                         "subtitle":  "Langues • Français \u0026 Expression",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/3a/97/78/3a9778d3-4932-96d9-fb69-95dfae76e61a/mza_11621599327333719166.jpg/600x600bb.jpg",
+                         "episodeCount":  164
+                     },
+                     {
+                         "id":  "pod_learn_315",
+                         "feedUrl":  "https://podcast.innerfrench.com/feed.xml",
+                         "name":  "InnerFrench",
+                         "subtitle":  "Langues • Français \u0026 Expression",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/5f/4b/51/5f4b5121-b307-4b0c-4ba9-3fba7aba161d/mza_1141892237621262066.jpg/600x600bb.jpg",
+                         "episodeCount":  201
+                     },
+                     {
+                         "id":  "pod_learn_316",
+                         "feedUrl":  "https://anchor.fm/s/4401644c/podcast/rss",
+                         "name":  "Passerelles : a French podcast for intermediate learners",
+                         "subtitle":  "Langues • Français \u0026 Expression",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/cf/1e/bb/cf1ebb48-7b2d-7b05-8d23-af101a7e6862/mza_17563078486256629556.jpg/600x600bb.jpg",
+                         "episodeCount":  125
+                     },
+                     {
+                         "id":  "pod_learn_317",
+                         "feedUrl":  "https://anchor.fm/s/12ec82ec/podcast/rss",
+                         "name":  "My Polyglot Life Podcast en Francais Avancé",
+                         "subtitle":  "Langues • Français \u0026 Expression",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/35/24/39/352439b2-eb95-8d39-895f-8d42128dfba4/mza_7542032764232591702.jpg/600x600bb.jpg",
+                         "episodeCount":  179
+                     },
+                     {
+                         "id":  "pod_learn_318",
+                         "feedUrl":  "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
+                         "name":  "6 Minute English",
+                         "subtitle":  "Languages • BBC Learning English",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/98/35/ba9835eb-1ef3-60e4-bf05-3d141b8d1c7a/mza_3844641997714022659.jpg/600x600bb.jpg",
+                         "episodeCount":  353
+                     },
+                     {
+                         "id":  "pod_learn_319",
+                         "feedUrl":  "https://podcasts.files.bbci.co.uk/p0bz8zmf.rss",
+                         "name":  "English in a Minute",
+                         "subtitle":  "Languages • BBC Learning English",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/da/c3/34/dac3345b-cd99-5709-53a6-5f3964dd00b1/mza_14491490770811118593.jpg/600x600bb.jpg",
+                         "episodeCount":  78
+                     },
+                     {
+                         "id":  "pod_learn_320",
+                         "feedUrl":  "https://feeds.captivate.fm/educationonfiresharingcreativeandinspiringlearninginourschools/",
+                         "name":  "Education On Fire - Sharing creative and inspiring learning in our schools",
+                         "subtitle":  "Languages • Speak Fluently",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/43/2a/a5/432aa580-a5be-59c4-bfbb-e2185543a2ed/mza_3809939997317012170.jpg/600x600bb.jpg",
+                         "episodeCount":  500
+                     },
+                     {
+                         "id":  "pod_learn_321",
+                         "feedUrl":  "https://feeds.megaphone.fm/wasitchance",
+                         "name":  "Was It Chance?",
+                         "subtitle":  "Languages • Speak Fluently",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/43/61/d3/4361d3fd-e7e9-78ad-f79e-4305a7a11fdc/mza_3259777957682813467.jpg/600x600bb.jpg",
+                         "episodeCount":  122
+                     },
+                     {
+                         "id":  "pod_learn_322",
+                         "feedUrl":  "https://feeds.megaphone.fm/ALLE3395867426",
+                         "name":  "Business English from All Ears English",
+                         "subtitle":  "Languages • Speak Fluently",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9e/99/2d/9e992db6-195b-b089-9a7c-3ec116bd2c41/mza_9806639323537372163.jpg/600x600bb.jpg",
+                         "episodeCount":  694
+                     },
+                     {
+                         "id":  "pod_learn_323",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/695f66d5313b8080650f58ae",
+                         "name":  "The Level Up English Podcast",
+                         "subtitle":  "Languages • Speak Fluently",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/15/f5/79/15f57931-3ec9-7a61-48e7-2f492b883cd0/mza_6999856224961397978.jpg/600x600bb.jpg",
+                         "episodeCount":  410
+                     },
+                     {
+                         "id":  "pod_learn_324",
+                         "feedUrl":  "https://feeds.megaphone.fm/allearsenglish",
+                         "name":  "All Ears English Podcast",
+                         "subtitle":  "Languages • Speak Fluently",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg",
+                         "episodeCount":  2877
+                     },
+                     {
+                         "id":  "pod_learn_325",
+                         "feedUrl":  "https://feeds.megaphone.fm/ALLE4310393056",
+                         "name":  "IELTS Energy English 7+",
+                         "subtitle":  "Languages • Speak Fluently",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/05/50/3c055046-4900-44d9-a803-bc383300cd99/mza_4842244749630690355.jpg/600x600bb.jpg",
+                         "episodeCount":  1771
+                     },
+                     {
+                         "id":  "pod_learn_326",
+                         "feedUrl":  "https://feeds.megaphone.fm/BEP8760235789",
+                         "name":  "The British English Podcast",
+                         "subtitle":  "Languages • Speak Fluently",
+                         "language":  "en",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fe/7e/2c/fe7e2cac-5fb2-4f52-fde0-b011f8398442/mza_10054444666577782202.jpg/600x600bb.jpg",
+                         "episodeCount":  314
                      }
                  ]
 }
