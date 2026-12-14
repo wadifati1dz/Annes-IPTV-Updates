@@ -788,8 +788,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/13eme_rue/live.livx/playlist.m3u8
 
 # --- Bouquet RMC (Sport & Documentaires) ---
-#EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Sport 1 HD
-https://lb.oz-tv.store/channel/RMC_Sport_1
 #EXTINF:-1 tvg-id="RMCMystere.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Mystère HD (Documentaire)
 https://jmp2.uk/stvp-FR300006GF
 #EXTINF:-1 tvg-id="RMCAlerteSecours.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Alerte Secours HD (Documentaire)
