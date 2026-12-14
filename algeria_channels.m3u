@@ -2651,7 +2651,7 @@ dramalive://live_tv_abudabyuae?server=0;;dramalive://live_tv_abudabyuae?server=1
 #EXTINF:-1 tvg-id="DubaiTV.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_tv.png" group-title="General",Dubai TV - تلفزيون دبي
 dramalive://live_tv_dubaitv?server=0;;dramalive://live_tv_dubaitv?server=1;;dramalive://live_tv_dubaitv?server=2;;dramalive://live_tv_dubaitv?server=3
 
-#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_one.png" group-title="Movies",Dubai One - دبي وان
+#EXTINF:-1 tvg-id="DubaiOne.ae" tvg-country="AE" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/dubai_one.png" group-title="AE",Dubai One - دبي وان
 dramalive://live_tv_dubaioneuae?server=0;;dramalive://live_tv_dubaioneuae?server=1;;dramalive://live_tv_dubaioneuae?server=2;;dramalive://live_tv_dubaioneuae?server=3
 
 #EXTINF:-1 tvg-id="SamaDubai.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/sama_dubai.png" group-title="General",Sama Dubai - سما دبي
