@@ -1,158 +1,133 @@
 {
-  "version": 2,
+  "version": 3,
   "channels": [
     {
-      "id": "thmanyah_podcasts",
-      "channelId": "UCwjLh640nGXSGa9iHRS31ag",
-      "handle": "@thmanyahPodcasts",
+      "id": "pod_0",
+      "feedUrl": "https://files.hosting.thmanyah.com/podcasts/89/1713955813943-768/rss-feed.rss",
       "name": "بودكاست فنجان • ثمانية",
-      "subtitle": "أشهر بودكاست حواري عربي مع عبدالرحمن أبومالح",
+      "subtitle": "حوارات عميقة في الثقافة والمجتمع والحياة",
       "language": "ar",
-      "logo": "https://yt3.googleusercontent.com/_9wWam_L4MvicW3_o9kWduw12oHMzWiAUYiDmBYiwD1YXXytnNXaQ33IRPZk6GT_Cofw2SlWMA=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fa/cf/81/facf8123-54f3-caeb-8779-dc090bad60c1/mza_3145696609880249843.jpg/600x600bb.jpg"
     },
     {
-      "id": "droos_online",
-      "channelId": "UCEHvaZ336u7TIsUQ2c6SAeQ",
-      "handle": "@DroosOnline4u",
-      "name": "دروس أونلاين • أحمد أبو زيد",
-      "subtitle": "حوارات وبودكاست في تطوير الذات والنجاح",
-      "language": "ar",
-      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_nwE4n9vyXfAvno2VZ8TXieaSUQZJhlKpbp8IzWc0RX_50=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "areeka_podcast",
-      "channelId": "UCYxf1YXhzmmBbGlNXIdZHqg",
-      "handle": "@AreekaPodcast",
+      "id": "pod_1",
+      "feedUrl": "https://media.rss.com/modest/feed.xml",
       "name": "بودكاست أريكة",
       "subtitle": "سوالف وحوارات اجتماعية وثقافية ممتعة",
       "language": "ar",
-      "logo": "https://yt3.googleusercontent.com/8P6BBgxI1zOaBOWMPZdVkTe7kNLl2F7f-w8tH-WaHpdbgxEWiPe6FWEcczHo8tCthhdtiZNcZg=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/63/c0/14/63c01404-4d5c-2757-b394-933cad199657/mza_3107734987245509867.jpg/600x600bb.jpg"
     },
     {
-      "id": "dupamicaffeine",
-      "channelId": "UCJlu6BjPWHZhzuCc0zVME0Q",
-      "handle": "@Dupamicaffeine",
-      "name": "دوباميكافين • ناصر العقيل",
-      "subtitle": "ملخصات كتب وحوارات ملهمة",
+      "id": "pod_2",
+      "feedUrl": "https://feeds.simplecast.com/_rXD2gwQ",
+      "name": "بودكاست بدون ورق",
+      "subtitle": "حوارات صريحة وشيقة مع شخصيات بارزة",
       "language": "ar",
-      "logo": "https://yt3.googleusercontent.com/mIkmvrpmY8W6RmHL83viMI5bnc02OFQ6Ik1VOI64BejkmHyVBtSaACC4lqB3Tl_9xQl0Vwmsug=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/e7/00/53/e7005374-4ab0-51a5-cc5c-5e031edeb6e3/mza_17250193512233458278.jpg/600x600bb.jpg"
     },
     {
-      "id": "abtalks",
-      "channelId": "UCUgpEOv92-iovYJWZi7tT6A",
-      "handle": "@ABtalks",
-      "name": "ABtalks • أنس بوخش",
-      "subtitle": "مقابلات إنسانية عميقة مع مشاهير العالم العربي",
+      "id": "pod_3",
+      "feedUrl": "https://files.hosting.thmanyah.com/podcasts/87/1713892895500-429/rss-feed.rss",
+      "name": "بودكاست سقراط • ثمانية",
+      "subtitle": "حوارات مع قادة التحول وصناع القرار",
       "language": "ar",
-      "logo": "https://yt3.googleusercontent.com/6BzQy5ZNP48AotNkOzIlh-R03JqxR7W16B4qbFBC-fdABIJacPbzvaFTJbUoksBZY8NAHjSb=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/83/c1/af83c182-c1fe-2b22-ae7a-19a7119ceef5/mza_11011506470849485523.jpg/600x600bb.jpg"
     },
     {
-      "id": "aj_podcast",
-      "channelId": "UC2y5tg75AoZwj4MPCPflmMw",
-      "handle": "@AJPodcast",
-      "name": "الجزيرة بودكاست",
-      "subtitle": "قصص وحوارات بودكاست عربية متنوعة",
+      "id": "pod_4",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/9c074afa-3313-47e8-b802-a9f900789975/e54931fc-28a8-4b63-85fa-ab05007b29a8/13f1f6de-b3cf-436f-adce-ab0500824437/podcast.rss",
+      "name": "بعد أمس • الجزيرة بودكاست",
+      "subtitle": "تحليلات وحوارات يومية معمقة",
       "language": "ar",
-      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_nB9Tm9qpNPeUVqazDqRe4FZV6uFd0W3Uq2mMGoCDO5-URC1guRJ6X6izUpduu-J5L48g=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/04/35/c5/0435c593-0b1e-cac2-2da4-153468585065/mza_5466649657650283383.jpg/600x600bb.jpg"
     },
     {
       "id": "thinkerview",
-      "channelId": "UCQgWpmt02UtJkyO32HGUASQ",
-      "handle": "@thinkerview",
+      "feedUrl": "https://www.thinkerview.com/feed/podcast/thinkerview/",
       "name": "Thinkerview",
       "subtitle": "Interviews longues et indépendantes sans filtre",
       "language": "fr",
-      "logo": "https://yt3.googleusercontent.com/mdd-AVj5IT_KOZwLinvZ1T5gjYHz72hkTtE2rdybhVgxDT3G4BL2EDogcBRtz6wcBU0VJ2iU=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/b4/00/fd/b400fdfa-6253-875e-f58d-715d994e9c4d/mza_17830958679990196098.jpg/600x600bb.jpg"
     },
     {
-      "id": "underscore",
-      "channelId": "UCWedHS9qKebauVIK2J7383g",
-      "handle": "@Underscore_",
-      "name": "Underscore_ (Micode)",
-      "subtitle": "Le talk-show tech, IA et cybersécurité",
+      "id": "g_n_ration_do_it_yoursel",
+      "feedUrl": "https://feeds.audiomeans.fr/feed/b4a5ee3a-9230-4f9f-988d-2ae156a2d5a9.xml",
+      "name": "Génération Do It Yourself",
+      "subtitle": "Podcast entrepreneurs et parcours inspirants",
       "language": "fr",
-      "logo": "https://yt3.googleusercontent.com/RUb9pWwhDr8-uv4WTOOvn_c6cc1K5yHa2dPrOx7nqT8K2Ez1wYnVUQO_4PCJwMxOtZGg9vvZbw=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/c3/2b/6ec32b79-2560-40a5-3f5a-3fe7e677fa70/mza_7744718912297422250.jpg/600x600bb.jpg"
     },
     {
-      "id": "legend",
-      "channelId": "UCIh7PDUAP226Pa_NtjN9Jqw",
-      "handle": "@LEGENDMEDIA",
+      "id": "legend_guillaume_pley",
+      "feedUrl": "https://feeds.acast.com/public/shows/646cbb0bb160e00011df3980",
       "name": "LEGEND (Guillaume Pley)",
       "subtitle": "Témoignages extraordinaires et rencontres",
       "language": "fr",
-      "logo": "https://yt3.googleusercontent.com/xS5_gZPfxkt8cXOIhWBNxKKAxDJst3Pe7TwaF-lhfbfOIB7Ctyt2R5YE6tNIfiZJpGsdyRG-=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f7/6d/29/f76d2923-87f9-a3e0-6f5e-7525fabd394d/mza_1280667782715215121.jpeg/600x600bb.jpg"
     },
     {
-      "id": "elise_lucet_hugo",
-      "channelId": "UCAcAnMF0OrCtUep3Y4M-ZPw",
-      "handle": "@HugoDecrypteActus",
-      "name": "HugoDécrypte",
-      "subtitle": "Interviews et décryptages d'actualité",
+      "id": "transfert_slate",
+      "feedUrl": "https://feeds.audiomeans.fr/feed/f02d124c-01fa-4ddc-a6fe-9363f52c58bc.xml",
+      "name": "Transfert (Slate)",
+      "subtitle": "Histoires vraies et récits captivants",
       "language": "fr",
-      "logo": "https://yt3.googleusercontent.com/doPajjcwkXA71S2WCZsvhXSGapCsp46InwN9048iQa327OXZwxXvXJCY3FnGL6BpymL4k9jATA=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/34/1f/3a341fd1-41ac-401b-2721-50e2245be56d/mza_7797341130086209673.png/600x600bb.jpg"
     },
     {
-      "id": "zack_nani",
-      "channelId": "UCSJxne19pJyW7l7HjHM-LRg",
-      "handle": "@ZackNani",
-      "name": "Zack en Roue Libre",
-      "subtitle": "Interviews sport, football et culture pop",
+      "id": "underscore",
+      "feedUrl": "https://feeds.acast.com/public/shows/43160adc-fadd-4764-b93f-aa1ca93f22bf",
+      "name": "Underscore_",
+      "subtitle": "Le talk-show tech, IA et cybersécurité",
       "language": "fr",
-      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_kDPp1JFfNZw1d-bzKRR1k5CRHqWQrm74Eoxe7akk2Xsak=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/1b/52/491b523c-404c-9d8e-f810-beedcdd2d8b1/mza_12879556782584196351.jpeg/600x600bb.jpg"
     },
     {
-      "id": "lex_fridman",
-      "channelId": "UCSHZKyawb77ixDdsGog4iWA",
-      "handle": "@lexfridman",
+      "id": "lex_fridman_podcast",
+      "feedUrl": "https://lexfridman.com/feed/podcast/",
       "name": "Lex Fridman Podcast",
       "subtitle": "Deep conversations on AI, science, history & life",
       "language": "en",
-      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_ljfMy9kUR1PH9VRf-XsTsPqFMgORC_zodOQVEAm4hx36lC=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/600x600bb.jpg"
     },
     {
-      "id": "diary_of_a_ceo",
-      "channelId": "UCGq-a57w-aPwyi3pW7XLiHw",
-      "handle": "@TheDiaryOfACEO",
+      "id": "the_diary_of_a_ceo",
+      "feedUrl": "https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn",
       "name": "The Diary Of A CEO",
       "subtitle": "Unfiltered interviews with world-class thinkers",
       "language": "en",
-      "logo": "https://yt3.googleusercontent.com/JHCZDz37bsTmwoE1o4LEodF5vhsHfk29kCEauDTFr27-7hHXsHHvvWGzcG77v32ERrkpfInkGQ=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/af/0d/69af0ddd-1e0f-7ae3-c84b-88f18e31ad0c/mza_14445920128472365296.png/600x600bb.jpg"
     },
     {
       "id": "huberman_lab",
-      "channelId": "UC2D2CMWXMOVWx7giW1n3LIg",
-      "handle": "@hubermanlab",
+      "feedUrl": "https://feeds.megaphone.fm/hubermanlab",
       "name": "Huberman Lab",
       "subtitle": "Science-based tools for health & everyday life",
       "language": "en",
-      "logo": "https://yt3.googleusercontent.com/Y8lhyl8aHY42phxwoAwUqwLGDp-z8nmtj3Z7_JB-Oh4yIZ1OFYb-MlJRuz_oygqsYQU-VgGqiOM=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/d3/19/9ad31912-0b5a-a16e-2d7c-9fd074698b9c/mza_8994222203629500925.jpg/600x600bb.jpg"
     },
     {
-      "id": "ted_talks",
-      "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
-      "handle": "@TED",
-      "name": "TED Talks",
-      "subtitle": "Ideas worth spreading — global talks & interviews",
+      "id": "ted_talks_daily",
+      "feedUrl": "https://feeds.acast.com/public/shows/67587e77c705e441797aff96",
+      "name": "TED Talks Daily",
+      "subtitle": "Every weekday, thought-provoking ideas",
       "language": "en",
-      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/2e/cf/99/2ecf996f-71f7-604f-b0a0-43116b9d6619/mza_10257768296573848480.png/600x600bb.jpg"
     },
     {
-      "id": "joe_rogan",
-      "channelId": "UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "handle": "@joerogan",
-      "name": "PowerfulJRE",
-      "subtitle": "Long-form conversations & comedy podcast",
-      "language": "en",
-      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_kIOv8XSayB3mVzdmGH6r6nOuncclc_QxWr7TYTXM4dFrs=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "chris_williamson",
-      "channelId": "UCIaH-gZIVC432YRjNVvnyCA",
-      "handle": "@ChrisWillx",
+      "id": "modern_wisdom",
+      "feedUrl": "https://feeds.megaphone.fm/modernwisdom",
       "name": "Modern Wisdom",
-      "subtitle": "Life lessons from the greatest thinkers on the planet",
+      "subtitle": "Life lessons from the greatest thinkers",
       "language": "en",
-      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_mmN30Y4ap7dtPfLw8Algolz_LGtHHpTJxa-qAw-MCQpdo=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/73/99/7f739968-f65e-f679-d1fd-c727118c69f0/mza_17156407142775783271.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "the_tim_ferriss_show",
+      "feedUrl": "https://rss.art19.com/tim-ferriss-show",
+      "name": "The Tim Ferriss Show",
+      "subtitle": "Deconstructing world-class performers",
+      "language": "en",
+      "logo": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/18/39/b4/1839b420-7aff-c501-5d0d-af2842fba013/mza_6255154260686997849.jpeg/600x600bb.jpg"
     }
   ]
 }
