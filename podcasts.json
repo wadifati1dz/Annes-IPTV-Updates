@@ -1,41 +1,59 @@
 {
-  "version": 1,
+  "version": 2,
   "channels": [
     {
       "id": "thmanyah_podcasts",
       "channelId": "UCwjLh640nGXSGa9iHRS31ag",
       "handle": "@thmanyahPodcasts",
-      "name": "بودكاست ثمانية (فنجان)",
-      "subtitle": "حوارات عميقة في الثقافة والمجتمع والحياة",
+      "name": "بودكاست فنجان • ثمانية",
+      "subtitle": "أشهر بودكاست حواري عربي مع عبدالرحمن أبومالح",
       "language": "ar",
       "logo": "https://yt3.googleusercontent.com/_9wWam_L4MvicW3_o9kWduw12oHMzWiAUYiDmBYiwD1YXXytnNXaQ33IRPZk6GT_Cofw2SlWMA=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "id": "aljazeera_podcasts",
-      "channelId": "UCfiwzLy-8yKzIbsmZTzxDgw",
-      "handle": "@AlJazeera",
-      "name": "الجزيرة • حوارات وبودكاست",
-      "subtitle": "برامج حوارية وتحليلية يومية",
+      "id": "droos_online",
+      "channelId": "UCEHvaZ336u7TIsUQ2c6SAeQ",
+      "handle": "@DroosOnline4u",
+      "name": "دروس أونلاين • أحمد أبو زيد",
+      "subtitle": "حوارات وبودكاست في تطوير الذات والنجاح",
       "language": "ar",
-      "logo": "https://yt3.googleusercontent.com/76leFi_fmRjs0-azxyhbTCBryfo_WfYg7nlItMPBGM9ZTOUxWCli0F3_y4QYR24ec_KfcO_V7aw=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_nwE4n9vyXfAvno2VZ8TXieaSUQZJhlKpbp8IzWc0RX_50=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "id": "aljazeera_doc",
-      "channelId": "UC0LSnqrwqtMwl2YwfUpO66g",
-      "handle": "@AlJazeeraDocumentary",
-      "name": "الجزيرة الوثائقية",
-      "subtitle": "أفلام وثائقية وحوارات ثقافية",
+      "id": "areeka_podcast",
+      "channelId": "UCYxf1YXhzmmBbGlNXIdZHqg",
+      "handle": "@AreekaPodcast",
+      "name": "بودكاست أريكة",
+      "subtitle": "سوالف وحوارات اجتماعية وثقافية ممتعة",
       "language": "ar",
-      "logo": "https://yt3.googleusercontent.com/Q2O2XJ9YlmzvrHstHqwEN-vun13X9_W68AXpmzvk4ll3q0T2sagVCAET0xI1vTvr5uK3DxVax6k=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://yt3.googleusercontent.com/8P6BBgxI1zOaBOWMPZdVkTe7kNLl2F7f-w8tH-WaHpdbgxEWiPe6FWEcczHo8tCthhdtiZNcZg=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "id": "alarabiya",
-      "channelId": "UCahpxixMCwoANAftn6IxkTg",
-      "handle": "@AlArabiya",
-      "name": "العربية • برامج حوارية",
-      "subtitle": "مقابلات وبرامج نقاشية عربية",
+      "id": "dupamicaffeine",
+      "channelId": "UCJlu6BjPWHZhzuCc0zVME0Q",
+      "handle": "@Dupamicaffeine",
+      "name": "دوباميكافين • ناصر العقيل",
+      "subtitle": "ملخصات كتب وحوارات ملهمة",
       "language": "ar",
-      "logo": "https://yt3.googleusercontent.com/GoZXY6BOD_V0vV3ok3fAzIbNMx3og4z2Jd2Up0BnocvBn35rMB4NG3vMOdzOpQ4-HFBUfDQ-JQ=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://yt3.googleusercontent.com/mIkmvrpmY8W6RmHL83viMI5bnc02OFQ6Ik1VOI64BejkmHyVBtSaACC4lqB3Tl_9xQl0Vwmsug=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "abtalks",
+      "channelId": "UCUgpEOv92-iovYJWZi7tT6A",
+      "handle": "@ABtalks",
+      "name": "ABtalks • أنس بوخش",
+      "subtitle": "مقابلات إنسانية عميقة مع مشاهير العالم العربي",
+      "language": "ar",
+      "logo": "https://yt3.googleusercontent.com/6BzQy5ZNP48AotNkOzIlh-R03JqxR7W16B4qbFBC-fdABIJacPbzvaFTJbUoksBZY8NAHjSb=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "aj_podcast",
+      "channelId": "UC2y5tg75AoZwj4MPCPflmMw",
+      "handle": "@AJPodcast",
+      "name": "الجزيرة بودكاست",
+      "subtitle": "قصص وحوارات بودكاست عربية متنوعة",
+      "language": "ar",
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_nB9Tm9qpNPeUVqazDqRe4FZV6uFd0W3Uq2mMGoCDO5-URC1guRJ6X6izUpduu-J5L48g=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "thinkerview",
@@ -47,22 +65,40 @@
       "logo": "https://yt3.googleusercontent.com/mdd-AVj5IT_KOZwLinvZ1T5gjYHz72hkTtE2rdybhVgxDT3G4BL2EDogcBRtz6wcBU0VJ2iU=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "id": "france_inter",
-      "channelId": "UCJldRgT_D7Am-ErRHQZ90uw",
-      "handle": "@FranceInter",
-      "name": "France Inter",
-      "subtitle": "Débats, culture, humour et podcasts",
+      "id": "underscore",
+      "channelId": "UCWedHS9qKebauVIK2J7383g",
+      "handle": "@Underscore_",
+      "name": "Underscore_ (Micode)",
+      "subtitle": "Le talk-show tech, IA et cybersécurité",
       "language": "fr",
-      "logo": "https://yt3.googleusercontent.com/8D1_RWzsCThfRq3rYqC6UnoQoI0iYHEDbpqmC0YPNI6XxuHFN5SoEGOx-X_obBuIsGu96dB7-w=s900-c-k-c0x00ffffff-no-rj"
+      "logo": "https://yt3.googleusercontent.com/RUb9pWwhDr8-uv4WTOOvn_c6cc1K5yHa2dPrOx7nqT8K2Ez1wYnVUQO_4PCJwMxOtZGg9vvZbw=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "id": "ted_talks",
-      "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
-      "handle": "@TED",
-      "name": "TED Talks",
-      "subtitle": "Ideas worth spreading — global talks & interviews",
-      "language": "en",
-      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s900-c-k-c0x00ffffff-no-rj"
+      "id": "legend",
+      "channelId": "UCIh7PDUAP226Pa_NtjN9Jqw",
+      "handle": "@LEGENDMEDIA",
+      "name": "LEGEND (Guillaume Pley)",
+      "subtitle": "Témoignages extraordinaires et rencontres",
+      "language": "fr",
+      "logo": "https://yt3.googleusercontent.com/xS5_gZPfxkt8cXOIhWBNxKKAxDJst3Pe7TwaF-lhfbfOIB7Ctyt2R5YE6tNIfiZJpGsdyRG-=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "elise_lucet_hugo",
+      "channelId": "UCAcAnMF0OrCtUep3Y4M-ZPw",
+      "handle": "@HugoDecrypteActus",
+      "name": "HugoDécrypte",
+      "subtitle": "Interviews et décryptages d'actualité",
+      "language": "fr",
+      "logo": "https://yt3.googleusercontent.com/doPajjcwkXA71S2WCZsvhXSGapCsp46InwN9048iQa327OXZwxXvXJCY3FnGL6BpymL4k9jATA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "zack_nani",
+      "channelId": "UCSJxne19pJyW7l7HjHM-LRg",
+      "handle": "@ZackNani",
+      "name": "Zack en Roue Libre",
+      "subtitle": "Interviews sport, football et culture pop",
+      "language": "fr",
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_kDPp1JFfNZw1d-bzKRR1k5CRHqWQrm74Eoxe7akk2Xsak=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "lex_fridman",
@@ -90,6 +126,33 @@
       "subtitle": "Science-based tools for health & everyday life",
       "language": "en",
       "logo": "https://yt3.googleusercontent.com/Y8lhyl8aHY42phxwoAwUqwLGDp-z8nmtj3Z7_JB-Oh4yIZ1OFYb-MlJRuz_oygqsYQU-VgGqiOM=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "ted_talks",
+      "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "handle": "@TED",
+      "name": "TED Talks",
+      "subtitle": "Ideas worth spreading — global talks & interviews",
+      "language": "en",
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "joe_rogan",
+      "channelId": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "handle": "@joerogan",
+      "name": "PowerfulJRE",
+      "subtitle": "Long-form conversations & comedy podcast",
+      "language": "en",
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_kIOv8XSayB3mVzdmGH6r6nOuncclc_QxWr7TYTXM4dFrs=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "chris_williamson",
+      "channelId": "UCIaH-gZIVC432YRjNVvnyCA",
+      "handle": "@ChrisWillx",
+      "name": "Modern Wisdom",
+      "subtitle": "Life lessons from the greatest thinkers on the planet",
+      "language": "en",
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_mmN30Y4ap7dtPfLw8Algolz_LGtHHpTJxa-qAw-MCQpdo=s900-c-k-c0x00ffffff-no-rj"
     }
   ]
 }
