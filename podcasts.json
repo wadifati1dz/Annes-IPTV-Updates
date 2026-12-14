@@ -1,5 +1,5 @@
 ﻿{
-    "version":  6,
+    "version":  7,
     "channels":  [
                      {
                          "id":  "pod_0",
@@ -619,6 +619,276 @@
                          "language":  "ar",
                          "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/59/21/f7/5921f7e6-364f-3f20-21cb-6b42662b2000/mza_17624075021209118880.jpg/600x600bb.jpg",
                          "episodeCount":  14
+                     },
+                     {
+                         "id":  "pod_fr_100",
+                         "feedUrl":  "https://feeds.audiomeans.fr/feed/ef638b10-8fc8-448a-a5d2-ad8bdae0585c.xml",
+                         "name":  "Entrez sans Frapper : Le podcast Culture",
+                         "subtitle":  "Culture \u0026 Société • Débats",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d1/1b/09/d11b0987-28b3-1d73-15d8-30cee7490dc0/mza_13430157175355470558.jpg/600x600bb.jpg",
+                         "episodeCount":  60
+                     },
+                     {
+                         "id":  "pod_fr_101",
+                         "feedUrl":  "https://www.rc.fr/feed/podcast/?show=culture",
+                         "name":  "Podcast Culture de Radio Courtoisie",
+                         "subtitle":  "Culture \u0026 Société • Débats",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f5/5d/39/f55d39a9-b092-b0cb-21b7-245ac2dcbd49/mza_17162944417989655930.jpg/600x600bb.jpg",
+                         "episodeCount":  50
+                     },
+                     {
+                         "id":  "pod_fr_102",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/6a082ba43fd6979bfcb97f45",
+                         "name":  "Podcast Culture Générale",
+                         "subtitle":  "Culture \u0026 Société • Débats",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ed/3f/bd/ed3fbdae-c6ed-7b62-1830-0803e78f0831/mza_628129914015250270.jpeg/600x600bb.jpg",
+                         "episodeCount":  5
+                     },
+                     {
+                         "id":  "pod_fr_103",
+                         "feedUrl":  "https://societe-et-consommation-les-podcasts-de-l-obsoco.lepodcast.fr/rss?",
+                         "name":  "Société et consommation, les podcasts de l\u0027ObSoCo",
+                         "subtitle":  "Culture \u0026 Société • Débats",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/42/6e/be426ea9-8e93-d6cc-61c8-ec3d7a4c7091/mza_10436478307049907649.jpg/600x600bb.jpg",
+                         "episodeCount":  46
+                     },
+                     {
+                         "id":  "pod_fr_104",
+                         "feedUrl":  "https://www.rc.fr/feed/podcast/?show=societe",
+                         "name":  "Podcast Société de Radio Courtoisie",
+                         "subtitle":  "Culture \u0026 Société • Débats",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cd/48/cc/cd48ccf9-449f-984d-19bb-ed54403654a2/mza_12095697401383100357.jpg/600x600bb.jpg",
+                         "episodeCount":  50
+                     },
+                     {
+                         "id":  "pod_fr_105",
+                         "feedUrl":  "https://feed.ausha.co/oL3eEhZdg2NV",
+                         "name":  "Demain N\u0027attend Pas⏐Récits engagés et inspirants sur la société et l’écologie : construisons le futur ensemble",
+                         "subtitle":  "Culture \u0026 Société • Débats",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5e/32/4a/5e324a88-f39e-a50f-bde3-182121fcd4d4/mza_15837630990897942097.jpeg/600x600bb.jpg",
+                         "episodeCount":  176
+                     },
+                     {
+                         "id":  "pod_fr_106",
+                         "feedUrl":  "https://feed.ausha.co/RWlg1FR8DLJO",
+                         "name":  "Biz\u0027Care podcast - SEO, Freelance, Business, Entrepreneuriat",
+                         "subtitle":  "Business \u0026 Tech • Entrepreneuriat",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/88/56/28/88562869-32c9-c5de-0d71-aa078a055d2c/mza_6959517429357348774.jpeg/600x600bb.jpg",
+                         "episodeCount":  93
+                     },
+                     {
+                         "id":  "pod_fr_107",
+                         "feedUrl":  "https://anchor.fm/s/ec5b7ba0/podcast/rss",
+                         "name":  "Lead\u0027Corn - Le Podcast : entrepreneuriat sans bullshit !",
+                         "subtitle":  "Business \u0026 Tech • Entrepreneuriat",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/31/95/6831952c-bdbe-e4a4-50cb-77024f0232bf/mza_4984914110844655454.jpg/600x600bb.jpg",
+                         "episodeCount":  164
+                     },
+                     {
+                         "id":  "pod_fr_108",
+                         "feedUrl":  "https://feed.ausha.co/yOAMVGcxLxaA",
+                         "name":  "Authentik - Marketing, Business, Entrepreneuriat",
+                         "subtitle":  "Business \u0026 Tech • Entrepreneuriat",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1d/5e/d6/1d5ed6f9-9a1d-f9f2-f067-bd7ca7507407/mza_7948233681356642568.jpeg/600x600bb.jpg",
+                         "episodeCount":  5
+                     },
+                     {
+                         "id":  "pod_fr_109",
+                         "feedUrl":  "https://feeds.soundcloud.com/users/soundcloud:users:759479053/sounds.rss",
+                         "name":  "UMento - Indépendants - Freelancing - Entrepreneuriat",
+                         "subtitle":  "Business \u0026 Tech • Entrepreneuriat",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/df/1a/ec/df1aec0b-c2d1-ce8d-fe29-821863d32773/mza_7626310961704491147.jpg/600x600bb.jpg",
+                         "episodeCount":  4
+                     },
+                     {
+                         "id":  "pod_fr_110",
+                         "feedUrl":  "https://feeds.podcastics.com/podcastics/podcasts/rss/8953_7260b173703b39b3abd5522820048429.rss",
+                         "name":  "Rez\u0027Up | La plateforme de l\u0027entrepreneuriat local",
+                         "subtitle":  "Business \u0026 Tech • Entrepreneuriat",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/21/44/58/2144585e-85a8-c1c1-ce17-6c46e09d4038/mza_2552302367741548174.png/600x600bb.jpg",
+                         "episodeCount":  7
+                     },
+                     {
+                         "id":  "pod_fr_111",
+                         "feedUrl":  "https://feed.ausha.co/q90MwspmXEJa",
+                         "name":  "CréatricesPower | entrepreneuriat créatif, mindset, business créatif, stratégies digitales, marketing et ventes, motivati",
+                         "subtitle":  "Business \u0026 Tech • Entrepreneuriat",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/dc/47/c2dc4787-f1e5-d51e-6d72-b4c50c4b8c04/mza_17077808716299474161.jpeg/600x600bb.jpg",
+                         "episodeCount":  41
+                     },
+                     {
+                         "id":  "pod_fr_112",
+                         "feedUrl":  "https://anchor.fm/s/10a7f4a1c/podcast/rss",
+                         "name":  "Capsule Entrepreneuriat - Interview inspirantes de business corses",
+                         "subtitle":  "Business \u0026 Tech • Entrepreneuriat",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b6/17/99/b617993b-0a23-8018-f5e5-77b4a87c749c/mza_17755446919021594928.jpeg/600x600bb.jpg",
+                         "episodeCount":  77
+                     },
+                     {
+                         "id":  "pod_fr_113",
+                         "feedUrl":  "https://feed.ausha.co/0q1zrt2ROeG4",
+                         "name":  "Chroniques Business - Stratégies et coulisses de l\u0027entrepreneuriat",
+                         "subtitle":  "Business \u0026 Tech • Entrepreneuriat",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8d/a5/b2/8da5b266-e08a-fd05-c706-8c58028c4a67/mza_1436570173759485160.jpeg/600x600bb.jpg",
+                         "episodeCount":  79
+                     },
+                     {
+                         "id":  "pod_fr_114",
+                         "feedUrl":  "https://anchor.fm/s/114618c98/podcast/rss",
+                         "name":  "PIA Intelligence Artificielle \u0026 Innovation - Actu Tech Cybersécurité",
+                         "subtitle":  "Business \u0026 Tech • Innovation",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/d1/92/5cd1922a-e843-2e9e-7a88-b909cec82fc3/mza_16463329031503462581.jpg/600x600bb.jpg",
+                         "episodeCount":  34
+                     },
+                     {
+                         "id":  "pod_fr_115",
+                         "feedUrl":  "https://anchor.fm/s/11293c87c/podcast/rss",
+                         "name":  "Intelligence Artificielle Générale",
+                         "subtitle":  "Business \u0026 Tech • Innovation",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/60/70/dd/6070ddde-28bd-d886-3385-6fe8af5a8805/mza_16169680946415256749.jpg/600x600bb.jpg",
+                         "episodeCount":  141
+                     },
+                     {
+                         "id":  "pod_fr_116",
+                         "feedUrl":  "https://api.substack.com/feed/podcast/5124494.rss",
+                         "name":  "Le Brief IA des experts-comptables",
+                         "subtitle":  "Business \u0026 Tech • Innovation",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/06/d0/ed06d097-31ac-bc37-ecbc-4bf5d9a77b04/mza_5377125081099369491.jpeg/600x600bb.jpg",
+                         "episodeCount":  5
+                     },
+                     {
+                         "id":  "pod_fr_117",
+                         "feedUrl":  "https://anchor.fm/s/51f1f954/podcast/rss",
+                         "name":  "Green Week - L\u0027Intelligence Artificielle au service du Développement Durable (smart cities)",
+                         "subtitle":  "Business \u0026 Tech • Innovation",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/f2/cf/32/f2cf3291-53c4-0d3e-2746-71ecdd4fae41/mza_16431561294387174242.jpg/600x600bb.jpg",
+                         "episodeCount":  1
+                     },
+                     {
+                         "id":  "pod_fr_118",
+                         "feedUrl":  "https://audioboom.com/channels/4993308.rss",
+                         "name":  "Marathonbet Podcast - Football\u0027s Deadly Sins",
+                         "subtitle":  "Sport • Football \u0026 Performance",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/fc/01/9a/fc019a3b-9645-52b9-e14b-2ee87a403df7/mza_7831515260991702278.jpg/600x600bb.jpg",
+                         "episodeCount":  16
+                     },
+                     {
+                         "id":  "pod_fr_119",
+                         "feedUrl":  "https://anchor.fm/s/3170700c/podcast/rss",
+                         "name":  "F.A.S.T. Podcast (Football and Sports talk)",
+                         "subtitle":  "Sport • Football \u0026 Performance",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5f/88/96/5f8896e9-9be5-529a-af14-cc807367568a/mza_1382744875394257421.png/600x600bb.jpg",
+                         "episodeCount":  11
+                     },
+                     {
+                         "id":  "pod_fr_120",
+                         "feedUrl":  "https://static.yesnetwork.com/legacy/feed/podcast/c7146188.xml",
+                         "name":  "Podcast: Football NYC",
+                         "subtitle":  "Sport • Football \u0026 Performance",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts4/v4/3d/a6/b6/3da6b679-f944-9672-f829-3f209edf6c9a/mza_4958304099647546162.jpg/600x600bb.jpg",
+                         "episodeCount":  30
+                     },
+                     {
+                         "id":  "pod_fr_121",
+                         "feedUrl":  "https://feed.podbean.com/ninesixfourtwo/feed.xml",
+                         "name":  "The NineSixFourTwo Podcast – Football, Cricket \u0026 Kiwi Sports Banter",
+                         "subtitle":  "Sport • Football \u0026 Performance",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/89/ec/3a/89ec3a68-6228-321d-843f-b86bf5ded946/mza_11574684926280683035.jpg/600x600bb.jpg",
+                         "episodeCount":  143
+                     },
+                     {
+                         "id":  "pod_fr_122",
+                         "feedUrl":  "https://feeds.soundcloud.com/users/soundcloud:users:630218403/sounds.rss",
+                         "name":  "Podcast football belge",
+                         "subtitle":  "Sport • Football \u0026 Performance",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/92/2a/20/922a2054-63f7-5b14-06aa-95c3a2b13e19/mza_12065298969679235875.jpg/600x600bb.jpg",
+                         "episodeCount":  2
+                     },
+                     {
+                         "id":  "pod_fr_123",
+                         "feedUrl":  "https://rss.pdrl.fm/8d7cde/feeds.simplecast.com/BJf5DYgc",
+                         "name":  "KC Sports Network: Kansas City Chiefs Podcasts",
+                         "subtitle":  "Sport • Football \u0026 Performance",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/db/ad/acdbad7a-bede-9c0d-754d-ba6d74349d46/mza_12452696401279253600.jpg/600x600bb.jpg",
+                         "episodeCount":  2674
+                     },
+                     {
+                         "id":  "pod_fr_124",
+                         "feedUrl":  "https://cdn.1minhistoire.fr/S001/feed.xml",
+                         "name":  "1 Minute pour apprendre l’Histoire - France",
+                         "subtitle":  "Histoire \u0026 Récits • Documentaires",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/76/ad/7b76ad9b-7a45-4f2e-49e5-a83430b9cb82/mza_9974726283047584795.png/600x600bb.jpg",
+                         "episodeCount":  60
+                     },
+                     {
+                         "id":  "pod_fr_125",
+                         "feedUrl":  "https://api.octopus.saooti.com/rss/emission/14558.rss",
+                         "name":  "Notre Histoire de France",
+                         "subtitle":  "Histoire \u0026 Récits • Documentaires",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e6/17/a8e617bb-7e0b-e315-3c14-c3f4ae83b6de/mza_5425951859392073877.jpg/600x600bb.jpg",
+                         "episodeCount":  26
+                     },
+                     {
+                         "id":  "pod_fr_126",
+                         "feedUrl":  "https://podcast.college-de-france.fr/xml2/cdf8-22.xml",
+                         "name":  "Histoire contemporaine du monde arabe - Henry Laurens",
+                         "subtitle":  "Histoire \u0026 Récits • Documentaires",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/a0/6e/5c/a06e5c76-918e-65d8-256d-120678c82a05/mza_18322938487364090686.jpg/600x600bb.jpg",
+                         "episodeCount":  177
+                     },
+                     {
+                         "id":  "pod_fr_127",
+                         "feedUrl":  "https://www.radiocampusparis.org/emission/A87-a-loreille-du-monde/feed",
+                         "name":  "À l\u0027oreille du monde - Géopolitique et actualité internationale",
+                         "subtitle":  "Actu \u0026 Débats • Géopolitique",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6f/6d/b2/6f6db204-6c17-e49f-e17b-7e955629fa53/mza_14312440544968137195.png/600x600bb.jpg",
+                         "episodeCount":  13
+                     },
+                     {
+                         "id":  "pod_fr_128",
+                         "feedUrl":  "https://feeds.acast.com/public/shows/647713798332f1001103a0d8",
+                         "name":  "Playlist News : les meilleurs podcasts d\u0027actualité",
+                         "subtitle":  "Actu \u0026 Débats • Géopolitique",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/6d/83/226d83df-8399-a797-5bad-a012c4a009e1/mza_3871887571883716362.jpg/600x600bb.jpg",
+                         "episodeCount":  265
+                     },
+                     {
+                         "id":  "pod_fr_129",
+                         "feedUrl":  "https://feed.ausha.co/ErJKeIRjLZ2w",
+                         "name":  "Open Box TV",
+                         "subtitle":  "Actu \u0026 Débats • Géopolitique",
+                         "language":  "fr",
+                         "logo":  "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/43/5e/14/435e1429-d138-a02f-8e77-ca4185921ab5/mza_11100892083438067218.jpeg/600x600bb.jpg",
+                         "episodeCount":  232
                      }
                  ]
 }
