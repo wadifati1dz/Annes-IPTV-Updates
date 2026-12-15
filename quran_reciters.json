@@ -5,7 +5,7 @@
   {"id": "ajm", "nameAr": "أحمد العجمي", "nameLat": "Ahmed Al-Ajmy", "riwaya": "حفص • مرتل", "baseUrl": "https://server10.mp3quran.net/ajm/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/ajm.jpg"},
   {"id": "shatri", "nameAr": "أبو بكر الشاطري", "nameLat": "Abu Bakr Al-Shatri", "riwaya": "حفص • مرتل", "baseUrl": "https://server11.mp3quran.net/shatri/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/shatri.jpg"},
   {"id": "abkr", "nameAr": "إدريس أبكر", "nameLat": "Idris Abkar", "riwaya": "حفص • مرتل", "baseUrl": "https://server6.mp3quran.net/abkr/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/abkr.jpg"},
-  {"id": "balilah", "nameAr": "بندر بليلة", "nameLat": "Bandar Baleela", "riwaya": "حفص • الحرم المكي", "baseUrl": "https://server6.mp3quran.net/balilah/", "photoUrl": ""},
+  {"id": "balilah", "nameAr": "بندر بليلة", "nameLat": "Bandar Baleela", "riwaya": "حفص • الحرم المكي", "baseUrl": "https://server6.mp3quran.net/balilah/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/balilah.jpg"},
   {"id": "jleel", "nameAr": "خالد الجليل", "nameLat": "Khalid Al-Jaleel", "riwaya": "حفص • مرتل", "baseUrl": "https://server10.mp3quran.net/jleel/", "photoUrl": ""},
   {"id": "ghamdi", "nameAr": "سعد الغامدي", "nameLat": "Saad Al-Ghamdi", "riwaya": "حفص • مرتل", "baseUrl": "https://server7.mp3quran.net/s_gmd/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/ghamdi.jpg"},
   {"id": "shur", "nameAr": "سعود الشريم", "nameLat": "Saud Al-Shuraim", "riwaya": "حفص • الحرم المكي", "baseUrl": "https://server7.mp3quran.net/shur/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/shur.jpg"},
@@ -22,7 +22,7 @@
   {"id": "minsh", "nameAr": "محمد صديق المنشاوي", "nameLat": "Al-Minshawi", "riwaya": "حفص • مرتل", "baseUrl": "https://server10.mp3quran.net/minsh/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/minsh.jpg"},
   {"id": "husr", "nameAr": "محمود خليل الحصري", "nameLat": "Al-Husary", "riwaya": "حفص • مرتل", "baseUrl": "https://server13.mp3quran.net/husr/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/husr.jpg"},
   {"id": "afs", "nameAr": "مشاري راشد العفاسي", "nameLat": "Mishary Alafasy", "riwaya": "حفص • مرتل", "baseUrl": "https://server8.mp3quran.net/afs/", "photoUrl": "https://static.qurancdn.com/images/reciters/6/mishary-rashid-alafasy-profile.jpeg"},
-  {"id": "mustafa", "nameAr": "مصطفى إسماعيل", "nameLat": "Mustafa Ismail", "riwaya": "حفص • مصر", "baseUrl": "https://server8.mp3quran.net/mustafa/", "photoUrl": ""},
+  {"id": "mustafa", "nameAr": "مصطفى إسماعيل", "nameLat": "Mustafa Ismail", "riwaya": "حفص • مصر", "baseUrl": "https://server8.mp3quran.net/mustafa/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/mustafa.jpg"},
   {"id": "qtm", "nameAr": "ناصر القطامي", "nameLat": "Nasser Al-Qatami", "riwaya": "حفص • مرتل", "baseUrl": "https://server6.mp3quran.net/qtm/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/qtm.jpg"},
   {"id": "yasser", "nameAr": "ياسر الدوسري", "nameLat": "Yasser Al-Dosari", "riwaya": "حفص • مرتل", "baseUrl": "https://server11.mp3quran.net/yasser/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/yasser.jpg"}
 ]
