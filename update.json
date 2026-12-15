@@ -1,22 +1,22 @@
 ﻿{
-    "versionCode":  108,
-    "versionName":  "2.5.9",
-    "apkUrl":  "https://github.com/wadifati1dz/Annes-IPTV-Updates/raw/main/annes-iptv-2.5.9.apk",
-    "latestApkUrl":  "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
-    "downloaderCode":  "2478729",
-    "sha256":  "58124ca82999856917277a015a79109e6dc55dd2f0c04603ee50b954e257dcd5",
-    "mandatory":  false,
-    "announcement":  {
-                         "id":  "notice-v256-20261214",
-                         "enabled":  false,
-                         "text":  "",
-                         "type":  "info"
-                     },
-    "notes":  {
-                  "ar":  "تحديث Annes IPTV V2 (الإصدار 2.5.6):\n📌 كود Downloader للتحميل المباشر: 2478729 (أو 3578493)\n• زخرفة الزليج الجزائري الأصيلة (60fps) في الشاشة الرئيسية والتلفاز وبطاقات الإعدادات والمباريات والإحصائيات والراديو.\n• إضافة خلفية مدينة تيارت (17 خلفية لمدن الجزائر) + شاشة التوقف الاختيارية (Écran de veille) بساعة ذهبية ثابتة.\n• تحكم كامل في حجم قائمة القنوات وحجم الشريط السفلي (للبث المباشر والراديو — مثالي لشاشات السيارات وضعفاء البصر).\n• تحكم كامل في بطاقة مواقيت الصلاة (إظهار/إخفاء، تكبير/تصغير، تعطيل التنبيهات).\n• تطوير مشغل الراديو: معادل صوت احترافي من 5 نطاقات، أيقونة الميكروفون الذهبي، تثبيت شريط التحكم على التلفاز، وترجمة كاملة للـ 5 لغات.\n• تحسين قسم المباريات (الضغط المطوّل لتنبيه البطولة، تنبيهات التلفاز، ترجمة تشكيلة الملعب، وشعار التطبيق في الإشعارات) + رابط التلغرام في الإعدادات.",
-                  "fr":  "Mise à jour Annes IPTV V2 (v2.5.6) :\n📌 Code Downloader : 2478729 (ou 3578493)\n• Zellige algérien authentique (60fps) sur l\u0027Accueil, TV, Paramètres, Matchs, Statistiques et Radio.\n• Ajout du fond d\u0027écran de Tiaret (17 villes d\u0027Algérie) + Écran de veille optionnel avec horloge dorée fixe.\n• Contrôle indépendant de la taille de la liste des chaînes et de la barre du lecteur (Live TV \u0026 Radio — idéal voiture \u0026 malvoyants).\n• Contrôle complet de la carte Prière (afficher/masquer, taille 80%–130%, alertes).\n• Radio Pro : Égaliseur 5 bandes animé, micro doré, barre de contrôle fixe sur TV et traduction 5 langues.\n• Matchs \u0026 Notifications : appui long sur les ligues, alertes sur TV, composition traduite et lien Telegram dans Paramètres."
-              },
-    "apkSize":  44826779,
-    "releaseDate":  "2026-12-14",
-    "releaseNotes":  "تحسين وضوح النصوص وشفافية زخرفة الزليج الجزائري خلف البطاقات في البودكاست والقرآن والراديو + ضبط بطاقة القرآن الكريم على التلفاز"
+    "versionCode": 109,
+    "versionName": "2.6.0",
+    "apkUrl": "https://github.com/wadifati1dz/Annes-IPTV-Updates/raw/main/annes-iptv-2.6.0.apk",
+    "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
+    "downloaderCode": "2478729",
+    "sha256": "3c4a5d8c80d6b276ba167035784a611d3beecffef64ead4037f4ecb1cdb4e222",
+    "mandatory": false,
+    "announcement": {
+        "id": "notice-v260-20261215",
+        "enabled": false,
+        "text": "",
+        "type": "info"
+    },
+    "notes": {
+        "ar": "تحديث Annes IPTV (الإصدار 2.6.0):\n📌 كود Downloader للتحميل المباشر: 2478729 (أو 3578493)\n• قسم مستقل وفاخر للقرآن الكريم مع غلاف المصحف الشريف، اختيار القارئ والسورة بالبحث الصوتي، ومشغل متطور (السرعة، التكرار، التقديم والتأخير).\n• ميزة التبديل التلقائي الذكي للسيرفرات وحفظ آخر سيرفر شغال لكل قناة لفتح فوري دون انتظار.\n• إصلاح توقف التنقل بالريموت بين القنوات + تحسين شاشة التوقف بإضافة التاريخ الهجري، الصلاة القادمة، الرطوبة، وسرعة الرياح.\n• تطوير وضع الأجهزة الضعيفة وشاشات السيارات + تحديث أيقونة التطبيق + تحسين تصميم الإعدادات وصفحة البودكاست وإشعارات التحديث باللغات الخمس.",
+        "fr": "Mise à jour Annes IPTV (v2.6.0) :\n📌 Code Downloader : 2478729 (ou 3578493)\n• Nouvelle section dédiée au Saint Coran avec couverture du Mushaf, recherche vocale des récitateurs/sourates et lecteur pro (vitesse, répétition, ±10s).\n• Mémoire intelligente des serveurs (Smart Sticky Failover) : mémorise automatiquement le dernier serveur fonctionnel de chaque chaîne.\n• Correction du zapping TV + Écran de veille enrichi (date hégirienne, prochaine prière, humidité et vitesse du vent).\n• Mode appareils modestes / autoradios optimisé + nouvelle icône d'application + design repensé des Paramètres, Podcasts et bannière de mise à jour multilingue."
+    },
+    "apkSize": 46376744,
+    "releaseDate": "2026-12-15",
+    "releaseNotes": "قسم القرآن الكريم المستقل بغلاف المصحف + حفظ السيرفر الشغال تلقائياً + تطوير شاشة التوقف ووضع الأجهزة الضعيفة وتصميم البودكاست والإعدادات"
 }
