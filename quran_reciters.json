@@ -1,5 +1,5 @@
 [
-  {"id": "yassin", "nameAr": "الشيخ ياسين الجزائري", "nameLat": "Yassin Al-Jazaery", "riwaya": "ورش • الجزائر 🇩🇿", "baseUrl": "https://server11.mp3quran.net/yassin/", "photoUrl": ""},
+  {"id": "yassin", "nameAr": "الشيخ ياسين الجزائري", "nameLat": "Yassin Al-Jazaery", "riwaya": "ورش • الجزائر 🇩🇿", "baseUrl": "https://server11.mp3quran.net/yassin/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/yassin.jpg"},
   {"id": "koshi", "nameAr": "الشيخ العيون الكوشي", "nameLat": "Al-Oyoun Al-Koshi", "riwaya": "ورش • المغرب 🇲🇦", "baseUrl": "https://server11.mp3quran.net/koshi/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/koshi.jpg"},
   {"id": "qazabri", "nameAr": "عمر القزابري", "nameLat": "Omar Al-Qazabri", "riwaya": "ورش • المغرب 🇲🇦", "baseUrl": "https://server9.mp3quran.net/omar_warsh/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/qazabri.jpg"},
   {"id": "ajm", "nameAr": "أحمد العجمي", "nameLat": "Ahmed Al-Ajmy", "riwaya": "حفص • مرتل", "baseUrl": "https://server10.mp3quran.net/ajm/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/ajm.jpg"},
@@ -13,6 +13,6 @@
   {"id": "minsh", "nameAr": "محمد صديق المنشاوي", "nameLat": "Al-Minshawi", "riwaya": "حفص • مرتل", "baseUrl": "https://server10.mp3quran.net/minsh/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/minsh.jpg"},
   {"id": "husr", "nameAr": "محمود خليل الحصري", "nameLat": "Al-Husary", "riwaya": "حفص • مرتل", "baseUrl": "https://server13.mp3quran.net/husr/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/husr.jpg"},
   {"id": "afs", "nameAr": "مشاري راشد العفاسي", "nameLat": "Mishary Alafasy", "riwaya": "حفص • مرتل", "baseUrl": "https://server8.mp3quran.net/afs/", "photoUrl": "https://static.qurancdn.com/images/reciters/6/mishary-rashid-alafasy-profile.jpeg"},
-  {"id": "qtm", "nameAr": "ناصر القطامي", "nameLat": "Nasser Al-Qatami", "riwaya": "حفص • مرتل", "baseUrl": "https://server6.mp3quran.net/qtm/", "photoUrl": ""},
+  {"id": "qtm", "nameAr": "ناصر القطامي", "nameLat": "Nasser Al-Qatami", "riwaya": "حفص • مرتل", "baseUrl": "https://server6.mp3quran.net/qtm/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/qtm.jpg"},
   {"id": "yasser", "nameAr": "ياسر الدوسري", "nameLat": "Yasser Al-Dosari", "riwaya": "حفص • مرتل", "baseUrl": "https://server11.mp3quran.net/yasser/", "photoUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/reciters/yasser.jpg"}
 ]
