@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  107,
-    "versionName":  "2.5.8",
-    "apkUrl":  "https://github.com/wadifati1dz/Annes-IPTV-Updates/raw/main/annes-iptv-2.5.8.apk",
+    "versionCode":  108,
+    "versionName":  "2.5.9",
+    "apkUrl":  "https://github.com/wadifati1dz/Annes-IPTV-Updates/raw/main/annes-iptv-2.5.9.apk",
     "latestApkUrl":  "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
     "downloaderCode":  "2478729",
-    "sha256":  "1fa321ae1f690a4bbb5455e49cb57b5610d07e20cd61d0565c3c3cf1909e289c",
+    "sha256":  "58124ca82999856917277a015a79109e6dc55dd2f0c04603ee50b954e257dcd5",
     "mandatory":  false,
     "announcement":  {
                          "id":  "notice-v256-20261214",
@@ -18,5 +18,5 @@
               },
     "apkSize":  44826779,
     "releaseDate":  "2026-12-14",
-    "releaseNotes":  "قسم القرآن الكريم والمصحف المقروء المتزامن + البحث الصوتي + تنبيهات الأهداف المباشرة + الزليج الجزائري الأصيل + تحسينات بطاقات التلفاز والسيارة وشعارات القنوات والفرق"
+    "releaseNotes":  "تحسين وضوح النصوص وشفافية زخرفة الزليج الجزائري خلف البطاقات في البودكاست والقرآن والراديو + ضبط بطاقة القرآن الكريم على التلفاز"
 }
