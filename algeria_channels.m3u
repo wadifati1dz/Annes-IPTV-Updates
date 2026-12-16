@@ -4719,7 +4719,7 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
 https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8;;http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sudantv
 
 #EXTINF:-1 tvg-id="BlueNileTV.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Blue Nile TV - قناة النيل الأزرق
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=blue_nile;;https://www.youtube.com/@BlueNileTV/live
+https://www.youtube.com/@BlueNileTV/live;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=blue_nile
 
 #EXTINF:-1 tvg-id="Sudania24.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Sudania 24 - قناة سودانية 24
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sudania24;;https://www.youtube.com/@Sudania24TV/live
