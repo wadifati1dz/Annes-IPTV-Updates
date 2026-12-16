@@ -1,22 +1,22 @@
 ﻿{
-    "versionCode": 109,
-    "versionName": "2.6.0",
-    "apkUrl": "https://github.com/wadifati1dz/Annes-IPTV-Updates/raw/main/annes-iptv-2.6.0.apk",
+    "versionCode": 110,
+    "versionName": "2.6.1",
+    "apkUrl": "https://github.com/wadifati1dz/Annes-IPTV-Updates/raw/main/annes-iptv-2.6.1.apk",
     "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
     "downloaderCode": "2478729",
-    "sha256": "3c4a5d8c80d6b276ba167035784a611d3beecffef64ead4037f4ecb1cdb4e222",
+    "sha256": "4de6afae6470ccfbf1d2a896461bfbc557bee4e1081871a354899450e5e8827c",
     "mandatory": false,
     "announcement": {
-        "id": "notice-v260-20261215",
+        "id": "notice-v261-20261216",
         "enabled": false,
         "text": "",
         "type": "info"
     },
     "notes": {
-        "ar": "تحديث Annes IPTV (الإصدار 2.6.0):\n📌 كود Downloader للتحميل المباشر: 2478729 (أو 3578493)\n• قسم مستقل وفاخر للقرآن الكريم مع غلاف المصحف الشريف، اختيار القارئ والسورة بالبحث الصوتي، ومشغل متطور (السرعة، التكرار، التقديم والتأخير).\n• ميزة التبديل التلقائي الذكي للسيرفرات وحفظ آخر سيرفر شغال لكل قناة لفتح فوري دون انتظار.\n• إصلاح توقف التنقل بالريموت بين القنوات + تحسين شاشة التوقف بإضافة التاريخ الهجري، الصلاة القادمة، الرطوبة، وسرعة الرياح.\n• تطوير وضع الأجهزة الضعيفة وشاشات السيارات + تحديث أيقونة التطبيق + تحسين تصميم الإعدادات وصفحة البودكاست وإشعارات التحديث باللغات الخمس.",
-        "fr": "Mise à jour Annes IPTV (v2.6.0) :\n📌 Code Downloader : 2478729 (ou 3578493)\n• Nouvelle section dédiée au Saint Coran avec couverture du Mushaf, recherche vocale des récitateurs/sourates et lecteur pro (vitesse, répétition, ±10s).\n• Mémoire intelligente des serveurs (Smart Sticky Failover) : mémorise automatiquement le dernier serveur fonctionnel de chaque chaîne.\n• Correction du zapping TV + Écran de veille enrichi (date hégirienne, prochaine prière, humidité et vitesse du vent).\n• Mode appareils modestes / autoradios optimisé + nouvelle icône d'application + design repensé des Paramètres, Podcasts et bannière de mise à jour multilingue."
+        "ar": "تحديث Annes IPTV (الإصدار 2.6.1):\n📌 كود Downloader للتحميل المباشر: 2478729\n• مصحف التجويد الملون الفاخر بإطار المصحف المطبوع الأصيل وزخرفة التذهيب لعنوان السورة + الجزء والحزب والربع ورقم الصفحة.\n• اختيار الرواية والمصحف (تجويد ملون، ورش عن نافع 🇩🇿، عثماني حفص، تشكيل بسيط) + 3 خطوط قرآنية أصيلة (أميري، شهرزاد، النسخ).\n• مكتبة 30 قارئاً من أشهر قراء العالم الإسلامي بصورهم وأعلام دولهم (تحديث سحابي فوري) + تصميم شاشة عريضة احترافي للتلفاز والتابلت والسيارة.\n• تحسين شاشة التوقف (إصلاح نسبة الرطوبة 💧 وتصحيح التاريخ الهجري وتصغير البطاقة على الهاتف) + ضبط بطاقة الصلاة في الهاتف الأفقي.",
+        "fr": "Mise à jour Annes IPTV (v2.6.1) :\n📌 Code Downloader : 2478729\n• Mushaf Tajweed coloré avec cadre enluminé authentique, bandeau de sourate doré, Juz/Hizb/Page et défilement synchronisé.\n• Choix de la Riwaya (Tajweed Hafs, Warsh 🇩🇿, Uthmani, Simple) et 3 polices calligraphiques (Amiri, Scheherazade, Naskh).\n• 30 grands récitateurs avec portraits et drapeaux (synchronisation cloud) + vue partagée dédiée TV, Tablette et Autoradio.\n• Écran de veille amélioré (humidité réelle 💧, date hégirienne corrigée, carte compacte sur téléphone) + carte Prière ajustée en paysage."
     },
-    "apkSize": 46376744,
-    "releaseDate": "2026-12-15",
-    "releaseNotes": "قسم القرآن الكريم المستقل بغلاف المصحف + حفظ السيرفر الشغال تلقائياً + تطوير شاشة التوقف ووضع الأجهزة الضعيفة وتصميم البودكاست والإعدادات"
+    "apkSize": 47133188,
+    "releaseDate": "2026-12-16",
+    "releaseNotes": "مصحف التجويد الملون بالإطار المزخرف الأصيل + رواية ورش وحفص + 30 قارئاً بالصور والأعلام + تصميم التلفاز العريض وإصلاح الرطوبة في شاشة التوقف"
 }
