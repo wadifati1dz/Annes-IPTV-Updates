@@ -5114,7 +5114,7 @@ https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
 # Bouquet: 41_yemen.m3u
 # ==============================================================================
 # ==============================================================================
-# باقة القنوات اليمنية (Yemen Bouquet - YE) (2 قناة مؤكدة ومجربة 100%)
+# باقة القنوات اليمنية (Yemen Bouquet - YE) (4 قنوات مؤكدة ومجربة 100%)
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="YemenShabab.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Yemen Shabab TV HD - قناة يمن شباب
@@ -5122,6 +5122,12 @@ https://yemenshabab.site:13334/app/live/ts:master.m3u8
 
 #EXTINF:-1 tvg-id="YemenTodayTV.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/8TzcJu5.png" group-title="YE",Yemen Today TV - قناة اليمن اليوم
 https://video.yementdy.tv/hls/yementoday.m3u8
+
+#EXTINF:-1 tvg-id="AlSahatTV.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/UVndAta.png" group-title="YE",Al-Sahat TV HD - قناة الساحات
+https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
+
+#EXTINF:-1 tvg-id="AlMasirahMubacher.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="YE",Al Masirah Mubasher - قناة المسيرة مباشر
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 
 # ==============================================================================
 # Bouquet: 42_spain.m3u
