@@ -1,20 +1,20 @@
 ﻿{
-    "versionCode": 111,
-    "versionName": "2.6.2",
-    "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.6.2.apk",
+    "versionCode": 112,
+    "versionName": "2.6.3",
+    "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.6.3.apk",
     "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
     "downloaderCode": "2478729",
-    "sha256": "5cb5e6f4a219dd210bc2899d3e590e6c43afe84467ecf2c4beee83f2649faaf6",
+    "sha256": "9033e73a33084d618cd8b07e50a2186635e19a1dd0b6e02373cf5abd05681c56",
     "mandatory": false,
     "announcement": {
-        "id": "notice-v262-20261216b",
+        "id": "notice-v263-20261216",
         "enabled": false,
         "text": "",
         "type": "info"
     },
     "notes": {
-        "ar": "تحديث 2.6.2: إصلاح عرض جدول المباريات تلقائياً في قسم مباريات اليوم وتوسيع تغطية البطولات، إضافة بطاقات البطولات لتصفية المباريات وعرض اسم القناة الناقلة داخل كل مباراة، وتكبير خط أحوال الطقس في شاشة التوقف.",
-        "fr": "Mise à jour 2.6.2 : Affichage direct du programme des matchs avec cartes de filtrage par compétition, affichage de la chaîne de diffusion sur chaque match, et agrandissement de la police météo sur l'écran de veille."
+        "ar": "تحديث 2.6.3: إصلاح عرض جدول المباريات تلقائياً في قسم مباريات اليوم وتوسيع تغطية البطولات، إضافة بطاقات البطولات الأفقية لتصفية المباريات، عرض شارة القناة الناقلة داخل كل مباراة مع فتحها مباشرة، وتكبير خط أحوال الطقس في شاشة التوقف.",
+        "fr": "Mise à jour 2.6.3 : Affichage direct du programme des matchs avec cartes de filtrage par compétition, affichage de la chaîne de diffusion sur chaque match, et agrandissement de la police météo sur l'écran de veille."
     },
     "apkSize": 46350784,
     "releaseDate": "2026-12-16",
