@@ -4712,23 +4712,26 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
 # Bouquet: 30_sudan.m3u
 # ==============================================================================
 # ==============================================================================
-# باقة قنوات السودان (Sudan Bouquet - SD) (7 قنوات شغالة 100%)
+# باقة قنوات السودان (Sudan Bouquet - SD) (8 قنوات مع سيرفرات بديلة رسمية)
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="SudanTV.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://i.imgur.com/XUPAYAA.png" group-title="SD",Sudan TV - تلفزيون السودان الرسمي
 https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8;;http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sudantv
 
 #EXTINF:-1 tvg-id="BlueNileTV.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Blue Nile TV - قناة النيل الأزرق
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=blue_nile
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=blue_nile;;https://www.youtube.com/@BlueNileTV/live
 
 #EXTINF:-1 tvg-id="Sudania24.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Sudania 24 - قناة سودانية 24
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sudania24
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sudania24;;https://www.youtube.com/@Sudania24TV/live
+
+#EXTINF:-1 tvg-id="AlbaladTV.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Albalad TV - قناة البلد السودانية
+https://www.youtube.com/@albaladtv8681/live
 
 #EXTINF:-1 tvg-id="DabangaTV.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://i.imgur.com/BH1N6TA.png" group-title="SD",Dabanga TV HD - تلفزيون دبنقا السوداني
 https://hls.dabangasudan.org/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="TaybaTV.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg" group-title="SD",Tayba TV - قناة طيبة السودانية
-http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
+http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8;;https://www.youtube.com/@TaybaSD/live
 
 #EXTINF:-1 tvg-id="AlzargaTV.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://i.imgur.com/aMxID9Q.png" group-title="SD",Alzarga TV HD - قناة الزرقاء
 https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
