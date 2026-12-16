@@ -1,22 +1,22 @@
 ﻿{
-    "versionCode": 110,
-    "versionName": "2.6.1",
-    "apkUrl": "https://github.com/wadifati1dz/Annes-IPTV-Updates/raw/main/annes-iptv-2.6.1.apk",
+    "versionCode": 111,
+    "versionName": "2.6.2",
+    "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.6.2.apk",
     "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
     "downloaderCode": "2478729",
-    "sha256": "4de6afae6470ccfbf1d2a896461bfbc557bee4e1081871a354899450e5e8827c",
+    "sha256": "3c4b7ff2ae76915a50f42100e38122e93b0d10f034b0221ef35c35a1226197dd",
     "mandatory": false,
     "announcement": {
-        "id": "notice-v261-20261216",
+        "id": "notice-v262-20261216",
         "enabled": false,
         "text": "",
         "type": "info"
     },
     "notes": {
-        "ar": "تحديث Annes IPTV (الإصدار 2.6.1):\n📌 كود Downloader للتحميل المباشر: 2478729\n• مصحف التجويد الملون الفاخر بإطار المصحف المطبوع الأصيل وزخرفة التذهيب لعنوان السورة + الجزء والحزب والربع ورقم الصفحة.\n• اختيار الرواية والمصحف (تجويد ملون، ورش عن نافع 🇩🇿، عثماني حفص، تشكيل بسيط) + 3 خطوط قرآنية أصيلة (أميري، شهرزاد، النسخ).\n• مكتبة 30 قارئاً من أشهر قراء العالم الإسلامي بصورهم وأعلام دولهم (تحديث سحابي فوري) + تصميم شاشة عريضة احترافي للتلفاز والتابلت والسيارة.\n• تحسين شاشة التوقف (إصلاح نسبة الرطوبة 💧 وتصحيح التاريخ الهجري وتصغير البطاقة على الهاتف) + ضبط بطاقة الصلاة في الهاتف الأفقي.",
-        "fr": "Mise à jour Annes IPTV (v2.6.1) :\n📌 Code Downloader : 2478729\n• Mushaf Tajweed coloré avec cadre enluminé authentique, bandeau de sourate doré, Juz/Hizb/Page et défilement synchronisé.\n• Choix de la Riwaya (Tajweed Hafs, Warsh 🇩🇿, Uthmani, Simple) et 3 polices calligraphiques (Amiri, Scheherazade, Naskh).\n• 30 grands récitateurs avec portraits et drapeaux (synchronisation cloud) + vue partagée dédiée TV, Tablette et Autoradio.\n• Écran de veille amélioré (humidité réelle 💧, date hégirienne corrigée, carte compacte sur téléphone) + carte Prière ajustée en paysage."
+        "ar": "تحديث 2.6.2: إصلاح عرض جدول المباريات تلقائياً عند فتح قسم مباريات اليوم وتوسيع تغطية البطولات (الكؤوس الأوروبية ودوري أبطال إفريقيا وآسيا)، وتكبير خط أحوال الطقس في شاشة التوقف لوضوح أفضل.",
+        "fr": "Mise à jour 2.6.2 : Affichage direct du programme des matchs dans la section Matchs du jour avec plus de compétitions (coupes européennes, CAF/AFC) et agrandissement de la police météo sur l'écran de veille."
     },
-    "apkSize": 47133188,
+    "apkSize": 46350784,
     "releaseDate": "2026-12-16",
-    "releaseNotes": "مصحف التجويد الملون بالإطار المزخرف الأصيل + رواية ورش وحفص + 30 قارئاً بالصور والأعلام + تصميم التلفاز العريض وإصلاح الرطوبة في شاشة التوقف"
+    "releaseNotes": "إصلاح عرض جدول المباريات تلقائياً وتوسيع تغطية البطولات + تكبير خط أحوال الطقس في شاشة التوقف"
 }
