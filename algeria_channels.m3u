@@ -5114,32 +5114,44 @@ https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
 # Bouquet: 41_yemen.m3u
 # ==============================================================================
 # ==============================================================================
-# باقة القنوات اليمنية (Yemen Bouquet - YE) (8 قنوات)
+# باقة القنوات اليمنية (Yemen Bouquet - YE) (12 قناة مع سيرفرات بديلة)
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="YemenShabab.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Yemen Shabab TV HD - قناة يمن شباب
-https://starmenajo.com/hls/yemenshabab/index.m3u8;;https://yemenshabab.site:13334/app/live/ts:master.m3u8
+https://yemenshabab.site:13334/app/live/ts:master.m3u8;;https://starmenajo.com/hls/yemenshabab/index.m3u8;;https://master.starmena-cloud.com/hls/yemenshabab.m3u8;;https://stream.starmenacdn.com:8082/hls/yemenshabab.m3u8
 
 #EXTINF:-1 tvg-id="YemenTodayTV.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/8TzcJu5.png" group-title="YE",Yemen Today TV - قناة اليمن اليوم
 https://video.yementdy.tv/hls/yementoday.m3u8
 
 #EXTINF:-1 tvg-id="AlMahriah.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Al-Mahriah TV - قناة المهرية
-https://starmenajo.com/hls/almahriah/index.m3u8
+https://starmenajo.com/hls/almahriah/index.m3u8;;http://82.212.74.99:8000/live/hls/8173.m3u8
 
-#EXTINF:-1 tvg-id="AdenTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Aden TV - قناة عدن
-https://master.starmena-cloud.com/hls/aden.m3u8
-
-#EXTINF:-1 tvg-id="YemenTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Yemen TV - القناة اليمنية
-https://ffs3.gulfsat.com/YEMENIA/video.m3u8
+#EXTINF:-1 tvg-id="AlGhadAlMushreq.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Al Ghad Al Mushreq - قناة الغد المشرق
+http://82.212.74.3:8000/live/7512.m3u8
 
 #EXTINF:-1 tvg-id="AlSahatTV.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/UVndAta.png" group-title="YE",Al-Sahat TV HD - قناة الساحات
 https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
 
 #EXTINF:-1 tvg-id="AlMasirah.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/V055t5e.png" group-title="YE",Al Masirah - قناة المسيرة
-https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8;;https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
+https://svs.itworkscdn.net/almasiralive/almasira.smil/playlist.m3u8;;https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlMasirahMubacher.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="YE",Al Masirah Mubasher - قناة المسيرة مباشر
-https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8;;https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
+https://svs.itworkscdn.net/almasiramubacherlive/almasira.smil/playlist.m3u8;;https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YemenTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Yemen TV - القناة اليمنية
+https://bozztv.com/36bay2/gin/giniko_yementv_900kb_36bay2/tracks-v1a1/mono.m3u8;;https://live.yementv.tv/memfs/c8fe49a3-b1ca-4d14-9d78-498e8bad4f76_fast_output_0.m3u8?session=a3Ukc9eUVXdFTN58aiYFdR;;https://ffs3.gulfsat.com/YEMENIA/video.m3u8
+
+#EXTINF:-1 tvg-id="AdenTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Aden TV - قناة عدن
+https://master.starmena-cloud.com/hls/aden.m3u8
+
+#EXTINF:-1 tvg-id="SuhailTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Suhail TV - قناة سهيل
+http://82.212.74.98:8000/live/hls/7726.m3u8;;http://62.210.141.179:8000/ibrahim/123456/390
+
+#EXTINF:-1 tvg-id="BelqeesTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Belqees TV - قناة بلقيس
+http://213.57.91.138:8000/play/a068
+
+#EXTINF:-1 tvg-id="AlerthAlnabawi.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Alerth Alnabawi - قناة الإرث النبوي
+http://82.212.74.2:8000/live/7307.m3u8
 
 # ==============================================================================
 # Bouquet: 42_spain.m3u
