@@ -34,10 +34,10 @@ dramalive://live_tv_beinsport7?server=0;;https://alwanlive.stream/?channel=bein7
 dramalive://live_tv_beinsport8?server=0;;https://alwanlive.stream/?channel=bein8;;dramalive://live_tv_beinsport8?server=1;;dramalive://live_tv_beinsport8?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS9.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 9 HD
-dramalive://live_tv_beinsport9?server=0;;https://alwanlive.stream/?channel=bein9;;dramalive://live_tv_beinsport9?server=1
+dramalive://live_tv_beinsport9?server=1;;https://alwanlive.stream/?channel=bein9;;dramalive://live_tv_beinsport9?server=2;;dramalive://live_tv_beinsport9?server=0
 
 #EXTINF:-1 tvg-id="beINSPORTSNBA.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS NBA HD - بي إن سبورتس NBA
-https://alwanlive.stream/?channel=bein_nba
+http://23.237.104.106:8080/USA_NBA/index.m3u8;;https://alwanlive.stream/?channel=bein_nba
 
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-country="QA" tvg-language="en" tvg-logo="bein_sports_xtra.png" group-title="beIN Sports",beIN SPORTS XTRA 1 HD
 https://bein-xtra-bein.amagi.tv/playlist.m3u8;;https://jmp2.uk/stvp-CABA8000043F

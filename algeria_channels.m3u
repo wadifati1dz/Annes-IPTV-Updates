@@ -38,10 +38,10 @@ dramalive://live_tv_beinsport7?server=0;;https://alwanlive.stream/?channel=bein7
 dramalive://live_tv_beinsport8?server=0;;https://alwanlive.stream/?channel=bein8;;dramalive://live_tv_beinsport8?server=1;;dramalive://live_tv_beinsport8?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS9.bein" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS 9 HD
-dramalive://live_tv_beinsport9?server=0;;https://alwanlive.stream/?channel=bein9;;dramalive://live_tv_beinsport9?server=1
+dramalive://live_tv_beinsport9?server=1;;https://alwanlive.stream/?channel=bein9;;dramalive://live_tv_beinsport9?server=2;;dramalive://live_tv_beinsport9?server=0
 
 #EXTINF:-1 tvg-id="beINSPORTSNBA.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS NBA HD - بي إن سبورتس NBA
-https://alwanlive.stream/?channel=bein_nba
+http://23.237.104.106:8080/USA_NBA/index.m3u8;;https://alwanlive.stream/?channel=bein_nba
 
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-country="QA" tvg-language="en" tvg-logo="bein_sports_xtra.png" group-title="beIN Sports",beIN SPORTS XTRA 1 HD
 https://bein-xtra-bein.amagi.tv/playlist.m3u8;;https://jmp2.uk/stvp-CABA8000043F
@@ -93,28 +93,28 @@ dramalive://live_tv_beinsporttr4?server=0;;dramalive://live_tv_beinsporttr4?serv
 # ------------------------------------------------------------------------------
 # 1. القنوات الوطنية العمومية (مؤسسة التلفزيون الجزائري EPTV)
 # ------------------------------------------------------------------------------
-#EXTINF:-1 tvg-id="ProgrammeNational.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/entv_algerie.jpg" group-title="DZ",الجزائرية الأولى - الأرضية (TV1)
+#EXTINF:-1 tvg-id="ProgrammeNational.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/entv_algerie.jpg" group-title="DZ",ENTV Programme National (TV1) - الجزائرية الأولى الأرضية (TV1)
 https://spe12.speedaidata.cfd/mirsp/sppmfnnhvllg/index.html;;dramalive://live_tv_aljeria1?server=0;;dramalive://live_tv_aljeria1?server=1;;dramalive://live_tv_aljeria1?server=2;;dramalive://live_tv_aljeria1?server=3;;dramalive://live_tv_aljeria1?server=4;;https://www.elahmad.ru/tv/algeria_live.php?id=algerie1;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=entv;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=entv
 
-#EXTINF:-1 tvg-id="CanalAlgerie.dz" tvg-country="DZ" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/canal_algerie.jpg" group-title="DZ",Canal Algérie - الجزائرية الثانية (TV2)
+#EXTINF:-1 tvg-id="CanalAlgerie.dz" tvg-country="DZ" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/canal_algerie.jpg" group-title="DZ",Canal Algérie (TV2) - الجزائرية الثانية (TV2)
 https://bac12.backendcloud.cyou/miranorm2/kbywtatkqoto/index.html;;dramalive://live_tv_AlgerrieCanal?server=0;;dramalive://live_tv_AlgerrieCanal?server=1;;dramalive://live_tv_AlgerrieCanal?server=2;;dramalive://live_tv_AlgerrieCanal?server=3;;dramalive://live_tv_AlgerrieCanal?server=4;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=canalalgerie;;http://185.9.2.18/chid_347/index.m3u8;;http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 
-#EXTINF:-1 tvg-id="Algerie3.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie3.jpg" group-title="DZ",الجزائرية الثالثة الإخبارية (TV3)
+#EXTINF:-1 tvg-id="Algerie3.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie3.jpg" group-title="DZ",Algérie 3 (TV3) - الجزائرية الثالثة الإخبارية (TV3)
 https://bac12.backendcloud.cyou/miranorm2/fhyyyxeoewzj/index.html;;dramalive://live_tv_aljeria3?server=0;;dramalive://live_tv_aljeria3?server=1;;dramalive://live_tv_aljeria3?server=2;;dramalive://live_tv_aljeria3?server=3;;dramalive://live_tv_aljeria3?server=4;;https://www.elahmad.ru/tv/algeria_live.php?id=algeria3;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=thalitha
 
-#EXTINF:-1 tvg-id="TamazightTV4.dz" tvg-country="DZ" tvg-language="ber" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie4.jpg" group-title="DZ",القناة الرابعة الأمازيغية (TV4)
+#EXTINF:-1 tvg-id="TamazightTV4.dz" tvg-country="DZ" tvg-language="ber" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie4.jpg" group-title="DZ",TV4 Tamazight (TV4) - القناة الرابعة الأمازيغية (TV4)
 https://bac12.backendcloud.cyou/miranorm2/gpounkundtha/index.html;;dramalive://live_tv_aljeria4?server=0;;dramalive://live_tv_aljeria4?server=1
 
-#EXTINF:-1 tvg-id="CoranTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie5.jpg" group-title="DZ",قناة القرآن الكريم الخامسة (TV5)
+#EXTINF:-1 tvg-id="CoranTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie5.jpg" group-title="DZ",TV5 Coran (TV5) - قناة القرآن الكريم الخامسة (TV5)
 https://bac12.backendcloud.cyou/miranorm2/kaxzetrnxypg/index.html;;dramalive://live_tv_aljeria5?server=0
 
-#EXTINF:-1 tvg-id="TV6Jeunesse.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="DZ",الجزائرية السادسة الشبابية (TV6)
+#EXTINF:-1 tvg-id="TV6Jeunesse.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="DZ",TV6 Jeunesse (TV6) - الجزائرية السادسة الشبابية (TV6)
 https://spe12.speedfastnet.cfd/mirsp/pqdzcirfctca/index.html;;dramalive://live_tv_aljeria6?server=0;;dramalive://live_tv_aljeria6?server=1
 
-#EXTINF:-1 tvg-id="TV7ElMaarifa.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie7.jpg" group-title="DZ",القناة السابعة المعرفة (TV7)
+#EXTINF:-1 tvg-id="TV7ElMaarifa.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie7.jpg" group-title="DZ",TV7 El Maarifa (TV7) - القناة السابعة المعرفة (TV7)
 https://bac12.backendcloud.cyou/miranorm2/zkawogsrwneu/index.html;;dramalive://live_tv_aljeria7?server=0
 
-#EXTINF:-1 tvg-id="TV8EdDhakira.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie8.jpg" group-title="DZ",القناة الثامنة الذاكرة (TV8)
+#EXTINF:-1 tvg-id="TV8EdDhakira.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie8.jpg" group-title="DZ",TV8 Ed-Dhakira (TV8) - القناة الثامنة الذاكرة (TV8)
 https://bac12.backendcloud.cyou/miranorm2/wdxjdsobkrnz/index.html;;dramalive://live_tv_aljeria8?server=0
 
 #EXTINF:-1 tvg-id="AL24News.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/al24news.jpg" group-title="DZ",AL24 News - الجزائر الدولية
@@ -142,7 +142,7 @@ https://bac12.backendcloud.cyou/miranorm2/rcuipqqheiml/index.html;;dramalive://l
 https://bac12.backendcloud.cyou/miranorm2/sezfdlftpdsw/index.html;;dramalive://live_tv_aljeriaalhayat?server=0;;dramalive://live_tv_aljeriaalhayat?server=1;;dramalive://live_tv_aljeriaalhayat?server=2;;dramalive://live_tv_aljeriaalhayat?server=3;;dramalive://live_tv_aljeriaalhayat?server=4;;https://www.elahmad.ru/tv/algeria_live.php?id=elhayatonline;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=elhayattv
 
 #EXTINF:-1 tvg-id="ElwataniaTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/elwataniatv_dz.jpg" group-title="DZ",El Watania TV - قناة الوطنية الجزائرية
-https://www.elahmad.ru/tv/algeria_live.php?id=elwatania;;dramalive://live_tv_algeriaalwatania?server=0;;dramalive://live_tv_algeriaalwatania?server=1;;dramalive://live_tv_algeriaalwatania?server=2;;https://itserverlab.2bd.net:5443/WebRTCApp/streams/stream.m3u8
+https://blcco.linkip.org/live/2243_.m3u8;;dramalive://live_tv_algeriaalwatania?server=0;;dramalive://live_tv_algeriaalwatania?server=1;;dramalive://live_tv_algeriaalwatania?server=2;;https://itserverlab.2bd.net:5443/WebRTCApp/streams/stream.m3u8
 
 #EXTINF:-1 tvg-id="ElFadjrTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/el_fadjr_tv.jpg" group-title="DZ",El Fadjr TV - الفجر الجزائرية
 https://bac12.backendcloud.cyou/miranorm2/zizahjkprlki/index.html;;dramalive://live_tv_algeriaalfajer?server=0;;dramalive://live_tv_algeriaalfajer?server=1;;dramalive://live_tv_algeriaalfajer?server=2;;dramalive://live_tv_algeriaalfajer?server=3;;dramalive://live_tv_algeriaalfajer?server=4;;https://www.elahmad.ru/tv/algeria_live.php?id=el_fadjr_tv;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=elfadjr
@@ -2344,13 +2344,13 @@ https://c78b2b245115439fa65004296fd1d93d.mediatailor.eu-west-1.amazonaws.com/v1/
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="Thmanyah1.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_9df3b16322fceee120cf2f1493d86bf6.png" group-title="Shahid Sport",Thmanyah 1 HD - ثمانية الرياضية 1
-dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=0;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=1;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=2;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=3;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=4
+https://blcco.linkip.org/live/3454_.m3u8;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=0;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=1;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=2;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=3;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=4;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd
 
 #EXTINF:-1 tvg-id="Thmanyah2.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_3be9ec6c73ec25174edae53bca13d544.png" group-title="Shahid Sport",Thmanyah 2 HD - ثمانية الرياضية 2
-dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=0;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=1;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=2
+https://blcco.linkip.org/live/3453_.m3u8;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=0;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=1;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=2;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd
 
 #EXTINF:-1 tvg-id="Thmanyah3.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d.png" group-title="Shahid Sport",Thmanyah 3 HD - ثمانية الرياضية 3
-dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=0;;dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=1
+dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=0;;dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=1;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT3/wv-pr/manifest.mpd
 
 #EXTINF:-1 tvg-id="FIFAPlus.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/bd062588-a18c-45bb-9b4a-ca5d902acf29?height=200&width=200" group-title="Shahid Sport",FIFA+ HD (Shahid) - فيفا بلس
 https://c78b2b245115439fa65004296fd1d93d.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/bitmovin-prod-live-apps/live/bitmovin-fifa-plus/cbf387ad92f13b24a3be8a5c99e77835/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_b478fac47dc44f890400a50cd57d461f?server=0
@@ -4712,31 +4712,22 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
 # Bouquet: 30_sudan.m3u
 # ==============================================================================
 # ==============================================================================
-# باقة قنوات السودان (Sudan Bouquet - SD) (8 قنوات مع سيرفرات بديلة رسمية)
+# باقة قنوات السودان (Sudan Bouquet - SD) (5 قنوات شغالة 100%)
 # ==============================================================================
 
-#EXTINF:-1 tvg-id="SudanTV.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://i.imgur.com/XUPAYAA.png" group-title="SD",Sudan TV - تلفزيون السودان الرسمي
-https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8;;http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sudantv
+#EXTINF:-1 tvg-id="SudanTV.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Sudan TV - تلفزيون السودان الرسمي
+https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sudantv
 
 #EXTINF:-1 tvg-id="BlueNileTV.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Blue Nile TV - قناة النيل الأزرق
-https://www.youtube.com/@BlueNileTV/live
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=blue_nile
 
 #EXTINF:-1 tvg-id="Sudania24.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Sudania 24 - قناة سودانية 24
-https://www.youtube.com/@Sudania24TV/live
+https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sudania24
 
-#EXTINF:-1 tvg-id="AlbaladTV.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Albalad TV - قناة البلد السودانية
-https://www.youtube.com/@albaladtv8681/live
-
-#EXTINF:-1 tvg-id="DabangaTV.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://i.imgur.com/BH1N6TA.png" group-title="SD",Dabanga TV HD - تلفزيون دبنقا السوداني
+#EXTINF:-1 tvg-id="DabangaTV.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Dabanga TV HD - تلفزيون دبنقا السوداني
 https://hls.dabangasudan.org/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="TaybaTV.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg" group-title="SD",Tayba TV - قناة طيبة السودانية
-http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8;;https://www.youtube.com/@TaybaSD/live
-
-#EXTINF:-1 tvg-id="AlzargaTV.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://i.imgur.com/aMxID9Q.png" group-title="SD",Alzarga TV HD - قناة الزرقاء
-https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
-
-#EXTINF:-1 tvg-id="AlAlamiya2.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://i.imgur.com/5FrE3Nv.png" group-title="SD",Al Alamiya 2 - قناة العالمية 2 السودان
+#EXTINF:-1 tvg-id="AlAlamiya2.sd" tvg-country="SD" tvg-language="ar" group-title="SD",Al Alamiya 2 - قناة العالمية 2 السودان
 http://82.212.74.98:8000/live/7815.m3u8
 
 # ==============================================================================
@@ -4937,23 +4928,20 @@ https://stream.badinan.xyz/welat/tv/playlist.m3u8
 # Bouquet: 35_oman.m3u
 # ==============================================================================
 # ==============================================================================
-# باقة القنوات العُمانية (Oman Bouquet - OM) (5 قنوات مؤكدة ومجربة 100% مع سيرفرات بديلة)
+# باقة القنوات العُمانية (Oman Bouquet - OM) (4 قنوات مؤكدة ومجربة 100%)
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="OmanTV.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/rBftT9x.png" group-title="OM",Oman TV HD - تلفزيون سلطنة عُمان
-https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8;;https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8;;http://38.96.148.35:1935/live/omantv01/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="OmanSportsTV.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/rBftT9x.png" group-title="OM",Oman Sports HD - عُمان الرياضية
-https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8;;http://38.96.148.35:1935/live/omantv02/chunklist.m3u8
+https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8;;https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/UkQTR5b.png" group-title="OM",Oman TV Mubashir HD - عُمان مباشر
-https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8;;http://38.96.148.35:1935/live/omantv03/chunklist.m3u8
+https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/b38wNPK.png" group-title="OM",Oman TV Cultural HD - عُمان الثقافية
-https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8;;http://38.96.148.35:1935/live/omantv04/chunklist.m3u8
+https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="AlistiqamaTV.om" tvg-country="OM" tvg-language="ar" tvg-logo="https://i.imgur.com/2FPtYZr.png" group-title="OM",Alistiqama TV - قناة الاستقامة
-https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8;;http://jmc-live.ercdn.net/alistiqama/alistiqama_576p.m3u8
+https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
 
 # ==============================================================================
 # Bouquet: 36_palestine.m3u
@@ -5126,44 +5114,14 @@ https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
 # Bouquet: 41_yemen.m3u
 # ==============================================================================
 # ==============================================================================
-# باقة القنوات اليمنية (Yemen Bouquet - YE) (12 قناة مع سيرفرات بديلة)
+# باقة القنوات اليمنية (Yemen Bouquet - YE) (2 قناة مؤكدة ومجربة 100%)
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="YemenShabab.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Yemen Shabab TV HD - قناة يمن شباب
-https://yemenshabab.site:13334/app/live/ts:master.m3u8;;https://starmenajo.com/hls/yemenshabab/index.m3u8;;https://master.starmena-cloud.com/hls/yemenshabab.m3u8;;https://stream.starmenacdn.com:8082/hls/yemenshabab.m3u8
+https://yemenshabab.site:13334/app/live/ts:master.m3u8
 
 #EXTINF:-1 tvg-id="YemenTodayTV.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/8TzcJu5.png" group-title="YE",Yemen Today TV - قناة اليمن اليوم
 https://video.yementdy.tv/hls/yementoday.m3u8
-
-#EXTINF:-1 tvg-id="AlMahriah.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Al-Mahriah TV - قناة المهرية
-https://starmenajo.com/hls/almahriah/index.m3u8;;http://82.212.74.99:8000/live/hls/8173.m3u8
-
-#EXTINF:-1 tvg-id="AlGhadAlMushreq.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Al Ghad Al Mushreq - قناة الغد المشرق
-https://www.youtube.com/@alghadye/live;;http://82.212.74.3:8000/live/7512.m3u8
-
-#EXTINF:-1 tvg-id="AlSahatTV.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/UVndAta.png" group-title="YE",Al-Sahat TV HD - قناة الساحات
-https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
-
-#EXTINF:-1 tvg-id="AlMasirah.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/V055t5e.png" group-title="YE",Al Masirah - قناة المسيرة
-https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8;;https://svs.itworkscdn.net/almasiralive/almasira.smil/playlist.m3u8;;https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AlMasirahMubacher.ye" tvg-country="YE" tvg-language="ar" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="YE",Al Masirah Mubasher - قناة المسيرة مباشر
-https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8;;https://svs.itworkscdn.net/almasiramubacherlive/almasira.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="YemenTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Yemen TV - القناة اليمنية
-https://www.youtube.com/@YEMEN-TV/live;;https://bozztv.com/36bay2/gin/giniko_yementv_900kb_36bay2/tracks-v1a1/mono.m3u8;;https://ffs3.gulfsat.com/YEMENIA/video.m3u8
-
-#EXTINF:-1 tvg-id="AdenTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Aden TV - قناة عدن
-https://master.starmena-cloud.com/hls/aden.m3u8
-
-#EXTINF:-1 tvg-id="SuhailTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Suhail TV - قناة سهيل
-https://www.youtube.com/@SuhailChannel1/live;;http://82.212.74.98:8000/live/hls/7726.m3u8
-
-#EXTINF:-1 tvg-id="BelqeesTV.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Belqees TV - قناة بلقيس
-https://www.youtube.com/@BelqeesTV/live;;http://213.57.91.138:8000/play/a068
-
-#EXTINF:-1 tvg-id="AlerthAlnabawi.ye" tvg-country="YE" tvg-language="ar" group-title="YE",Alerth Alnabawi - قناة الإرث النبوي
-https://www.youtube.com/@alerthtv/live;;http://82.212.74.2:8000/live/7307.m3u8
 
 # ==============================================================================
 # Bouquet: 42_spain.m3u
@@ -8459,3 +8417,67 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
 #EXTINF:-1 tvg-id="GBNewsUKTalkDebates.pod" tvg-language="en" tvg-logo="https://i.imgur.com/7k2m3pC.png" group-title="Podcast",GB News (UK Talk & Debates)
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
+
+# ==============================================================================
+# Bouquet: 59_roya.m3u
+# ==============================================================================
+
+# ==============================================================================
+# باقة قنوات رؤيا (Roya Bouquet) (28 قناة)
+# ==============================================================================
+#EXTINF:-1 tvg-id="RoyaTV.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya TV HD - رؤيا العامة
+https://royatv-live.daioncdn.net/royatv/royatv.m3u8;;https://roya.daioncdn.net/royatv/royatv.m3u8?app=8c1e143a-39cf-40b4-acb2-e78faa1f322d;;https://weyyak-live.akamaized.net/weyyak_roya/index.m3u8
+#EXTINF:-1 tvg-id="RoyaNews.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya News HD - رؤيا الإخبارية
+https://raw.githubusercontent.com/MassinDV/Youtube-arabic-channels/main/live/ch39.m3u8
+#EXTINF:-1 tvg-id="RoyaSports.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Sports HD - رؤيا الرياضية
+https://playlist.fasttvcdn.com/pl/a2le4pbpa6rpzv147haf4w/youth-jordan/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaAction.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Action HD - رؤيا أكشن
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/action/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaDrama.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Drama HD - رؤيا دراما
+https://playlist.fasttvcdn.com/pl/a2le4pbpa6rpzv147haf4w/drama/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaComedy.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Comedy HD - رؤيا كوميديا
+https://fast.kwikmotion.com/roya/comedy/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaKids.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Kids HD - رؤيا كيدز
+https://fast.kwikmotion.com/roya/kids/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaKidsOriginals.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Kids Originals HD - رؤيا كيدز أوريجينالز
+https://playlist.fasttvcdn.com/pl/ptllxjd03j6g9oxxjdfapg/roya-kids-originals/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaKitchen.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Kitchen HD - مطبخ رؤيا
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/roya-kitchen/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaDocu.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Docu HD - رؤيا الوثائقية
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/documentaries/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaMusic.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Music HD - رؤيا موسيقى
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/roya-music/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaPalestine.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Palestine HD - رؤيا فلسطين
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/roya-palestine/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaWorld.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya World HD - رؤيا حول العالم
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/around-the-world/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaAdventures.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Adventures HD - رؤيا مغامرات
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/roya-adventures/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaCaravan.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Caravan HD - رؤيا كرفان
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/caravan/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaProduction.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Production HD - رؤيا إنتاج
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/roya-production/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaMojtamaii.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Mojtamaii HD - رؤيا مجتمعي
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/mojtamaii/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaMasrahyyat.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Masrahyyat HD - رؤيا مسرحيات
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/masrahyyat/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaMaraya.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Maraya HD - رؤيا مرايا
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/maraya/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaAlHayba.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Al Hayba HD - رؤيا الهيبة
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/alhayba/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaAlQuebbeh.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Al Quebbeh HD - رؤيا حارة القبة
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/haret-alqubbeh/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaAlZaeem.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Al Zaeem HD - رؤيا الزعيم
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/alzaeem/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaImam.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Adel Imam HD - رؤيا عادل إمام
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/adel-imam-movies/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaAymanZaydan.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Ayman Zaydan HD - رؤيا أيمن زيدان
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/ayman-zaydan/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaNadineNjaim.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Nadine Njaim HD - رؤيا نادين نجيم
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/nadinenjaim/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaAhShamyeh.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Bi2ah Shamyeh HD - رؤيا بيئة شامية
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/by2ah-shamyeh/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaAnaBahkilak.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Ana Bahkilak HD - رؤيا أنا بحكيلك القصة
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/ana-bahkilak-elgessa/playlist.m3u8
+#EXTINF:-1 tvg-id="RoyaHakiMonawwa.jo" tvg-country="JO" tvg-language="ar" tvg-logo="https://i.ibb.co/84HtHzK/Roya-TV.png" group-title="Roya",Roya Haki Monawwa HD - رؤيا حكي منوّع
+https://playlist.fasttvcdn.com/pl/toa2uuhhygheuly7xtuqrg/haki-monawwa/playlist.m3u8

@@ -7,28 +7,28 @@
 # ------------------------------------------------------------------------------
 # 1. القنوات الوطنية العمومية (مؤسسة التلفزيون الجزائري EPTV)
 # ------------------------------------------------------------------------------
-#EXTINF:-1 tvg-id="ProgrammeNational.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/entv_algerie.jpg" group-title="DZ",الجزائرية الأولى - الأرضية (TV1)
+#EXTINF:-1 tvg-id="ProgrammeNational.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/entv_algerie.jpg" group-title="DZ",ENTV Programme National (TV1) - الجزائرية الأولى الأرضية (TV1)
 https://spe12.speedaidata.cfd/mirsp/sppmfnnhvllg/index.html;;dramalive://live_tv_aljeria1?server=0;;dramalive://live_tv_aljeria1?server=1;;dramalive://live_tv_aljeria1?server=2;;dramalive://live_tv_aljeria1?server=3;;dramalive://live_tv_aljeria1?server=4;;https://www.elahmad.ru/tv/algeria_live.php?id=algerie1;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=entv;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=entv
 
-#EXTINF:-1 tvg-id="CanalAlgerie.dz" tvg-country="DZ" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/canal_algerie.jpg" group-title="DZ",Canal Algérie - الجزائرية الثانية (TV2)
+#EXTINF:-1 tvg-id="CanalAlgerie.dz" tvg-country="DZ" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/canal_algerie.jpg" group-title="DZ",Canal Algérie (TV2) - الجزائرية الثانية (TV2)
 https://bac12.backendcloud.cyou/miranorm2/kbywtatkqoto/index.html;;dramalive://live_tv_AlgerrieCanal?server=0;;dramalive://live_tv_AlgerrieCanal?server=1;;dramalive://live_tv_AlgerrieCanal?server=2;;dramalive://live_tv_AlgerrieCanal?server=3;;dramalive://live_tv_AlgerrieCanal?server=4;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=canalalgerie;;http://185.9.2.18/chid_347/index.m3u8;;http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 
-#EXTINF:-1 tvg-id="Algerie3.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie3.jpg" group-title="DZ",الجزائرية الثالثة الإخبارية (TV3)
+#EXTINF:-1 tvg-id="Algerie3.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie3.jpg" group-title="DZ",Algérie 3 (TV3) - الجزائرية الثالثة الإخبارية (TV3)
 https://bac12.backendcloud.cyou/miranorm2/fhyyyxeoewzj/index.html;;dramalive://live_tv_aljeria3?server=0;;dramalive://live_tv_aljeria3?server=1;;dramalive://live_tv_aljeria3?server=2;;dramalive://live_tv_aljeria3?server=3;;dramalive://live_tv_aljeria3?server=4;;https://www.elahmad.ru/tv/algeria_live.php?id=algeria3;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=thalitha
 
-#EXTINF:-1 tvg-id="TamazightTV4.dz" tvg-country="DZ" tvg-language="ber" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie4.jpg" group-title="DZ",القناة الرابعة الأمازيغية (TV4)
+#EXTINF:-1 tvg-id="TamazightTV4.dz" tvg-country="DZ" tvg-language="ber" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie4.jpg" group-title="DZ",TV4 Tamazight (TV4) - القناة الرابعة الأمازيغية (TV4)
 https://bac12.backendcloud.cyou/miranorm2/gpounkundtha/index.html;;dramalive://live_tv_aljeria4?server=0;;dramalive://live_tv_aljeria4?server=1
 
-#EXTINF:-1 tvg-id="CoranTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie5.jpg" group-title="DZ",قناة القرآن الكريم الخامسة (TV5)
+#EXTINF:-1 tvg-id="CoranTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie5.jpg" group-title="DZ",TV5 Coran (TV5) - قناة القرآن الكريم الخامسة (TV5)
 https://bac12.backendcloud.cyou/miranorm2/kaxzetrnxypg/index.html;;dramalive://live_tv_aljeria5?server=0
 
-#EXTINF:-1 tvg-id="TV6Jeunesse.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="DZ",الجزائرية السادسة الشبابية (TV6)
+#EXTINF:-1 tvg-id="TV6Jeunesse.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="DZ",TV6 Jeunesse (TV6) - الجزائرية السادسة الشبابية (TV6)
 https://spe12.speedfastnet.cfd/mirsp/pqdzcirfctca/index.html;;dramalive://live_tv_aljeria6?server=0;;dramalive://live_tv_aljeria6?server=1
 
-#EXTINF:-1 tvg-id="TV7ElMaarifa.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie7.jpg" group-title="DZ",القناة السابعة المعرفة (TV7)
+#EXTINF:-1 tvg-id="TV7ElMaarifa.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie7.jpg" group-title="DZ",TV7 El Maarifa (TV7) - القناة السابعة المعرفة (TV7)
 https://bac12.backendcloud.cyou/miranorm2/zkawogsrwneu/index.html;;dramalive://live_tv_aljeria7?server=0
 
-#EXTINF:-1 tvg-id="TV8EdDhakira.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie8.jpg" group-title="DZ",القناة الثامنة الذاكرة (TV8)
+#EXTINF:-1 tvg-id="TV8EdDhakira.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie8.jpg" group-title="DZ",TV8 Ed-Dhakira (TV8) - القناة الثامنة الذاكرة (TV8)
 https://bac12.backendcloud.cyou/miranorm2/wdxjdsobkrnz/index.html;;dramalive://live_tv_aljeria8?server=0
 
 #EXTINF:-1 tvg-id="AL24News.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/al24news.jpg" group-title="DZ",AL24 News - الجزائر الدولية
@@ -56,7 +56,7 @@ https://bac12.backendcloud.cyou/miranorm2/rcuipqqheiml/index.html;;dramalive://l
 https://bac12.backendcloud.cyou/miranorm2/sezfdlftpdsw/index.html;;dramalive://live_tv_aljeriaalhayat?server=0;;dramalive://live_tv_aljeriaalhayat?server=1;;dramalive://live_tv_aljeriaalhayat?server=2;;dramalive://live_tv_aljeriaalhayat?server=3;;dramalive://live_tv_aljeriaalhayat?server=4;;https://www.elahmad.ru/tv/algeria_live.php?id=elhayatonline;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=elhayattv
 
 #EXTINF:-1 tvg-id="ElwataniaTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/elwataniatv_dz.jpg" group-title="DZ",El Watania TV - قناة الوطنية الجزائرية
-https://www.elahmad.ru/tv/algeria_live.php?id=elwatania;;dramalive://live_tv_algeriaalwatania?server=0;;dramalive://live_tv_algeriaalwatania?server=1;;dramalive://live_tv_algeriaalwatania?server=2;;https://itserverlab.2bd.net:5443/WebRTCApp/streams/stream.m3u8
+https://blcco.linkip.org/live/2243_.m3u8;;dramalive://live_tv_algeriaalwatania?server=0;;dramalive://live_tv_algeriaalwatania?server=1;;dramalive://live_tv_algeriaalwatania?server=2;;https://itserverlab.2bd.net:5443/WebRTCApp/streams/stream.m3u8
 
 #EXTINF:-1 tvg-id="ElFadjrTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/el_fadjr_tv.jpg" group-title="DZ",El Fadjr TV - الفجر الجزائرية
 https://bac12.backendcloud.cyou/miranorm2/zizahjkprlki/index.html;;dramalive://live_tv_algeriaalfajer?server=0;;dramalive://live_tv_algeriaalfajer?server=1;;dramalive://live_tv_algeriaalfajer?server=2;;dramalive://live_tv_algeriaalfajer?server=3;;dramalive://live_tv_algeriaalfajer?server=4;;https://www.elahmad.ru/tv/algeria_live.php?id=el_fadjr_tv;;https://www.elahmad.ru/tv/arabic-tv-online.php?id=elfadjr
