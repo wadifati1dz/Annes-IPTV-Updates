@@ -1,29 +1,28 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة قنوات الكأس الرياضية (Al Kass Sports) (8 قناة)
+# باقة قنوات الكأس الرياضية (Al Kass Sports - oztv) (8 قنوات)
 # ==============================================================================
 #EXTINF:-1 tvg-id="AlKassOne.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_1.jpg" group-title="Al Kass Sports",Al Kass Sports 1 HD - الكأس الرياضية 1
-https://www.elahmad.ru/tv/live/alkass-net.php?id=one;;dramalive://live_tv_alkass1?server=0;;dramalive://live_tv_alkass1?server=1;;dramalive://live_tv_alkass1?server=2;;https://alwanlive.stream/?channel=alkass1
+http://185.191.126.127:8080/live////////////////////cks43bj7qfsoa/y2w7etojwtdle/96214.ts;;https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8
 
 #EXTINF:-1 tvg-id="AlKassTwo.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_2.jpg" group-title="Al Kass Sports",Al Kass Sports 2 HD - الكأس الرياضية 2
-https://www.elahmad.ru/tv/live/alkass-net.php?id=two;;dramalive://live_tv_alkass2?server=0;;dramalive://live_tv_alkass2?server=1;;dramalive://live_tv_alkass2?server=2;;https://alwanlive.stream/?channel=alkass2
+http://185.191.126.127:8080/live///////////////////////cks43bj7qfsoa/y2w7etojwtdle/96215.ts;;https://liveeu-gcp.alkassdigital.net/alkass2-p/main.m3u8
 
 #EXTINF:-1 tvg-id="AlKassThree.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_3.jpg" group-title="Al Kass Sports",Al Kass Sports 3 HD - الكأس الرياضية 3
-https://www.elahmad.ru/tv/live/alkass-net.php?id=three;;dramalive://live_tv_alkass3?server=0;;dramalive://live_tv_alkass3?server=1;;dramalive://live_tv_alkass3?server=2;;https://alwanlive.stream/?channel=alkass3
+http://185.191.126.127:8080/live///////////////////////cks43bj7qfsoa/y2w7etojwtdle/278068.ts;;https://liveeu-gcp.alkassdigital.net/alkass3-p/main.m3u8
 
 #EXTINF:-1 tvg-id="AlKassFour.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_4.jpg" group-title="Al Kass Sports",Al Kass Sports 4 HD - الكأس الرياضية 4
-https://www.elahmad.ru/tv/live/alkass-net.php?id=four;;dramalive://live_tv_alkass4?server=0;;dramalive://live_tv_alkass4?server=1;;dramalive://live_tv_alkass4?server=2;;https://alwanlive.stream/?channel=alkass4
+http://185.191.126.127:8080/live////////////////////cks43bj7qfsoa/y2w7etojwtdle/96216.ts;;https://liveeu-gcp.alkassdigital.net/alkass4-p/main.m3u8
 
 #EXTINF:-1 tvg-id="AlKassFive.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_5.jpg" group-title="Al Kass Sports",Al Kass Sports 5 HD - الكأس الرياضية 5
-https://www.elahmad.ru/tv/live/alkass-net.php?id=five;;dramalive://live_tv_alkass5?server=0;;dramalive://live_tv_alkass5?server=1;;https://alwanlive.stream/?channel=alkass5
+http://185.191.126.127:8080/live////////////////////cks43bj7qfsoa/y2w7etojwtdle/96217.ts;;https://liveeu-gcp.alkassdigital.net/alkass5-p/main.m3u8
 
 #EXTINF:-1 tvg-id="AlKassSix.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_6.jpg" group-title="Al Kass Sports",Al Kass Sports 6 HD - الكأس الرياضية 6
-https://www.elahmad.ru/tv/live/alkass-net.php?id=six;;dramalive://live_tv_alkass6?server=0;;dramalive://live_tv_alkass6?server=1;;https://alwanlive.stream/?channel=alkass6
+http://185.191.126.127:8080/live////////////////////cks43bj7qfsoa/y2w7etojwtdle/211523.ts;;https://liveeu-gcp.alkassdigital.net/alkass6-p/main.m3u8
 
 #EXTINF:-1 tvg-id="AlKassSeven.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_7.jpg" group-title="Al Kass Sports",Al Kass Sports 7 HD - الكأس الرياضية 7
-https://www.elahmad.ru/tv/live/alkass-net.php?id=seven;;dramalive://live_tv_alkass7?server=0;;dramalive://live_tv_alkass7?server=1;;https://alwanlive.stream/?channel=alkass7
+https://liveeu-gcp.alkassdigital.net/alkass7-p/main.m3u8
 
 #EXTINF:-1 tvg-id="AlKassEight.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_8.jpg" group-title="Al Kass Sports",Al Kass Sports 8 HD - الكأس الرياضية 8
-https://www.elahmad.ru/tv/live/alkass-net.php?id=eight;;dramalive://live_tv_alkass8?server=0;;dramalive://live_tv_alkass8?server=1;;https://alwanlive.stream/?channel=alkass8
-
+https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass8vau/master.m3u8;;https://liveeu-gcp.alkassdigital.net/alkass8-p/main.m3u8
