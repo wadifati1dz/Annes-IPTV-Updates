@@ -1,22 +1,25 @@
-﻿{
-    "versionCode": 112,
-    "versionName": "2.6.3",
-    "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.6.3.apk",
-    "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
-    "downloaderCode": "2478729",
-    "sha256": "9033e73a33084d618cd8b07e50a2186635e19a1dd0b6e02373cf5abd05681c56",
-    "mandatory": false,
-    "announcement": {
-        "id": "notice-v263-20261216",
-        "enabled": false,
-        "text": "",
-        "type": "info"
-    },
-    "notes": {
-        "ar": "تحديث 2.6.3: إصلاح عرض جدول المباريات تلقائياً في قسم مباريات اليوم وتوسيع تغطية البطولات، إضافة بطاقات البطولات الأفقية لتصفية المباريات، عرض شارة القناة الناقلة داخل كل مباراة مع فتحها مباشرة، وتكبير خط أحوال الطقس في شاشة التوقف.",
-        "fr": "Mise à jour 2.6.3 : Affichage direct du programme des matchs avec cartes de filtrage par compétition, affichage de la chaîne de diffusion sur chaque match, et agrandissement de la police météo sur l'écran de veille."
-    },
-    "apkSize": 46350784,
-    "releaseDate": "2026-12-16",
-    "releaseNotes": "جدول المباريات المباشر + بطاقات تصفية البطولات + شارة القناة الناقلة داخل كل مباراة + تكبير خط الطقس في شاشة التوقف"
+{
+  "versionCode": 113,
+  "versionName": "2.6.4",
+  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.6.4.apk",
+  "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
+  "downloaderCode": "2478729",
+  "sha256": "2db9727ced16a55499c4b4e5ee7b396c23df8f0af3e4f453968d903723512372",
+  "mandatory": false,
+  "announcement": {
+    "id": "notice-v264-20261222",
+    "enabled": false,
+    "text": "",
+    "type": "info"
+  },
+  "notes": {
+    "ar": "تحديث 2.6.4:\n• إصلاح وتحديث باقة قنوات الكأس الرياضية (1 إلى 8) بالكامل + دمج قنوات شاهد الرياضية (1 إلى 5) وثمانية الرياضية (1 إلى 3) مع دعم فك التشفير ClearKey.\n• إصلاح بث قناة الوطنية الجزائرية (El Watania TV) وقنوات beIN SPORTS NBA و beIN SPORTS News و beIN SPORTS 9.\n• تحسين عرض أسماء القنوات حسب لغة الواجهة (الفرنسية في الواجهة الفرنسية والعربية في الواجهة العربية).\n• ترقية سيرفرات Drama Live إلى النطاق الجديد لثبات أعلى وسرعة تشغيل أفضل.",
+    "fr": "Mise à jour 2.6.4 :\n• Réparation complète du bouquet Al Kass Sports (1 à 8) + intégration de Shahid Sports (1 à 5) et Thmanyah (1 à 3) avec support ClearKey DRM.\n• Correction des flux El Watania TV, beIN SPORTS NBA, beIN SPORTS News et beIN SPORTS 9.\n• Affichage intelligent des noms de chaînes selon la langue de l'interface (français / arabe).\n• Mise à niveau des serveurs Drama Live vers le nouveau domaine pour une meilleure stabilité."
+  },
+  "apkSize": 46352820,
+  "releaseDate": "2026-12-22",
+  "releaseNotes": {
+    "ar": "تحديث 2.6.4:\n• إصلاح وتحديث باقة قنوات الكأس الرياضية (1 إلى 8) بالكامل + دمج قنوات شاهد الرياضية (1 إلى 5) وثمانية الرياضية (1 إلى 3) مع دعم فك التشفير ClearKey.\n• إصلاح بث قناة الوطنية الجزائرية (El Watania TV) وقنوات beIN SPORTS NBA و beIN SPORTS News و beIN SPORTS 9.\n• تحسين عرض أسماء القنوات حسب لغة الواجهة (الفرنسية في الواجهة الفرنسية والعربية في الواجهة العربية).\n• ترقية سيرفرات Drama Live إلى النطاق الجديد لثبات أعلى وسرعة تشغيل أفضل.",
+    "fr": "Mise à jour 2.6.4 :\n• Réparation complète du bouquet Al Kass Sports (1 à 8) + intégration de Shahid Sports (1 à 5) et Thmanyah (1 à 3) avec support ClearKey DRM.\n• Correction des flux El Watania TV, beIN SPORTS NBA, beIN SPORTS News et beIN SPORTS 9.\n• Affichage intelligent des noms de chaînes selon la langue de l'interface (français / arabe).\n• Mise à niveau des serveurs Drama Live vers le nouveau domaine pour une meilleure stabilité."
+  }
 }
