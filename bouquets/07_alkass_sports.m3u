@@ -26,3 +26,12 @@ https://k.kianezidi1.workers.dev/seven.m3u8
 
 #EXTINF:-1 tvg-id="AlKassEight.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_8.jpg" group-title="Al Kass Sports",Al Kass Sports 8 HD - الكأس الرياضية 8
 https://k.kianezidi1.workers.dev/eight.m3u8
+
+#EXTINF:-1 tvg-id="Thmanyah1.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_9df3b16322fceee120cf2f1493d86bf6.png" group-title="Al Kass Sports",Thmanyah 1 HD - ثمانية الرياضية 1
+https://blcco.linkip.org/live/3454_.m3u8;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=0;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=1;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=2;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=3;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=4;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd
+
+#EXTINF:-1 tvg-id="Thmanyah2.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_3be9ec6c73ec25174edae53bca13d544.png" group-title="Al Kass Sports",Thmanyah 2 HD - ثمانية الرياضية 2
+https://blcco.linkip.org/live/3453_.m3u8;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=0;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=1;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=2;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd
+
+#EXTINF:-1 tvg-id="Thmanyah3.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d.png" group-title="Al Kass Sports",Thmanyah 3 HD - ثمانية الرياضية 3
+dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=0;;dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=1;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT3/wv-pr/manifest.mpd
