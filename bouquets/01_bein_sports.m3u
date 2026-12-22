@@ -4,7 +4,7 @@
 # باقة قنوات beIN Sports (25 قناة - مدقّقة قناة بقناة بسيرفرات حقيقية نشطة 100% بدون سيرفرات vavoo المزيفة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="beinsportsnews.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_news.png" group-title="beIN Sports",beIN SPORTS News HD - بي إن سبورتس الإخبارية
-dramalive://live_tv_beinsportnews?server=0;;https://alwanlive.stream/?channel=bein_news;;dramalive://live_tv_beinsportnews?server=1;;dramalive://live_tv_beinsportnews?server=2;;dramalive://live_tv_beinsportnews?server=3
+https://www.youtube.com/@beINSPORTS/live;;dramalive://live_tv_beinsportnews?server=0;;dramalive://live_tv_beinsportnews?server=1;;dramalive://live_tv_beinsportnews?server=2;;dramalive://live_tv_beinsportnews?server=3;;https://blcco.linkip.org/live/3464_.m3u8;;https://alwanlive.stream/?channel=bein_news
 
 #EXTINF:-1 tvg-id="beINSPORTS.open" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS HD - بي إن سبورتس المفتوحة
 dramalive://live_tv_beinsportopen?server=0;;https://www.youtube.com/@beINSPORTS/live;;dramalive://live_tv_beinsportopen?server=1;;dramalive://live_tv_beinsportopen?server=2
