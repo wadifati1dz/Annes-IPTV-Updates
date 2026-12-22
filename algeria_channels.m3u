@@ -2577,7 +2577,7 @@ dramalive://live_tv_marrocow7?server=0;;dramalive://live_tv_marrocow7?server=1
 dramalive://live_tv_murTamazight?server=0;;dramalive://live_tv_murTamazight?server=1
 
 #EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/laayoune.jpg" group-title="General",Laâyoune TV HD - قناة العيون الجهوية
-dramalive://live_tv_marrocow1laayounTv?server=0;;dramalive://live_tv_marrocow1laayounTv?server=1
+http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8;;dramalive://live_tv_marrocow1laayounTv?server=0;;dramalive://live_tv_marrocow1laayounTv?server=1
 
 #EXTINF:-1 tvg-id="Medi1TVArabic.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Medi1TV_Logo.png/512px-Medi1TV_Logo.png" group-title="News",Medi1TV Arabic HD - ميدي 1 تي في العربية
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8;;https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist_dvr.m3u8;;dramalive://live_tv_murmediar?server=0;;dramalive://live_tv_murmediar?server=1
