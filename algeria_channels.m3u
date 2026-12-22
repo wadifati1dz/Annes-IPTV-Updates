@@ -1171,6 +1171,15 @@ https://k.kianezidi1.workers.dev/seven.m3u8
 #EXTINF:-1 tvg-id="AlKassEight.qa" tvg-country="QA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alkass_8.jpg" group-title="Al Kass Sports",Al Kass Sports 8 HD - الكأس الرياضية 8
 https://k.kianezidi1.workers.dev/eight.m3u8
 
+#EXTINF:-1 tvg-id="Thmanyah1.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_9df3b16322fceee120cf2f1493d86bf6.png" group-title="Al Kass Sports",Thmanyah 1 HD - ثمانية الرياضية 1
+https://blcco.linkip.org/live/3454_.m3u8;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=0;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=1;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=2;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=3;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=4;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd
+
+#EXTINF:-1 tvg-id="Thmanyah2.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_3be9ec6c73ec25174edae53bca13d544.png" group-title="Al Kass Sports",Thmanyah 2 HD - ثمانية الرياضية 2
+https://blcco.linkip.org/live/3453_.m3u8;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=0;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=1;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=2;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd
+
+#EXTINF:-1 tvg-id="Thmanyah3.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d.png" group-title="Al Kass Sports",Thmanyah 3 HD - ثمانية الرياضية 3
+dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=0;;dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=1;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT3/wv-pr/manifest.mpd
+
 # ==============================================================================
 # Bouquet: 08_arab_sports.m3u
 # ==============================================================================
@@ -2339,17 +2348,8 @@ https://c78b2b245115439fa65004296fd1d93d.mediatailor.eu-west-1.amazonaws.com/v1/
 # ==============================================================================
 
 # ==============================================================================
-# باقة شاهد الرياضية (Shahid Sport Bouquet) (7 قنوات رياضية شغالة ومفتوحة)
+# باقة شاهد الرياضية (Shahid Sport Bouquet) (4 قنوات رياضية شغالة ومفتوحة)
 # ==============================================================================
-
-#EXTINF:-1 tvg-id="Thmanyah1.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_9df3b16322fceee120cf2f1493d86bf6.png" group-title="Shahid Sport",Thmanyah 1 HD - ثمانية الرياضية 1
-https://blcco.linkip.org/live/3454_.m3u8;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=0;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=1;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=2;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=3;;dramalive://live_tv_panel_9df3b16322fceee120cf2f1493d86bf6?server=4;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd
-
-#EXTINF:-1 tvg-id="Thmanyah2.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_3be9ec6c73ec25174edae53bca13d544.png" group-title="Shahid Sport",Thmanyah 2 HD - ثمانية الرياضية 2
-https://blcco.linkip.org/live/3453_.m3u8;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=0;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=1;;dramalive://live_tv_panel_3be9ec6c73ec25174edae53bca13d544?server=2;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd
-
-#EXTINF:-1 tvg-id="Thmanyah3.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d.png" group-title="Shahid Sport",Thmanyah 3 HD - ثمانية الرياضية 3
-dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=0;;dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=1;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT3/wv-pr/manifest.mpd
 
 #EXTINF:-1 tvg-id="FIFAPlus.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/bd062588-a18c-45bb-9b4a-ca5d902acf29?height=200&width=200" group-title="Shahid Sport",FIFA+ HD (Shahid) - فيفا بلس
 https://c78b2b245115439fa65004296fd1d93d.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/bitmovin-prod-live-apps/live/bitmovin-fifa-plus/cbf387ad92f13b24a3be8a5c99e77835/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_b478fac47dc44f890400a50cd57d461f?server=0
