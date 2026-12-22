@@ -2129,26 +2129,22 @@ https://server.zillarbarta.com/zbcatun/video.m3u8
 # ==============================================================================
 
 # ==============================================================================
-# باقة قنوات ART (6 قناة)
+# باقة قنوات ART (5 قنوات - سيرفرات DramaLive متعددة بدون الأحمدي)
 # ==============================================================================
 #EXTINF:-1 tvg-id="ARTCinema.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/art_cinema.jpg" group-title="ART",ART Cinema HD - إيه آر تي سينما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=art_cinema
+dramalive://live_tv_artcinema?server=0;;dramalive://live_tv_artcinema?server=1;;dramalive://live_tv_artcinema?server=2;;dramalive://live_tv_artcinema?server=3;;dramalive://live_tv_artcinema?server=4
 
 #EXTINF:-1 tvg-id="ARTAflam1.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/art_aflam_1.jpg" group-title="ART",ART Aflam 1 HD - إيه آر تي أفلام 1
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=art_aflam_1
+dramalive://live_tv_artaflam1?server=0;;dramalive://live_tv_artaflam1?server=1;;dramalive://live_tv_artaflam1?server=2;;dramalive://live_tv_artaflam1?server=3;;dramalive://live_tv_artaflam1?server=4
 
 #EXTINF:-1 tvg-id="ARTAflam2.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/art_aflam_2.jpg" group-title="ART",ART Aflam 2 HD - إيه آر تي أفلام 2
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=art_aflam_2
+dramalive://live_tv_artaflam2?server=0;;dramalive://live_tv_artaflam2?server=1;;dramalive://live_tv_artaflam2?server=2;;dramalive://live_tv_artaflam2?server=3;;dramalive://live_tv_artaflam2?server=4
 
-#EXTINF:-1 tvg-id="ARTHekayat.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/art_hekayat.jpg" group-title="ART",ART Hekayat HD - إيه آر تي حكايات
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=hekayat
+#EXTINF:-1 tvg-id="ARTHekayat.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/art_hekayat.jpg" group-title="ART",ART Hekayat 1 HD - إيه آر تي حكايات 1
+dramalive://live_tv_arthkayat1?server=0;;dramalive://live_tv_arthkayat1?server=1;;dramalive://live_tv_arthkayat1?server=2;;dramalive://live_tv_arthkayat1?server=3;;dramalive://live_tv_arthkayat1?server=4
 
 #EXTINF:-1 tvg-id="ARTHekayat2.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/art_hekayat2.jpg" group-title="ART",ART Hekayat 2 HD - إيه آر تي حكايات 2
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=hekayat_2
-
-#EXTINF:-1 tvg-id="ARTCima.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/art_cinema.jpg" group-title="ART",Cima TV - قناة سيما
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=art_cima
-
+dramalive://live_tv_arthkayat2?server=0;;dramalive://live_tv_arthkayat2?server=1;;dramalive://live_tv_arthkayat2?server=2;;dramalive://live_tv_arthkayat2?server=3;;dramalive://live_tv_arthkayat2?server=4
 
 # ==============================================================================
 # Bouquet: 13_rotana.m3u
