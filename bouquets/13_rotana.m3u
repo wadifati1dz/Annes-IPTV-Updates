@@ -1,28 +1,28 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة قنوات روتانا (Rotana) (11 قناة)
+# باقة قنوات روتانا (Rotana - سيرفرات مباشرة + بديلة DramaLive) (11 قناة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="RotanaCinemaKSA.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="Rotana",Rotana Cinema KSA HD - روتانا سينما
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8;;dramalive://live_tv_rotanacinema?server=0;;dramalive://live_tv_rotanacinema?server=1;;dramalive://live_tv_rotanacinema?server=2
 
 #EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://i.imgur.com/dGlKoLW.png" http-referrer="https://rotana.net/" group-title="Rotana",Rotana Cinema Masr HD - روتانا سينما مصر
-https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8;;dramalive://live_tv_rotanacinema2?server=0;;dramalive://live_tv_rotanacinema2?server=1;;dramalive://live_tv_rotanacinema2?server=2
 
 #EXTINF:-1 tvg-id="RotanaClassic.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="Rotana",Rotana Classic HD - روتانا كلاسيك
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8;;dramalive://live_tv_rotanaclassic?server=0;;dramalive://live_tv_rotanaclassic?server=1;;dramalive://live_tv_rotanaclassic?server=2
 
 #EXTINF:-1 tvg-id="RotanaDrama.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/btnhPjZ.png" http-referrer="https://rotana.net/" group-title="Rotana",Rotana Drama HD - روتانا دراما
-https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8;;dramalive://live_tv_rotanadrama?server=0;;dramalive://live_tv_rotanadrama?server=1;;dramalive://live_tv_rotanadrama?server=2
 
 #EXTINF:-1 tvg-id="RotanaComedy.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/IlT8U6S.png" http-referrer="https://rotana.net/" group-title="Rotana",Rotana Comedy HD - روتانا كوميدي
-https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8;;dramalive://live_tv_rotanacomedy?server=0;;dramalive://live_tv_rotanacomedy?server=1;;dramalive://live_tv_rotanacomedy?server=2
 
 #EXTINF:-1 tvg-id="RotanaKhalijia.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/6HMluzv.png" http-referrer="https://rotana.net/" group-title="Rotana",Rotana Khalijiah HD - روتانا خليجية
 https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RotanaAflam.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/rotana_aflam.jpg" group-title="Rotana",Rotana Aflam+ HD - روتانا أفلام
-https://cdn1.iptvcdn.tv/mcnc/ROTANA_AFLAMPLUS/chunks.m3u8?&token=demo
+https://cdn1.iptvcdn.tv/mcnc/ROTANA_AFLAMPLUS/chunks.m3u8?&token=demo;;dramalive://live_tv_rotanaaflam?server=0;;dramalive://live_tv_rotanaaflam?server=1;;dramalive://live_tv_rotanaaflam?server=2
 
 #EXTINF:-1 tvg-id="RotanaClip.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/nhREk0o.png" group-title="Rotana",Rotana Clip HD - روتانا كليب
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
