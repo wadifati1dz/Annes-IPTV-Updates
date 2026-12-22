@@ -1192,6 +1192,21 @@ dramalive://live_tv_mbcmasr2?server=0;;dramalive://live_tv_mbcmasr2?server=1;;dr
 #EXTINF:-1 tvg-id="MBCPlusPower.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dec203cfd83680dbca3a0c650292b55d.png" group-title="Al Kass Sports",MBC PLUS POWER HD - إم بي سي بلس باور
 dramalive://live_tv_panel_dec203cfd83680dbca3a0c650292b55d?server=0
 
+#EXTINF:-1 tvg-id="ShahidSports1.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/Arabic/shahid_sports.jpg" group-title="Al Kass Sports",Shahid Sports 1 HD - شاهد الرياضية 1
+https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd
+
+#EXTINF:-1 tvg-id="ShahidSports2.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/Arabic/shahid_sports.jpg" group-title="Al Kass Sports",Shahid Sports 2 HD - شاهد الرياضية 2
+https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd
+
+#EXTINF:-1 tvg-id="ShahidSports3.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/Arabic/shahid_sports.jpg" group-title="Al Kass Sports",Shahid Sports 3 HD - شاهد الرياضية 3
+https://shahid-sports-3-enc.edgenextcdn.net/out/v1/2658c96bbfa54f339e357fe36361587e/index.mpd
+
+#EXTINF:-1 tvg-id="ShahidSports4.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/Arabic/shahid_sports.jpg" group-title="Al Kass Sports",Shahid Sports 4 HD - شاهد الرياضية 4
+https://shahid-sports-4-enc.edgenextcdn.net/out/v1/f813ab47644d4c41a99285513f6c7409/index.mpd
+
+#EXTINF:-1 tvg-id="ShahidSports5.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://dsvecwakcrtjz.ngslbs.com/channel_original_image/Arabic/shahid_sports.jpg" group-title="Al Kass Sports",Shahid Sports 5 HD - شاهد الرياضية 5
+https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd
+
 # ==============================================================================
 # Bouquet: 08_arab_sports.m3u
 # ==============================================================================
