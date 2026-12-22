@@ -1180,6 +1180,18 @@ https://blcco.linkip.org/live/3453_.m3u8;;dramalive://live_tv_panel_3be9ec6c73ec
 #EXTINF:-1 tvg-id="Thmanyah3.shd" tvg-country="SA" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d.png" group-title="Al Kass Sports",Thmanyah 3 HD - ثمانية الرياضية 3
 dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=0;;dramalive://live_tv_panel_dd37ff862b7845bd1dbe86c6e2b6cc1d?server=1;;https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT3/wv-pr/manifest.mpd
 
+#EXTINF:-1 tvg-id="FIFAPlus.shd" tvg-language="ar" tvg-logo="https://shahid.mbc.net/mediaObject/bd062588-a18c-45bb-9b4a-ca5d902acf29?height=200&width=200" group-title="Al Kass Sports",FIFA+ HD (Shahid) - فيفا بلس
+https://c78b2b245115439fa65004296fd1d93d.mediatailor.eu-west-1.amazonaws.com/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/bitmovin-prod-live-apps/live/bitmovin-fifa-plus/cbf387ad92f13b24a3be8a5c99e77835/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264;;dramalive://live_tv_panel_b478fac47dc44f890400a50cd57d461f?server=0
+
+#EXTINF:-1 tvg-id="MBCActionSport.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_mbcaction.png" group-title="Al Kass Sports",MBC Action HD - إم بي سي أكشن
+dramalive://live_tv_mbcaction?server=0;;dramalive://live_tv_mbcaction?server=1;;dramalive://live_tv_mbcaction?server=2;;dramalive://live_tv_mbcaction?server=3;;dramalive://live_tv_mbcaction?server=4;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-action/3007f5732620780793251011859500a0/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCMasr2Sport.shd" tvg-language="ar" tvg-logo="https://i.imgur.com/1sM0bG8.png" group-title="Al Kass Sports",MBC Masr 2 HD - إم بي سي مصر 2
+dramalive://live_tv_mbcmasr2?server=0;;dramalive://live_tv_mbcmasr2?server=1;;dramalive://live_tv_mbcmasr2?server=2;;dramalive://live_tv_mbcmasr2?server=3;;dramalive://live_tv_mbcmasr2?server=4
+
+#EXTINF:-1 tvg-id="MBCPlusPower.shd" tvg-language="ar" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_dec203cfd83680dbca3a0c650292b55d.png" group-title="Al Kass Sports",MBC PLUS POWER HD - إم بي سي بلس باور
+dramalive://live_tv_panel_dec203cfd83680dbca3a0c650292b55d?server=0
+
 # ==============================================================================
 # Bouquet: 08_arab_sports.m3u
 # ==============================================================================
