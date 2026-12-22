@@ -1,0 +1,36 @@
+name: Auto Update Emergency Fallbacks & Broken Channel Alerts
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Update emergency_fallbacks.json & check broken channels
+        env:
+          FIREBASE_DB_URL: ${{ secrets.FIREBASE_DB_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/update_fallbacks.py
+
+      - name: Commit and push updated emergency_fallbacks.json
+        run: |
+          git config user.name "Annes IPTV Bot"
+          git config user.email "bot@annes-iptv.local"
+          git add emergency_fallbacks.json
+          git diff --cached --quiet || git commit -m "chore: auto-update emergency_fallbacks.json"
+          git push
