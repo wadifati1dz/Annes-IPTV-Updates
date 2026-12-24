@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T04:53:37Z",
-  "count": 600,
+  "updated_at": "2026-12-24T13:16:12Z",
+  "count": 578,
   "channels": {
     "amou yazid tv": [
       "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8"
@@ -29,29 +29,35 @@
     "onetv.dz@sd": [
       "http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8"
     ],
-    "chada tv": [
-      "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8"
+    "tv2": [
+      "http://185.9.2.18/chid_347/index.m3u8"
     ],
-    "chadatv.ma@sd": [
-      "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8"
+    "tv2.dz@sd": [
+      "http://185.9.2.18/chid_347/index.m3u8"
     ],
-    "medi1tv afrique": [
-      "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8"
+    "arryadia": [
+      "http://149.100.11.252:8000/play/a065/index.m3u8"
     ],
-    "medi1tvafrique.ma@sd": [
-      "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8"
+    "arryadia.ma@sd": [
+      "http://149.100.11.252:8000/play/a065/index.m3u8"
     ],
-    "medi1tv arabic": [
-      "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8"
+    "aghapy tv": [
+      "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8"
     ],
-    "medi1tvarabic.ma@sd": [
-      "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8"
+    "aghapytv.eg@sd": [
+      "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8"
     ],
-    "cbc drama": [
-      "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8"
+    "atvsat": [
+      "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8"
     ],
-    "cbcdrama.eg@sd": [
-      "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8"
+    "atvsat.us@sd": [
+      "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8"
+    ],
+    "cbc sofra": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8"
+    ],
+    "cbcsofra.eg@sd": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8"
     ],
     "el radio 9090 fm": [
       "https://9090video.mobtada.com/hls/stream.m3u8"
@@ -59,23 +65,17 @@
     "elradio9090fm.eg@sd": [
       "https://9090video.mobtada.com/hls/stream.m3u8"
     ],
-    "koogi tv": [
-      "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
+    "elbeshara gtv": [
+      "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8"
     ],
-    "koogitv.eg@sd": [
-      "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
+    "elbesharagtv.us@sd": [
+      "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8"
     ],
-    "mbc masr": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
+    "mbc 1 egypt": [
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8"
     ],
-    "mbcmasr.eg@sd": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8"
-    ],
-    "mbc masr drama": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
-    ],
-    "mbcmasrdrama.sa@sd": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
+    "mbc1egypt.eg@hd": [
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8"
     ],
     "mix one": [
       "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8"
@@ -83,29 +83,17 @@
     "mixone.eg@sd": [
       "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8"
     ],
-    "al rayyan tv": [
-      "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8"
+    "alkass eight": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8"
     ],
-    "alrayyantv.qa@sd": [
-      "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8"
+    "alkasseight.qa@sd": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8"
     ],
-    "alkass four": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8"
+    "alkass one": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
     ],
-    "alkassfour.qa@sd": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8"
-    ],
-    "alkass seven": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8"
-    ],
-    "alkassseven.qa@sd": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8"
-    ],
-    "alkass shoof 3": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8"
-    ],
-    "alkassshoof3.qa@sd": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8"
+    "alkassone.qa@sd": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
     ],
     "baraem": [
       "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8"
@@ -113,17 +101,35 @@
     "baraem.qa@sd": [
       "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8"
     ],
-    "bein movies 1 premiere": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
+    "bein movies 4 family": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
     ],
-    "beinmovies1premiere.qa@sd": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
+    "beinmovies4family.qa@sd": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
     ],
-    "bein sports xtra 4": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8"
+    "bein sports news": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8"
     ],
-    "beinsportsxtra4.qa@sd": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8"
+    "beinsportsnews.qa@sd": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8"
+    ],
+    "bein sports xtra 1": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8"
+    ],
+    "beinsportsxtra1.qa@sd": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8"
+    ],
+    "bein sports xtra 5": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8"
+    ],
+    "beinsportsxtra5.qa@sd": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8"
+    ],
+    "qatar television 2": [
+      "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8"
+    ],
+    "qatartelevision2.qa@sd": [
+      "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8"
     ],
     "abdulmajeed abdullah": [
       "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8"
@@ -131,41 +137,47 @@
     "abdulmajeedabdullah.sa@sd": [
       "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8"
     ],
-    "al ekhbariya": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8"
+    "al alam al yawm": [
+      "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8"
     ],
-    "alekhbariya.sa@sd": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8"
+    "alalamalyawm.sa@sd": [
+      "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8"
     ],
-    "asharq documentary": [
-      "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8"
+    "atfal mawaheb tv": [
+      "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8"
     ],
-    "asharqdocumentary.sa@sd": [
-      "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8"
+    "atfalmawahebtv.sa@sd": [
+      "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8"
     ],
-    "asharq radio": [
-      "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
+    "holy quran radio": [
+      "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
     ],
-    "asharqradio.sa@sd": [
-      "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
+    "holyquranradio.sa@sd": [
+      "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
     ],
-    "fairuz": [
-      "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8"
+    "lbc": [
+      "http://185.9.2.18/chid_327/index.m3u8"
     ],
-    "fairuz.sa@hd": [
-      "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8"
+    "lbc.sa@sd": [
+      "http://185.9.2.18/chid_327/index.m3u8"
     ],
-    "jeddah radio": [
-      "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8"
+    "majid al mohandis": [
+      "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8"
     ],
-    "jeddahradio.sa@sd": [
-      "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8"
+    "majidalmohandis.sa@sd": [
+      "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8"
     ],
-    "maraya": [
-      "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8"
+    "makkah tv": [
+      "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8"
     ],
-    "maraya.sa@hd": [
-      "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8"
+    "makkahtv.sa@sd": [
+      "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8"
+    ],
+    "movies action": [
+      "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8"
+    ],
+    "moviesaction.sa@sd": [
+      "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8"
     ],
     "movies thriller": [
       "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8"
@@ -173,35 +185,29 @@
     "moviesthriller.sa@sd": [
       "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8"
     ],
-    "rotana classic": [
-      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
-    ],
-    "rotanaclassic.sa@sd": [
-      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
-    ],
     "al mashhad": [
       "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]"
     ],
     "almashhad.ae@sd": [
       "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]"
     ],
-    "al yaum tv": [
-      "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8"
+    "al sharqiya min kabla": [
+      "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8"
     ],
-    "alyaumtv.ae@sd": [
-      "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8"
+    "alsharqiyaminkabla.ae@sd": [
+      "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8"
     ],
-    "cinema 1": [
-      "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8"
+    "al wousta tv": [
+      "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8"
     ],
-    "cinema1.ae@sd": [
-      "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8"
+    "alwoustatv.ae@sd": [
+      "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8"
     ],
-    "mbc power": [
-      "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8"
+    "fatafeat": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8"
     ],
-    "mbcpluspower.ae@sd": [
-      "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8"
+    "fatafeat.ae@sd": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8"
     ],
     "sharjah 2": [
       "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8"
@@ -209,121 +215,113 @@
     "sharjah2.ae@sd": [
       "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8"
     ],
-    "5max": [
-      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8"
+    "sharjah radio quran": [
+      "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8"
     ],
-    "5max.il@sd": [
-      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8"
+    "sharjahradioquran.ae@sd": [
+      "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8"
     ],
-    "american ninja warrior": [
-      "https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior"
+    "5gold": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8"
     ],
-    "americanninjawarrior.us@sd": [
-      "https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior"
+    "5gold.il@sd": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8"
     ],
-    "arena4": [
-      "http://88.212.7.14/live/arena4/index.m3u8"
+    "5plus": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8"
     ],
-    "arena4.hu@sd": [
-      "http://88.212.7.14/live/arena4/index.m3u8"
+    "5plus.il@sd": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8"
     ],
-    "bein sports 1": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+    "acc digital network": [
+      "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8"
     ],
-    "beinsports1.qa@mena": [
-      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+    "accdigitalnetwork.us@sd": [
+      "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8"
     ],
-    "bein sports 2 turk": [
-      "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+    "america sports": [
+      "http://200.50.155.180:8010/play/a0h0d/index.m3u8"
     ],
-    "beinsports2turk.tr@sd": [
-      "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+    "americasports.ar@sd": [
+      "http://200.50.155.180:8010/play/a0h0d/index.m3u8"
     ],
-    "bellator mma": [
-      "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8"
+    "bein sports 7": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8"
     ],
-    "bellatormma.us@sd": [
-      "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8"
+    "beinsports7.qa@mena": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8"
     ],
-    "bicolor": [
-      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8"
+    "bein sports xtra": [
+      "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
     ],
-    "bicolorplus.pe@sd": [
-      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8"
+    "beinsportsxtra.us@sd": [
+      "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
     ],
-    "billiard tv": [
-      "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8"
+    "bicolor premium 3": [
+      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8"
     ],
-    "billiardtv.us@sd": [
-      "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8"
+    "bicolorpluspremium3.pe@sd": [
+      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8"
     ],
-    "cdn deportes": [
-      "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8"
+    "bicolor premium": [
+      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8"
     ],
-    "cdndeportes.do@sd": [
-      "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8"
+    "bicolorpluspremium.pe@sd": [
+      "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8"
     ],
-    "dazn 3 spain": [
-      "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8"
+    "cricket gold": [
+      "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8"
     ],
-    "dazn3.uk@spain": [
-      "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8"
+    "cricketgold.au@sd": [
+      "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8"
     ],
-    "diema sport": [
-      "https://cdn.bulgariatv.workers.dev/diemasport.m3u8"
+    "dazn combat": [
+      "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
     ],
-    "diemasport.bg@sd": [
-      "https://cdn.bulgariatv.workers.dev/diemasport.m3u8"
+    "dazncombat.uk@sd": [
+      "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
     ],
-    "el canal del futbol": [
-      "http://186.33.57.100:8000/play/a2bk/index.m3u8"
+    "dazn f1": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8"
     ],
-    "elcanaldelfutbol.ec@sd": [
-      "http://186.33.57.100:8000/play/a2bk/index.m3u8"
+    "daznf1.uk@spain": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8"
+    ],
+    "dd sports": [
+      "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+    ],
+    "ddsports.in@sd": [
+      "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+    ],
+    "equidia": [
+      "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8"
+    ],
+    "equidia.fr@sd": [
+      "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8"
     ],
     "espn 2": [
-      "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
-      "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
+      "http://23.237.104.27:8080/USA_ESPN2/index.m3u8"
     ],
     "espn2.us@sd": [
       "http://23.237.104.27:8080/USA_ESPN2/index.m3u8"
     ],
-    "espn2.us@hd": [
-      "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
+    "espn 2 latin america colombia": [
+      "http://38.211.118.56:50002/play/a0fa/index.m3u8"
     ],
-    "espn": [
-      "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
-      "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+    "espn2latinamerica.us@colombia": [
+      "http://38.211.118.56:50002/play/a0fa/index.m3u8"
     ],
-    "espn.us@sd": [
-      "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+    "eurosport 1 italy": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8"
     ],
-    "espn.us@hd": [
-      "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+    "eurosport1.fr@italy": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8"
     ],
-    "eurosport 1 germany": [
-      "http://90.183.52.46:4000/play/a06v/index.m3u8"
+    "eurosport 2 italy": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8"
     ],
-    "eurosport1.fr@germany": [
-      "http://90.183.52.46:4000/play/a06v/index.m3u8"
-    ],
-    "eurosport 1 russia": [
-      "https://s7.iptv-24.net/1439/playlist.m3u8"
-    ],
-    "eurosport1.fr@russia": [
-      "https://s7.iptv-24.net/1439/playlist.m3u8"
-    ],
-    "eurosport 1 uk": [
-      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8"
-    ],
-    "eurosport1.fr@uk": [
-      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8"
-    ],
-    "eurosport 2 czechia": [
-      "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8"
-    ],
-    "eurosport2.fr@czechia": [
-      "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8"
+    "eurosport2.fr@italy": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8"
     ],
     "eurosport 2 uk": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8"
@@ -337,47 +335,23 @@
     "eurosport4kczechia.cz@uhd": [
       "http://88.212.15.50/live/esp_4k_atk/playlist.m3u8"
     ],
-    "f1 channel": [
-      "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8"
+    "eurovision sport": [
+      "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
     ],
-    "f1channel.ie@us": [
-      "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8"
+    "eurovisionsport.uk@europe": [
+      "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
     ],
-    "fck lovinderne": [
-      "https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8"
+    "fox": [
+      "http://186.33.57.100:8000/play/a1t9/index.m3u8"
     ],
-    "fcklovinderne.se@dk": [
-      "https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8"
+    "fox.mx@hd": [
+      "http://186.33.57.100:8000/play/a1t9/index.m3u8"
     ],
-    "fifa german": [
-      "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8"
+    "fox central guatemala": [
+      "http://186.33.57.100:8000/play/a2on/index.m3u8"
     ],
-    "fifaplus.uk@german": [
-      "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8"
-    ],
-    "fightbox": [
-      "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
-    ],
-    "fightbox.nl@hd": [
-      "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
-    ],
-    "fite 24 7": [
-      "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8"
-    ],
-    "fite247.us@sd": [
-      "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8"
-    ],
-    "fon tv": [
-      "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8"
-    ],
-    "fontv.ru@hd": [
-      "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8"
-    ],
-    "fox central nicaragua": [
-      "http://186.33.57.100:8000/play/a2r5/index.m3u8"
-    ],
-    "foxcentral.mx@nicaragua": [
-      "http://186.33.57.100:8000/play/a2r5/index.m3u8"
+    "foxcentral.mx@guatemala": [
+      "http://186.33.57.100:8000/play/a2on/index.m3u8"
     ],
     "fox central pamana": [
       "http://186.33.57.100:8000/play/a2oo/index.m3u8"
@@ -385,71 +359,59 @@
     "foxcentral.mx@pamana": [
       "http://186.33.57.100:8000/play/a2oo/index.m3u8"
     ],
-    "fox deportes": [
-      "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8"
+    "fox sports news": [
+      "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8"
     ],
-    "foxdeportes.us@sd": [
-      "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8"
+    "foxsportsnews.au@sd": [
+      "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8"
     ],
-    "futbol": [
-      "http://185.121.1.163:8083/FootballHD/index.m3u8"
+    "fuel tv": [
+      "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8"
     ],
-    "futbol.tj@sd": [
-      "http://185.121.1.163:8083/FootballHD/index.m3u8"
+    "fueltv.pt@emea": [
+      "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8"
     ],
-    "game": [
-      "https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8"
+    "glory kickboxing poland": [
+      "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8"
     ],
-    "gameplus.ca@sd": [
-      "https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8"
+    "glorykickboxing.us@poland": [
+      "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8"
     ],
-    "hbcu go sports": [
-      "https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8"
+    "htspor tv": [
+      "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web"
     ],
-    "hbcugosports.us@sd": [
-      "https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8"
+    "htsportv.tr@sd": [
+      "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web"
     ],
-    "kabaddi 24x7": [
-      "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8"
+    "l1 max": [
+      "http://190.93.224.42/LIGA-1-MAX/index.m3u8"
     ],
-    "kabaddi24x7.in@sd": [
-      "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8"
+    "l1max.pe@sd": [
+      "http://190.93.224.42/LIGA-1-MAX/index.m3u8"
     ],
-    "kozoom tv": [
-      "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8"
+    "like gecko chrome 120 0 0 0 safari 537 36 group title sports m4 sport": [
+      "http://88.212.7.14/live/uatlmvixrr/index.m3u8"
     ],
-    "kozoomtv.fr@sd": [
-      "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8"
+    "m4sport.hu@sd": [
+      "http://88.212.7.14/live/uatlmvixrr/index.m3u8"
     ],
-    "lacrosse tv": [
-      "https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8"
+    "mgg tv": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8"
     ],
-    "lacrossetv.us@sd": [
-      "https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8"
+    "mggtv.fr@sd": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8"
     ],
-    "madeinbo tv": [
-      "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8"
+    "milan tv": [
+      "http://team-tv.co:81/milan/index.m3u8"
     ],
-    "madeinbotv.it@sd": [
-      "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8"
+    "milantv.it@sd": [
+      "http://team-tv.co:81/milan/index.m3u8"
     ],
-    "match premier": [
-      "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
+    "monterrico tv": [
+      "https://h.jcp.live.opencaster.com/play_src/index.m3u8"
     ],
-    "matchpremier.ru@sd": [
-      "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
-    ],
-    "mnb sport": [
-      "https://live.mnb.mn/hls/mnb_sport.stream.m3u8"
-    ],
-    "mnbsport.mn@sd": [
-      "https://live.mnb.mn/hls/mnb_sport.stream.m3u8"
-    ],
-    "nba antenaplay": [
-      "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ],
-    "nbaantenaplay.ro@sd": [
-      "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    "monterricotv.pe@sd": [
+      "https://h.jcp.live.opencaster.com/play_src/index.m3u8"
     ],
     "nba tv": [
       "http://23.237.104.106:8080/USA_NBA/index.m3u8"
@@ -457,71 +419,51 @@
     "nbatv.us@sd": [
       "http://23.237.104.106:8080/USA_NBA/index.m3u8"
     ],
-    "orf sport": [
-      "https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8"
+    "nhl network": [
+      "https://nhl-firetv.amagi.tv/playlist.m3u8"
     ],
-    "orfsportplus.at@sd": [
-      "https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8"
+    "nhlnetwork.us@sd": [
+      "https://nhl-firetv.amagi.tv/playlist.m3u8"
     ],
-    "ovacion tv": [
-      "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8"
+    "nhra tv": [
+      "https://d265y4sk8257lt.cloudfront.net/nh.m3u8"
     ],
-    "ovaciontv.pe@sd": [
-      "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8"
+    "nhratv.us@sd": [
+      "https://d265y4sk8257lt.cloudfront.net/nh.m3u8"
     ],
-    "pbr ridepass": [
-      "https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8"
+    "pac 12 insider": [
+      "https://pac12-firetv.amagi.tv/playlist.m3u8"
     ],
-    "pbrridepass.us@sd": [
-      "https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8"
+    "pac12insider.us@sd": [
+      "https://pac12-firetv.amagi.tv/playlist.m3u8"
     ],
-    "pfl mma": [
-      "https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8"
+    "pluto tv handboll highlights": [
+      "https://jmp2.uk/plu-68dfa3e2cc3c6cd904052c41.m3u8"
     ],
-    "pflmma.us@sd": [
-      "https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8"
+    "plutotvhandbollhighlights.se@se": [
+      "https://jmp2.uk/plu-68dfa3e2cc3c6cd904052c41.m3u8"
     ],
-    "pluto tv esportes": [
-      "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8"
+    "pluto tv snooker 900": [
+      "https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8",
+      "https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8"
     ],
-    "plutotvesportes.us@br": [
-      "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8"
+    "plutotvsnooker900.se@se": [
+      "https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8"
     ],
-    "pluto tv snooker 900 no": [
-      "https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8"
+    "plutotvsnooker900.us@ca": [
+      "https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8"
     ],
-    "plutotvsnooker900.se@no": [
-      "https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8"
+    "pluto tv sport": [
+      "https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8"
     ],
-    "pluto tv sport no": [
-      "https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8"
+    "plutotvsport.de@it": [
+      "https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8"
     ],
-    "plutotvsport.se@no": [
-      "https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8"
+    "prime": [
+      "https://cdn.bestream.io/prime/prime.m3u8"
     ],
-    "pokergo": [
-      "https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8"
-    ],
-    "pokergo.us@us": [
-      "https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8"
-    ],
-    "premier sports 2": [
-      "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-    ],
-    "premiersports2.ph@sd": [
-      "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-    ],
-    "premier sports": [
-      "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-    ],
-    "premiersports.ph@sd": [
-      "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-    ],
-    "prima sport 5": [
-      "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8"
-    ],
-    "primasport5.ro@hd": [
-      "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8"
+    "prime.sy@hd": [
+      "https://cdn.bestream.io/prime/prime.m3u8"
     ],
     "racer international": [
       "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8"
@@ -529,137 +471,131 @@
     "racerinternational.pl@fast": [
       "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8"
     ],
-    "racer select": [
-      "https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8"
+    "real madrid tv english": [
+      "http://88.212.15.50/live/real_madrid_tv/index.m3u8"
     ],
-    "racerselect.us@sd": [
-      "https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8"
+    "realmadridtvenglish.es@sd": [
+      "http://88.212.15.50/live/real_madrid_tv/index.m3u8"
     ],
-    "realitatea sportiva": [
-      "https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8"
+    "red bull tv": [
+      "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
     ],
-    "realitateasportiva.ro@sd": [
-      "https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8"
+    "red bull tv es": [
+      "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8"
     ],
-    "red bull tv br": [
-      "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
+    "redbulltv.at@es": [
+      "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8"
     ],
-    "redbulltv.at@br": [
-      "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
+    "redbulltv.at@sd": [
+      "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
     ],
-    "red bull tv uk": [
-      "https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8"
+    "red bull tv us": [
+      "https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8"
     ],
-    "redbulltv.at@uk": [
-      "https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8"
+    "redbulltv.at@us": [
+      "https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8"
     ],
-    "rev n action": [
-      "https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8"
+    "right now tv": [
+      "https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8"
     ],
-    "revnaction.us@sd": [
-      "https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8"
+    "rightnowtv.us@sd": [
+      "https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8"
     ],
-    "slopes tv": [
-      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241"
+    "setanta sports georgia": [
+      "http://85.117.61.84/setanta2/index.m3u8"
     ],
-    "slopestv.us@sd": [
-      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241"
+    "setantasportsplusgeorgia.ge@sd": [
+      "http://85.117.61.84/setanta2/index.m3u8"
     ],
-    "sos kanal plus": [
-      "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8"
+    "like gecko chrome 130 0 0 0 safari 537 36 group title sports spiler 2": [
+      "http://88.212.7.14/live/spiler2/index.m3u8"
     ],
-    "soskanalplus.rs@sd": [
-      "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8"
+    "spiler2.hu@sd": [
+      "http://88.212.7.14/live/spiler2/index.m3u8"
     ],
-    "like gecko chrome 124 0 0 0 safari 537 36 group title sports sport2": [
-      "http://88.212.15.50/live/test_sport_2/playlist.m3u8"
+    "like gecko chrome 120 0 0 0 safari 537 36 group title sports sport 2": [
+      "http://88.212.7.14/live/sport2_hun/index.m3u8"
     ],
-    "sport2.cz@sd": [
-      "http://88.212.15.50/live/test_sport_2/playlist.m3u8"
+    "sport2.hu@sd": [
+      "http://88.212.7.14/live/sport2_hun/index.m3u8"
     ],
-    "sport extra": [
-      "http://91.235.165.117:8001/play/a087/index.m3u8"
+    "sport": [
+      "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8"
     ],
-    "sportextra.ro@sd": [
-      "http://91.235.165.117:8001/play/a087/index.m3u8"
+    "sport.sk@sd": [
+      "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8"
     ],
-    "sportitalia solocalcio": [
-      "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8"
+    "swerve combat": [
+      "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
     ],
-    "sportitaliasolocalcio.it@sd": [
-      "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8"
+    "swervecombat.us@sd": [
+      "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
     ],
-    "sportsgrid": [
-      "https://sportsgrid-tribal.amagi.tv/playlist.m3u8"
+    "tennis channel 2": [
+      "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8"
     ],
-    "sportsgrid.us@sd": [
-      "https://sportsgrid-tribal.amagi.tv/playlist.m3u8"
+    "tennischannel2.us@sd": [
+      "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8"
     ],
-    "tennis channel": [
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8"
+    "turf movil": [
+      "https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id="
     ],
-    "tennischannel.us@sd": [
-      "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8"
+    "turfmovil.cl@sd": [
+      "https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id="
     ],
-    "tjk tv": [
-      "https://tjktv-live.tjk.org/tjktv.m3u8"
+    "tv4 hockey": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8"
     ],
-    "tjktv.tr@sd": [
-      "https://tjktv-live.tjk.org/tjktv.m3u8"
+    "tv4hockey.se@sd": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8"
     ],
-    "trt spor yildiz": [
-      "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor"
+    "tvs bowling network": [
+      "https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8"
     ],
-    "trtsporyildiz.tr@sd": [
-      "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor"
+    "tvsbowlingnetwork.us@sd": [
+      "https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8"
     ],
-    "tudn": [
-      "https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8"
+    "tvs women sports": [
+      "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8"
     ],
-    "tudn.us@sd": [
-      "https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8"
+    "tvswomensports.us@sd": [
+      "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8"
     ],
-    "turkmenistan sport": [
-      "https://alpha.tv.online.tm/hls/ch004.m3u8"
+    "tyc sports usa": [
+      "http://45.170.130.224:8000/play/a020/index.m3u8"
     ],
-    "turkmenistansport.tm@sd": [
-      "https://alpha.tv.online.tm/hls/ch004.m3u8"
+    "tycsportsusa.ar@sd": [
+      "http://45.170.130.224:8000/play/a020/index.m3u8"
     ],
-    "tv4 motor": [
-      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8"
+    "v sport vinter": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8"
     ],
-    "tv4motor.se@sd": [
-      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8"
+    "vsportvinter.se@sd": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8"
     ],
-    "tv4 sport 4": [
-      "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8"
+    "win futbol": [
+      "http://190.61.42.218:9000/play/a01s/index.m3u8"
     ],
-    "tv4sportlive4.se@sd": [
-      "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8"
+    "winplusfutbol.co@sd": [
+      "http://190.61.42.218:9000/play/a01s/index.m3u8"
     ],
-    "unbeaten": [
-      "https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8"
+    "world of freesports": [
+      "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8"
     ],
-    "unbeaten.us@sd": [
-      "https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8"
+    "worldoffreesports.de@sd": [
+      "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8"
     ],
-    "vtv6": [
-      "https://dethich.pw/vtv6/index.m3u8"
+    "xfc tv": [
+      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247"
     ],
-    "vtv6.vn@hd": [
-      "https://dethich.pw/vtv6/index.m3u8"
+    "xfctv.us@sd": [
+      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247"
     ],
-    "vtv plus": [
-      "http://186.33.57.100:8000/play/a1st/index.m3u8"
+    "yes network": [
+      "http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8"
     ],
-    "vtvplus.uy@sd": [
-      "http://186.33.57.100:8000/play/a1st/index.m3u8"
-    ],
-    "world poker tour": [
-      "https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8"
-    ],
-    "worldpokertour.us@us": [
-      "https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8"
+    "yesnetwork.us@sd": [
+      "http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8"
     ],
     "ziggo sport 2": [
       "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8"
@@ -667,23 +603,17 @@
     "ziggosport2.nl@hd": [
       "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8"
     ],
-    "ziggo sport 3": [
-      "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8"
+    "ziggo sport": [
+      "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8"
     ],
-    "ziggosport3.nl@hd": [
-      "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8"
+    "ziggosport.nl@sd": [
+      "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8"
     ],
-    "ziggo sport 4": [
-      "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8"
+    "4tv news": [
+      "https://cdn.pishow.tv/ott/live/1007/master.m3u8"
     ],
-    "ziggosport4.nl@hd": [
-      "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8"
-    ],
-    "ziggo sport 5": [
-      "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8"
-    ],
-    "ziggosport5.nl@hd": [
-      "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8"
+    "4tvnews.in@sd": [
+      "https://cdn.pishow.tv/ott/live/1007/master.m3u8"
     ],
     "6pr": [
       "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8"
@@ -691,45 +621,65 @@
     "6pr.au@sd": [
       "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8"
     ],
+    "6 tv telugu": [
+      "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8"
+    ],
+    "6tvtelugu.in@sd": [
+      "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8"
+    ],
+    "10 tv": [
+      "https://mumbai-edge.smartplaytv.in/10TV/index.m3u8"
+    ],
+    "10tv.in@sd": [
+      "https://mumbai-edge.smartplaytv.in/10TV/index.m3u8"
+    ],
+    "24 7 canal de noticias": [
+      "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8"
+    ],
+    "247canaldenoticias.ar@sd": [
+      "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8"
+    ],
     "24 news": [
       "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8"
     ],
     "24newshd.pk@sd": [
       "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8"
     ],
-    "abc news": [
-      "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
-      "https://stream.ottlive.co.in/abcnews/index.m3u8"
+    "365 news": [
+      "https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8"
     ],
-    "abcnews.au@sydney": [
-      "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
+    "365news.pk@sd": [
+      "https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8"
+    ],
+    "a news": [
+      "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8"
+    ],
+    "anews.tr@sd": [
+      "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8"
+    ],
+    "abc news": [
+      "https://stream.ottlive.co.in/abcnews/index.m3u8"
     ],
     "abcnews.in@sd": [
       "https://stream.ottlive.co.in/abcnews/index.m3u8"
     ],
-    "abc news 10": [
-      "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8"
+    "abc news 4": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8"
     ],
-    "abcnewslive10.us@sd": [
-      "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8"
+    "abcnewslive4.us@sd": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8"
     ],
-    "abp ananda": [
-      "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8"
+    "abc news 7": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8"
     ],
-    "abpananda.in@sd": [
-      "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8"
+    "abcnewslive7.us@sd": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8"
     ],
-    "abp ganga": [
-      "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8"
+    "abc news 9": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8"
     ],
-    "abpganga.in@sd": [
-      "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8"
-    ],
-    "actualidad 360": [
-      "https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8"
-    ],
-    "actualidad360.es@sd": [
-      "https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8"
+    "abcnewslive9.us@sd": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8"
     ],
     "adn 40": [
       "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8"
@@ -737,17 +687,23 @@
     "adn40.mx@sd": [
       "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8"
     ],
-    "adn tv": [
-      "https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8"
-    ],
-    "adntv.cl@sd": [
-      "https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8"
-    ],
     "africa 24": [
       "https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8"
     ],
     "africa24.fr@sd": [
       "https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8"
+    ],
+    "aj net news": [
+      "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8"
+    ],
+    "ajnetnews.in@sd": [
+      "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8"
+    ],
+    "akhon kolkata": [
+      "https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8"
+    ],
+    "akhonkolkata.in@sd": [
+      "https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8"
     ],
     "al araby tv": [
       "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8"
@@ -755,17 +711,23 @@
     "alarabytv.qa@sd": [
       "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8"
     ],
+    "al iraqia news": [
+      "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8"
+    ],
+    "aliraqianews.iq@sd": [
+      "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8"
+    ],
     "al jazeera mubasher broadcast 2": [
       "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8"
     ],
     "aljazeeramubasherbroadcast2.qa@sd": [
       "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8"
     ],
-    "al sharqiya news": [
-      "https://indexforce.com/newshighres/mystream/playlist.m3u8"
+    "al najah news": [
+      "https://streaming.najah.edu:8443/hls/AlNajah.m3u8"
     ],
-    "alsharqiyanews.iq@sd": [
-      "https://indexforce.com/newshighres/mystream/playlist.m3u8"
+    "alnajahnews.ps@sd": [
+      "https://streaming.najah.edu:8443/hls/AlNajah.m3u8"
     ],
     "alert tv": [
       "https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8"
@@ -773,29 +735,17 @@
     "alerttv.gr@sd": [
       "https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8"
     ],
-    "alhaqeqa aldawlia": [
-      "https://ghaasiflu.online/alhqeqa/index.m3u8"
-    ],
-    "alhaqeqaaldawlia.jo@sd": [
-      "https://ghaasiflu.online/alhqeqa/index.m3u8"
-    ],
     "alikhbaria syria": [
       "http://185.9.2.18/chid_423/index.m3u8"
     ],
     "alikhbariasyria.sy@sd": [
       "http://185.9.2.18/chid_423/index.m3u8"
     ],
-    "america s voice": [
-      "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8"
+    "amx noticias": [
+      "https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8"
     ],
-    "americasvoice.us@sd": [
-      "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8"
-    ],
-    "anb news": [
-      "https://stream.ottlive.co.in/anb/index.m3u8"
-    ],
-    "anbnews.in@sd": [
-      "https://stream.ottlive.co.in/anb/index.m3u8"
+    "amxnoticias.mx@sd": [
+      "https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8"
     ],
     "anjali tv": [
       "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8"
@@ -803,29 +753,23 @@
     "anjalitv.in@sd": [
       "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8"
     ],
-    "anshun comprehensive news channel": [
-      "https://hplayer1.juyun.tv/camera/154379194.m3u8"
+    "antena 3 cnn": [
+      "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8"
     ],
-    "anshuncomprehensivenewschannel.cn@sd": [
-      "https://hplayer1.juyun.tv/camera/154379194.m3u8"
+    "antena3cnn.ro@hd": [
+      "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8"
     ],
-    "army tv": [
-      "https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8"
+    "apostrophe tv": [
+      "https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8"
     ],
-    "armytv.ua@sd": [
-      "https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8"
+    "apostrophetv.ua@sd": [
+      "https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8"
     ],
-    "as tv": [
-      "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8"
+    "argus news": [
+      "https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8"
     ],
-    "astv.tr@sd": [
-      "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8"
-    ],
-    "asianet news": [
-      "https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8"
-    ],
-    "asianetnews.in@sd": [
-      "https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8"
+    "argusnews.in@sd": [
+      "https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8"
     ],
     "atv": [
       "http://190.93.224.42/ATV-PLUS/index.m3u8"
@@ -833,23 +777,23 @@
     "atvplus.pe@sd": [
       "http://190.93.224.42/ATV-PLUS/index.m3u8"
     ],
-    "bangla jago": [
-      "https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8"
+    "bbc news europe": [
+      "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8"
     ],
-    "banglajago.in@sd": [
-      "https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8"
+    "bbcnews.uk@europe": [
+      "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8"
     ],
-    "baraka television": [
-      "https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8"
+    "belarus 24": [
+      "http://ott-7.sevstar.net/belarus24/index.m3u8"
     ],
-    "barakatelevision.cd@sd": [
-      "https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8"
+    "belarus24.by@sd": [
+      "http://ott-7.sevstar.net/belarus24/index.m3u8"
     ],
-    "big tv": [
-      "https://stream.ottlive.co.in/bigtv/index.m3u8"
+    "bharat24": [
+      "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8"
     ],
-    "bigtv.in@sd": [
-      "https://stream.ottlive.co.in/bigtv/index.m3u8"
+    "bharat24.in@sd": [
+      "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8"
     ],
     "bilyonaryo news channel": [
       "https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8"
@@ -857,11 +801,17 @@
     "bilyonaryonewschannel.ph@sd": [
       "https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8"
     ],
-    "canal 33 tijuana": [
-      "https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8"
+    "cablenoticias": [
+      "http://181.78.211.244:8005/play/a09u/index.m3u8"
     ],
-    "canal33tijuana.mx@sd": [
-      "https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8"
+    "cablenoticias.co@sd": [
+      "http://181.78.211.244:8005/play/a09u/index.m3u8"
+    ],
+    "canal metropolitano de noticias": [
+      "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8"
+    ],
+    "canalmetropolitanodenoticias.br@sd": [
+      "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8"
     ],
     "canal n": [
       "http://38.250.174.39:8199/play/a03o/index.m3u8"
@@ -869,23 +819,29 @@
     "canaln.pe@sd": [
       "http://38.250.174.39:8199/play/a03o/index.m3u8"
     ],
-    "carivision": [
-      "https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8"
+    "cbs news baltimore": [
+      "https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8"
     ],
-    "carivision.do@sd": [
-      "https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8"
+    "cbsnewsbaltimore.us@sd": [
+      "https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8"
     ],
-    "cbs news 24 7": [
-      "https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8"
+    "cbs news colorado": [
+      "https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8"
     ],
-    "cbsnews247.us@sd": [
-      "https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8"
+    "cbsnewscolorado.us@sd": [
+      "https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8"
     ],
-    "cbs news bay area": [
-      "https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8"
+    "cbs news detroit": [
+      "https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8"
     ],
-    "cbsnewsbayarea.us@sd": [
-      "https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8"
+    "cbsnewsdetroit.us@sd": [
+      "https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8"
+    ],
+    "cbs news los angeles": [
+      "https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8"
+    ],
+    "cbsnewslosangeles.us@sd": [
+      "https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8"
     ],
     "cbs news new york": [
       "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8"
@@ -893,11 +849,11 @@
     "cbsnewsnewyork.us@sd": [
       "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8"
     ],
-    "channel 9": [
-      "https://contact.gostreaming.tv/Con-11/index.m3u8"
+    "cbs news sacramento": [
+      "https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8"
     ],
-    "channel9.il@sd": [
-      "https://contact.gostreaming.tv/Con-11/index.m3u8"
+    "cbsnewssacramento.us@sd": [
+      "https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8"
     ],
     "chardikla gurbaani tv": [
       "https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8"
@@ -905,74 +861,56 @@
     "chardiklagurbaanitv.in@sd": [
       "https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8"
     ],
-    "chardikla time tv": [
-      "https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8"
+    "chifeng comprehensive news chanel": [
+      "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8"
     ],
-    "chardiklatimetv.in@sd": [
-      "https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8"
-    ],
-    "cheddar news": [
-      "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8"
-    ],
-    "cheddarnews.us@sd": [
-      "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8"
-    ],
-    "citynews calgary": [
-      "https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8"
-    ],
-    "citynewscalgary.ca@sd": [
-      "https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8"
-    ],
-    "citynews edmonton": [
-      "https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8"
-    ],
-    "citynewsedmonton.ca@sd": [
-      "https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8"
-    ],
-    "citynews toronto": [
-      "https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8"
-    ],
-    "citynewstoronto.ca@sd": [
-      "https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8"
+    "chifengcomprehensivenewschanel.cn@sd": [
+      "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8"
     ],
     "cna.al@sd": [
       "https://live1.mediadesk.al/cnatvlive.m3u8"
     ],
-    "cnbc uk": [
-      "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8"
+    "cnews prime": [
+      "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8"
     ],
-    "cnbcuk.uk@sd": [
-      "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8"
+    "cnewsprime.fr@hd": [
+      "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8"
     ],
-    "cnews": [
-      "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8"
+    "cnn": [
+      "http://212.5.144.156:8080/cnn/index.m3u8"
     ],
-    "cnews.fr@sd": [
-      "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8"
+    "cnn.us@hd": [
+      "http://212.5.144.156:8080/cnn/index.m3u8"
     ],
-    "cnn portugal": [
-      "https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8"
+    "cnn international": [
+      "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
     ],
-    "cnnportugal.pt@sd": [
-      "https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8"
+    "cnninternational.us@europe": [
+      "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
     ],
-    "conecta2tv": [
-      "https://live.obslivestream.com/conecta2/index.m3u8"
+    "cnn originals": [
+      "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8"
     ],
-    "conecta2tv.pe@sd": [
-      "https://live.obslivestream.com/conecta2/index.m3u8"
+    "cnnoriginals.us@sd": [
+      "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8"
     ],
-    "contivision": [
-      "https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8"
+    "cnn turk": [
+      "http://85.117.61.84/cnnturk/index.m3u8"
     ],
-    "contivision.cl@sd": [
-      "https://unlimited6-cl.dps.live/cm/cm.smil/playlist.m3u8"
+    "cnnturk.tr@sd": [
+      "http://85.117.61.84/cnnturk/index.m3u8"
     ],
-    "cosmos tv": [
-      "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+    "corfu channel": [
+      "https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8"
     ],
-    "cosmostv.ar@hd": [
-      "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+    "corfuchannel.gr@sd": [
+      "https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8"
+    ],
+    "crimea 24": [
+      "https://streaming.televizor-24-tochka.ru/live/28.m3u8"
+    ],
+    "crimea24.ru@sd": [
+      "https://streaming.televizor-24-tochka.ru/live/28.m3u8"
     ],
     "crtv news": [
       "https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8"
@@ -986,53 +924,47 @@
     "ctvnakdplus.in@sd": [
       "https://live.legitpro.co.in/ctvnakdplus/index.m3u8"
     ],
-    "dabanga tv": [
-      "https://hls.dabangasudan.org/hls/stream.m3u8"
+    "daily post tv": [
+      "https://stream.ottlive.co.in/dailypost/index.m3u8"
     ],
-    "dabangatv.sd@sd": [
-      "https://hls.dabangasudan.org/hls/stream.m3u8"
+    "dailyposttv.in@sd": [
+      "https://stream.ottlive.co.in/dailypost/index.m3u8"
     ],
-    "like gecko chrome 147 0 0 0 safari 537 36 group title culture news dd mizoram": [
-      "https://fta.ektv.in/live/381/master.m3u8"
+    "like gecko chrome 147 0 0 0 safari 537 36 group title news dnn": [
+      "https://fta.ektv.in/live/592/master.m3u8"
     ],
-    "ddmizoram.in@sd": [
-      "https://fta.ektv.in/live/381/master.m3u8"
+    "dnn.in@sd": [
+      "https://fta.ektv.in/live/592/master.m3u8"
     ],
-    "like gecko chrome 147 0 0 0 safari 537 36 group title news dd news": [
-      "https://fta.ektv.in/live/117/117_0.m3u8"
+    "dotto tv": [
+      "https://live.dottotv.ro/index.m3u8"
     ],
-    "ddnews.in@hd": [
-      "https://fta.ektv.in/live/117/117_0.m3u8"
+    "dottotv.ro@sd": [
+      "https://live.dottotv.ro/index.m3u8"
     ],
-    "de ultimo minuto tv": [
-      "https://soportedvb.click:3620/live/deultimominutomedialive.m3u8"
+    "dw english": [
+      "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8"
     ],
-    "deultimominutotv.do@sd": [
-      "https://soportedvb.click:3620/live/deultimominutomedialive.m3u8"
+    "dw.de@english": [
+      "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8"
     ],
-    "dha": [
-      "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8"
+    "e latin america colombia": [
+      "http://38.134.250.110:8000/play/a00x/index.m3u8"
     ],
-    "dha.tr@sd": [
-      "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8"
+    "elatinamerica.us@colombia": [
+      "http://38.134.250.110:8000/play/a00x/index.m3u8"
     ],
-    "dunya news": [
-      "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8"
+    "ekamra bharat odia": [
+      "https://live.ekamraott.com/bharat/bharat/index.m3u8"
     ],
-    "dunyanews.pk@sd": [
-      "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8"
+    "ekamrabharatodia.in@sd": [
+      "https://live.ekamraott.com/bharat/bharat/index.m3u8"
     ],
-    "dw espanol": [
-      "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8"
+    "ekoturk": [
+      "https://cdn.ekoturk.net/hls/master.m3u8"
     ],
-    "dw.de@espanol": [
-      "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8"
-    ],
-    "ecotel tv": [
-      "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8"
-    ],
-    "ecoteltv.ec@sd": [
-      "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8"
+    "ekoturk.tr@sd": [
+      "https://cdn.ekoturk.net/hls/master.m3u8"
     ],
     "ekushey tv": [
       "https://ekusheyserver.com/etvlivesn.m3u8"
@@ -1040,17 +972,11 @@
     "ekusheytv.bd@sd": [
       "https://ekusheyserver.com/etvlivesn.m3u8"
     ],
-    "el pinguino tv": [
-      "https://redirector.dps.live/hls/pinguinotv/playlist.m3u8"
+    "el centro tv": [
+      "https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8"
     ],
-    "elpinguinotv.cl@sd": [
-      "https://redirector.dps.live/hls/pinguinotv/playlist.m3u8"
-    ],
-    "espace tv": [
-      "https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8"
-    ],
-    "espacetv.gn@sd": [
-      "https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8"
+    "elcentrotv.cl@sd": [
+      "https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8"
     ],
     "etv telangana": [
       "https://d2iclbsmm559pr.cloudfront.net/7dda7e8e5e4a49ff9ac6e6e78a5e6ae0/etv0NXKE.m3u8"
@@ -1058,17 +984,11 @@
     "etvtelangana.in@sd": [
       "https://d2iclbsmm559pr.cloudfront.net/7dda7e8e5e4a49ff9ac6e6e78a5e6ae0/etv0NXKE.m3u8"
     ],
-    "euronews french": [
-      "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8"
+    "euronews hungarian": [
+      "https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8"
     ],
-    "euronewsfrench.fr@sd": [
-      "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8"
-    ],
-    "euronews greek": [
-      "https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8"
-    ],
-    "euronewsgreek.fr@sd": [
-      "https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8"
+    "euronewshungarian.fr@sd": [
+      "https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8"
     ],
     "euronews romania": [
       "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8"
@@ -1076,41 +996,53 @@
     "euronewsromania.ro@sd": [
       "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8"
     ],
-    "europe 1 tv": [
-      "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8"
+    "first channel news": [
+      "https://amtvusdvr.tulix.tv/am3abr/index.m3u8"
     ],
-    "europe1tv.fr@hd": [
-      "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8"
+    "firstchannelnews.am@sd": [
+      "https://amtvusdvr.tulix.tv/am3abr/index.m3u8"
     ],
-    "fox news international": [
-      "http://138.59.177.78:9999/play/a0fx/index.m3u8"
+    "like gecko chrome 147 0 0 0 safari 537 36 group title news first india news": [
+      "https://fta.ektv.in/live/596/master.m3u8"
     ],
-    "foxnewsinternational.us@sd": [
-      "http://138.59.177.78:9999/play/a0fx/index.m3u8"
+    "firstindianews.in@sd": [
+      "https://fta.ektv.in/live/596/master.m3u8"
     ],
-    "fox news radio": [
-      "https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8"
+    "flash haber tv": [
+      "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8"
     ],
-    "foxnewsradio.us@sd": [
-      "https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8"
+    "flashhabertv.tr@sd": [
+      "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8"
     ],
-    "france 24 arabic": [
-      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
+    "franceinfo": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8"
     ],
-    "france24.fr@arabic": [
-      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
+    "franceinfo.fr@sd": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8"
     ],
-    "fresh news": [
-      "http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8"
+    "galaxy tv": [
+      "https://www.galaxytvonline.com/hls/flip/master.m3u8"
     ],
-    "freshnews.kh@sd": [
-      "http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8"
+    "galaxytv.ng@sd": [
+      "https://www.galaxytvonline.com/hls/flip/master.m3u8"
     ],
-    "gb news": [
-      "https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg01076-lightningintern-gbnewsau-samsungau/playlist.m3u8"
+    "giornale radio tv": [
+      "https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8"
     ],
-    "gbnews.uk@sd": [
-      "https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg01076-lightningintern-gbnewsau-samsungau/playlist.m3u8"
+    "giornaleradiotv.it@sd": [
+      "https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8"
+    ],
+    "global india": [
+      "https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8"
+    ],
+    "globalindia.in@sd": [
+      "https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8"
+    ],
+    "globonews": [
+      "http://79.127.238.228:14093"
+    ],
+    "globonews.br@sd": [
+      "http://79.127.238.228:14093"
     ],
     "good news today": [
       "https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8"
@@ -1118,35 +1050,35 @@
     "goodnewstoday.in@sd": [
       "https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8"
     ],
-    "gtc news": [
-      "https://gtc.ottlive.co.in/gtcnews/index.m3u8"
+    "guarantee news": [
+      "https://guaranteenews.in:8443/live/gnews/index.m3u8"
     ],
-    "gtcnews.in@sd": [
-      "https://gtc.ottlive.co.in/gtcnews/index.m3u8"
+    "guaranteenews.in@sd": [
+      "https://guaranteenews.in:8443/live/gnews/index.m3u8"
     ],
-    "guneydogu tv": [
-      "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8"
+    "guardian talk radio": [
+      "https://cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8"
     ],
-    "guneydogutv.tr@sd": [
-      "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8"
+    "guardiantalkradio.bs@sd": [
+      "https://cdn-edge1.streamcomedia.com/abr_tngr969fm/abr-tngr969fm_streams/playlist.m3u8"
     ],
-    "haberturk tv": [
-      "https://tv.ensonhaber.com/haberturk/haberturk.m3u8"
+    "guatevision": [
+      "http://200.115.120.1:8000/play/ca066/index.m3u8"
     ],
-    "haberturktv.tr@sd": [
-      "https://tv.ensonhaber.com/haberturk/haberturk.m3u8"
+    "guatevision.gt@sd": [
+      "http://200.115.120.1:8000/play/ca066/index.m3u8"
+    ],
+    "haber61 tv": [
+      "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8"
+    ],
+    "haber61tv.tr@sd": [
+      "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8"
     ],
     "hamdard tv": [
       "https://tv.hamdardtv.com/hamdard/index.m3u8"
     ],
     "hamdardtv.ca@sd": [
       "https://tv.hamdardtv.com/hamdard/index.m3u8"
-    ],
-    "hch": [
-      "http://190.124.20.69/HCH/index.m3u8"
-    ],
-    "hch.hn@sd": [
-      "http://190.124.20.69/HCH/index.m3u8"
     ],
     "headlines tripura": [
       "https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8"
@@ -1160,41 +1092,47 @@
     "hebinewschannel.cn@sd": [
       "http://pili-live-hls.hebitv.com/hebi/hebi.m3u8"
     ],
+    "hermanas mirabal tv": [
+      "https://fox.hostlagarto.com:8081/hmtv/index.m3u8"
+    ],
+    "hermanasmirabaltv.do@sd": [
+      "https://fox.hostlagarto.com:8081/hmtv/index.m3u8"
+    ],
+    "high news": [
+      "https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8"
+    ],
+    "highnews.in@sd": [
+      "https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8"
+    ],
     "hollywire": [
       "https://bozztv.com/hwotta/playlist/playlist.m3u8"
     ],
     "hollywire.us@sd": [
       "https://bozztv.com/hwotta/playlist/playlist.m3u8"
     ],
-    "i24news hebrew": [
-      "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8"
+    "i24news arabic": [
+      "https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8"
     ],
-    "i24newshebrew.il@sd": [
-      "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8"
+    "i24newsarabic.il@sd": [
+      "https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8"
     ],
-    "icn digital": [
-      "https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8"
+    "i24news english world": [
+      "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8"
     ],
-    "icndigital.hn@sd": [
-      "https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8"
+    "i24newsenglishworld.il@sd": [
+      "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8"
     ],
-    "india ahead": [
-      "https://cdn.pishow.tv/ott/live/269/master.m3u8"
+    "in 24 news": [
+      "https://stream.ottlive.co.in/in24news/index.m3u8"
     ],
-    "indiaahead.in@sd": [
-      "https://cdn.pishow.tv/ott/live/269/master.m3u8"
+    "in24news.in@sd": [
+      "https://stream.ottlive.co.in/in24news/index.m3u8"
     ],
-    "india tv speed news": [
-      "https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8"
+    "india tv": [
+      "https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8"
     ],
-    "indiatvspeednews.in@hd": [
-      "https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8"
-    ],
-    "indywood tv": [
-      "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8"
-    ],
-    "indywoodtv.in@sd": [
-      "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8"
+    "indiatv.in@sd": [
+      "https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8"
     ],
     "inews": [
       "https://cdn.pishow.tv/ott/live/411/master.m3u8"
@@ -1202,41 +1140,47 @@
     "inews.in@sd": [
       "https://cdn.pishow.tv/ott/live/411/master.m3u8"
     ],
-    "like gecko chrome 147 0 0 0 safari 537 36 group title news inh 24x7": [
-      "https://fta.ektv.in/live/99/99_0.m3u8"
+    "iran international": [
+      "https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8"
     ],
-    "inh24x7.in@sd": [
-      "https://fta.ektv.in/live/99/99_0.m3u8"
+    "iraninternational.uk@sd": [
+      "https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8"
     ],
-    "kadak": [
-      "https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8"
+    "irinn": [
+      "https://ncdn.telewebion.ir/irinn/live/playlist.m3u8"
     ],
-    "kadak.in@sd": [
-      "https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8"
+    "irinn.ir@sd": [
+      "https://ncdn.telewebion.ir/irinn/live/playlist.m3u8"
     ],
-    "kannur vision": [
-      "https://stream.logichost.in/kannurvision/live/playlist.m3u8"
+    "j3news tv": [
+      "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
     ],
-    "kannurvision.in@sd": [
-      "https://stream.logichost.in/kannurvision/live/playlist.m3u8"
+    "j3newstv.br@sd": [
+      "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
     ],
-    "karnataka news beat": [
-      "https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8"
+    "jai maharashtra": [
+      "https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8"
     ],
-    "karnatakanewsbeat.in@sd": [
-      "https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8"
+    "jaimaharashtra.in@sd": [
+      "https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8"
     ],
-    "kolkata tv": [
-      "https://cdn.ottlive.co.in/kolkatatv/index.m3u8"
+    "kalinga tv": [
+      "https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8"
     ],
-    "kolkatatv.in@sd": [
-      "https://cdn.ottlive.co.in/kolkatatv/index.m3u8"
+    "kalingatv.in@sd": [
+      "https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8"
     ],
-    "krik tv": [
-      "http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8"
+    "khabar fast": [
+      "https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
     ],
-    "kriktv.ru@sd": [
-      "http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8"
+    "khabarfast.in@sd": [
+      "https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+    ],
+    "kohavision": [
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8"
+    ],
+    "kohavision.xk@sd": [
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8"
     ],
     "ktn news": [
       "https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8"
@@ -1244,17 +1188,35 @@
     "ktnnews.pk@sd": [
       "https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8"
     ],
-    "ktv": [
-      "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8"
+    "kurdistan 24": [
+      "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8"
     ],
-    "ktv.kr@sd": [
-      "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8"
+    "kurdistan24.iq@sd": [
+      "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8"
     ],
-    "latina noticias 24 7": [
-      "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8"
+    "kurdsat news": [
+      "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8"
     ],
-    "latinanoticias247.pe@sd": [
-      "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8"
+    "kurdsatnews.iq@sd": [
+      "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8"
+    ],
+    "lac news 24": [
+      "https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8"
+    ],
+    "lacnews24.it@sd": [
+      "https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8"
+    ],
+    "lenca tv": [
+      "https://lencatelevision.com/hls/stream.m3u8"
+    ],
+    "lencatv.hn@sd": [
+      "https://lencatelevision.com/hls/stream.m3u8"
+    ],
+    "life tv": [
+      "https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8"
+    ],
+    "lifetv.tr@sd": [
+      "https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8"
     ],
     "lingkar tv": [
       "https://lingkartv.my.id/hls/lingkartv.m3u8"
@@ -1268,47 +1230,47 @@
     "livenowfromfox.us@sd": [
       "https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8"
     ],
-    "like gecko chrome 130 0 0 0 safari 537 36 group title news m1": [
-      "http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8"
+    "ln24sa": [
+      "https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8"
     ],
-    "m1.hu@hd": [
-      "http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8"
+    "ln24sa.za@sd": [
+      "https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8"
     ],
-    "ma an tv": [
-      "https://htvmada.mada.ps:4443/maannews/index.m3u8"
+    "lokmat bharat": [
+      "https://stream.ottlive.co.in/lokmatbharat/index.m3u8"
     ],
-    "maantv.ps@sd": [
-      "https://htvmada.mada.ps:4443/maannews/index.m3u8"
+    "lokmatbharat.in@sd": [
+      "https://stream.ottlive.co.in/lokmatbharat/index.m3u8"
     ],
-    "mahua khabar": [
-      "https://cdn.ottlive.co.in/mahuakhabar/index.m3u8"
+    "m nadu tv": [
+      "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8"
     ],
-    "mahuakhabar.in@sd": [
-      "https://cdn.ottlive.co.in/mahuakhabar/index.m3u8"
+    "mnadutv.in@sd": [
+      "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8"
     ],
-    "makan 33": [
-      "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8"
+    "maya tv": [
+      "https://media.streambrothers.com:19360/8036/8036.m3u8"
     ],
-    "makan33.il@sd": [
-      "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8"
+    "mayatv.hn@sd": [
+      "https://media.streambrothers.com:19360/8036/8036.m3u8"
     ],
-    "mathrubhumi news": [
-      "https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8"
+    "medibiztv": [
+      "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8"
     ],
-    "mathrubhuminews.in@sd": [
-      "https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8"
+    "medibiztv.in@sd": [
+      "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8"
     ],
-    "mega news": [
-      "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
+    "mega tv": [
+      "https://www.desde-paraguay.com/mega.m3u8"
     ],
-    "meganews.gr@hd": [
-      "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
+    "megatv.py@sd": [
+      "https://www.desde-paraguay.com/mega.m3u8"
     ],
-    "mihan tv": [
-      "https://iptv.mihantv.com/mihantv/playlist.m3u8"
+    "like gecko chrome 147 0 0 0 safari 537 36 group title news mh 1 news": [
+      "https://fta.ektv.in/live/643/master.m3u8"
     ],
-    "mihantv.ir@sd": [
-      "https://iptv.mihantv.com/mihantv/playlist.m3u8"
+    "mh1news.in@sd": [
+      "https://fta.ektv.in/live/643/master.m3u8"
     ],
     "milenio television": [
       "https://jmp2.uk/plu-652e922db4b047000825f975.m3u8"
@@ -1316,41 +1278,29 @@
     "mileniotelevision.mx@sd": [
       "https://jmp2.uk/plu-652e922db4b047000825f975.m3u8"
     ],
-    "mirame tv": [
-      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1"
+    "national iranian congress tv": [
+      "https://tv.iraniancongress.com/stream/tv.m3u8"
     ],
-    "mirametv.es@sd": [
-      "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1"
+    "nationaliraniancongresstv.us@sd": [
+      "https://tv.iraniancongress.com/stream/tv.m3u8"
     ],
-    "moon tv": [
-      "https://cdn.pishow.tv/ott/live/1121/master.m3u8"
+    "nctv": [
+      "https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8"
     ],
-    "moontv.in@sd": [
-      "https://cdn.pishow.tv/ott/live/1121/master.m3u8"
+    "nctv.cl@sd": [
+      "https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8"
     ],
-    "multivision federal": [
-      "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8"
+    "ndtv 24x7": [
+      "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8"
     ],
-    "multivisionfederal.ar@sd": [
-      "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8"
+    "ndtv24x7.in@sd": [
+      "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8"
     ],
-    "naftemporiki tv": [
-      "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
+    "ndtv rajasthan": [
+      "https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8"
     ],
-    "naftemporikitv.gr@hd": [
-      "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
-    ],
-    "naxatra news hindi": [
-      "https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-    ],
-    "naxatranewshindi.in@sd": [
-      "https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-    ],
-    "ndtv india": [
-      "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8"
-    ],
-    "ndtvindia.in@sd": [
-      "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8"
+    "ndtvrajasthan.in@sd": [
+      "https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8"
     ],
     "ne bharat24": [
       "https://stream.ottlive.co.in/nebharat24/index.m3u8"
@@ -1358,17 +1308,11 @@
     "nebharat24.in@sd": [
       "https://stream.ottlive.co.in/nebharat24/index.m3u8"
     ],
-    "like gecko chrome 147 0 0 0 safari 537 36 group title news ne news": [
-      "https://fta.ektv.in/live/681/master.m3u8"
+    "news 7 tamil": [
+      "https://cdn.pishow.tv/ott/live/1498/master.m3u8"
     ],
-    "nenews.in@sd": [
-      "https://fta.ektv.in/live/681/master.m3u8"
-    ],
-    "news 1st": [
-      "https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8"
-    ],
-    "news1st.in@sd": [
-      "https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8"
+    "news7tamil.in@sd": [
+      "https://cdn.pishow.tv/ott/live/1498/master.m3u8"
     ],
     "news12 long island": [
       "https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8"
@@ -1376,17 +1320,11 @@
     "news12pluslongisland.us@hd": [
       "https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8"
     ],
-    "news18 india": [
-      "https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8"
+    "news12 new york": [
+      "https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8"
     ],
-    "news18india.in@sd": [
-      "https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8"
-    ],
-    "news18 odia": [
-      "https://n18syndication.akamaized.net/bpk-tv/News18_Odia_NW18_MOB/output01/master.m3u8"
-    ],
-    "news18odia.in@sd": [
-      "https://n18syndication.akamaized.net/bpk-tv/News18_Odia_NW18_MOB/output01/master.m3u8"
+    "news12newyork.us@sd": [
+      "https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8"
     ],
     "news18 rajasthan": [
       "https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8"
@@ -1394,89 +1332,93 @@
     "news18rajasthan.in@sd": [
       "https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8"
     ],
-    "news18 tamil nadu": [
-      "https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8"
+    "news18 uttar pradesh uttarakhand": [
+      "https://n18syndication.akamaized.net/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/master.m3u8"
     ],
-    "news18tamilnadu.in@sd": [
-      "https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8"
+    "news18uttarpradeshuttarakhand.in@sd": [
+      "https://n18syndication.akamaized.net/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/master.m3u8"
     ],
-    "news 21": [
-      "https://stream.ottlive.co.in/news21/index.m3u8"
+    "news 24": [
+      "http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8",
+      "https://stream.ottlive.co.in/news24/index.m3u8"
     ],
-    "news21.in@sd": [
-      "https://stream.ottlive.co.in/news21/index.m3u8"
+    "news24.al@sd": [
+      "http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8"
     ],
-    "news bangla": [
-      "https://cdn.pishow.tv/ott/live/10003/master.m3u8"
+    "news24.in@sd": [
+      "https://stream.ottlive.co.in/news24/index.m3u8"
     ],
-    "newslivebangla.in@sd": [
-      "https://cdn.pishow.tv/ott/live/10003/master.m3u8"
+    "like gecko chrome 147 0 0 0 safari 537 36 group title news news 24 mp chhattisgarh": [
+      "https://fta.ektv.in/live/303/master.m3u8"
     ],
-    "news malayalam 24x7": [
-      "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8"
+    "news24mpchhattisgarh.in@sd": [
+      "https://fta.ektv.in/live/303/master.m3u8"
     ],
-    "newsmalayalam24x7.in@sd": [
-      "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8"
+    "news capital gujarat": [
+      "https://newscapital.com/hls/main4/stream.m3u8"
     ],
-    "news only": [
-      "https://newsonly.kableone.com/newsonly/master.m3u8"
+    "newscapitalgujarat.in@sd": [
+      "https://newscapital.com/hls/main4/stream.m3u8"
     ],
-    "newsonly.in@sd": [
-      "https://newsonly.kableone.com/newsonly/master.m3u8"
+    "news of the world arabic": [
+      "https://live.nowtelly.com/now_arabic/live/playlist.m3u8"
     ],
-    "news state mp chg": [
-      "https://jmp2.uk/stvp-IN4000012ML"
+    "newsoftheworld.us@arabic": [
+      "https://live.nowtelly.com/now_arabic/live/playlist.m3u8"
     ],
-    "newsstatempchg.in@sd": [
-      "https://jmp2.uk/stvp-IN4000012ML"
+    "news of the world spanish": [
+      "https://live.nowtelly.com/now_spanish/live/playlist.m3u8"
     ],
-    "newsmax balkans": [
-      "https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8"
+    "newsoftheworld.us@spanish": [
+      "https://live.nowtelly.com/now_spanish/live/playlist.m3u8"
     ],
-    "newsmaxbalkans.ba@sd": [
-      "https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8"
+    "news state up uk": [
+      "https://jmp2.uk/stvp-IN3000846P"
     ],
-    "newsmax tv": [
-      "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8"
+    "newsstateupuk.in@sd": [
+      "https://jmp2.uk/stvp-IN3000846P"
     ],
-    "newsmaxtv.us@sd": [
-      "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8"
+    "news tamil 24x7": [
+      "https://stream.ottlive.co.in/newstamil/index.m3u8"
     ],
-    "newsx": [
-      "https://cdn.pishow.tv/ott/live/1765/master.m3u8"
+    "newstamil24x7.in@sd": [
+      "https://stream.ottlive.co.in/newstamil/index.m3u8"
     ],
-    "newsx.in@sd": [
-      "https://cdn.pishow.tv/ott/live/1765/master.m3u8"
+    "newsmax 2": [
+      "https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8"
     ],
-    "newsx world": [
-      "https://cdn.pishow.tv/ott/live/1049/master.m3u8"
+    "newsmax2.us@sd": [
+      "https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8"
     ],
-    "newsxworld.in@hd": [
-      "https://cdn.pishow.tv/ott/live/1049/master.m3u8"
+    "newsmax spanish": [
+      "https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8"
     ],
-    "nk tv bangla": [
-      "https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8"
+    "newsmaxspanish.us@sd": [
+      "https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8"
     ],
-    "nktvbangla.in@sd": [
-      "https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8"
+    "nortevision": [
+      "http://amaru.dyndns.org:8870/1.m3u8"
     ],
-    "nopola news": [
-      "https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8"
+    "nortevision.es@sd": [
+      "http://amaru.dyndns.org:8870/1.m3u8"
     ],
-    "nopolanews.fi@sd": [
-      "https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8"
+    "noticias rcn": [
+      "https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8"
     ],
-    "noticiero 90 minutos": [
-      "https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8"
+    "noticiasrcn.co@sd": [
+      "https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8"
     ],
-    "noticiero90minutos.co@sd": [
-      "https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8"
+    "novorossiya tv": [
+      "http://31.131.139.253:9002/novoros/index.m3u8"
     ],
-    "nowmedia television spanish": [
-      "https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8"
+    "novorossiyatv.ru@sd": [
+      "http://31.131.139.253:9002/novoros/index.m3u8"
     ],
-    "nowmediatelevision.us@spanish": [
-      "https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8"
+    "nsc9 news": [
+      "https://legitpro.co.in/nsc9/index.m3u8"
+    ],
+    "nsc9news.in@sd": [
+      "https://legitpro.co.in/nsc9/index.m3u8"
     ],
     "ntn24": [
       "https://stream1.bitred.cl/ntn24/index.m3u8"
@@ -1484,41 +1426,23 @@
     "ntn24.co@sd": [
       "https://stream1.bitred.cl/ntn24/index.m3u8"
     ],
-    "oan plus kpvm ld": [
-      "https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8"
+    "palestine al yawm": [
+      "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8"
     ],
-    "oanplus.us@kpvmld": [
-      "https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8"
+    "palestinealyawm.lb@sd": [
+      "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8"
     ],
-    "ocionews tv": [
-      "https://stream.ocionews.com/ocionews/index.m3u8"
+    "pbo": [
+      "http://190.93.224.42/PBO/index.m3u8"
     ],
-    "ocionewstv.es@hd": [
-      "https://stream.ocionews.com/ocionews/index.m3u8"
+    "pbo.pe@sd": [
+      "http://190.93.224.42/PBO/index.m3u8"
     ],
-    "onkar news": [
-      "https://stream.ottlive.co.in/onkarnews/index.m3u8"
+    "prima news": [
+      "https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8"
     ],
-    "onkarnews.in@sd": [
-      "https://stream.ottlive.co.in/onkarnews/index.m3u8"
-    ],
-    "oplot tv khartsyzsk": [
-      "http://31.131.141.195:8000/play/a006/index.m3u8"
-    ],
-    "oplottv.ru@khartsyzsk": [
-      "http://31.131.141.195:8000/play/a006/index.m3u8"
-    ],
-    "payam tv": [
-      "https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8"
-    ],
-    "payamtv.iq@sd": [
-      "https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8"
-    ],
-    "pratham khabar 24x7": [
-      "https://livelegitpro.in/hls2/newstime/index.m3u8"
-    ],
-    "prathamkhabar24x7.in@sd": [
-      "https://livelegitpro.in/hls2/newstime/index.m3u8"
+    "primanews.ro@sd": [
+      "https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8"
     ],
     "prime news": [
       "https://stream.ottlive.co.in/primenews/index.m3u8"
@@ -1526,23 +1450,53 @@
     "primenews.in@sd": [
       "https://stream.ottlive.co.in/primenews/index.m3u8"
     ],
+    "probashi tv news": [
+      "http://158.69.24.53:8080/probashi_tv/index.m3u8"
+    ],
+    "probashitvnews.ca@sd": [
+      "http://158.69.24.53:8080/probashi_tv/index.m3u8"
+    ],
+    "psn canal 45 2": [
+      "https://srspsn2.live/live/livestream.m3u8"
+    ],
+    "psncanal452.mx@sd": [
+      "https://srspsn2.live/live/livestream.m3u8"
+    ],
+    "like gecko chrome 147 0 0 0 safari 537 36 group title news ptc news": [
+      "https://fta.ektv.in/live/182/master.m3u8"
+    ],
+    "ptcnews.in@sd": [
+      "https://fta.ektv.in/live/182/master.m3u8"
+    ],
     "pulse 24": [
       "https://stream.ottlive.co.in/pulse24news/index.m3u8"
     ],
     "pulse24.in@sd": [
       "https://stream.ottlive.co.in/pulse24news/index.m3u8"
     ],
-    "puthiya thalaimurai": [
-      "https://cdn.pishow.tv/ott/live/1261/master.m3u8"
+    "puthiya thalaimurai express": [
+      "https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8"
     ],
-    "puthiyathalaimurai.in@sd": [
-      "https://cdn.pishow.tv/ott/live/1261/master.m3u8"
+    "puthiyathalaimuraiexpress.in@sd": [
+      "https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8"
     ],
-    "quantica tv": [
-      "https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8"
+    "raatdin bangla": [
+      "https://server.playontv.in/raatdinbangla/index.m3u8"
     ],
-    "quanticatv.ar@sd": [
-      "https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8"
+    "raatdinbangla.in@sd": [
+      "https://server.playontv.in/raatdinbangla/index.m3u8"
+    ],
+    "raj news kannada": [
+      "https://cdn.pishow.tv/ott/live/1507/master.m3u8"
+    ],
+    "rajnewskannada.in@sd": [
+      "https://cdn.pishow.tv/ott/live/1507/master.m3u8"
+    ],
+    "raj news malayalam": [
+      "https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8"
+    ],
+    "rajnewsmalayalam.in@sd": [
+      "https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8"
     ],
     "raj news telugu": [
       "https://cdn.pishow.tv/ott/live/279/master.m3u8"
@@ -1550,17 +1504,29 @@
     "rajnewstelugu.in@sd": [
       "https://cdn.pishow.tv/ott/live/279/master.m3u8"
     ],
-    "realitatea tv": [
-      "https://realitatealive.md/tv/rlive.m3u8"
+    "real america s voice kpvm ld": [
+      "https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8"
     ],
-    "realitateatv.md@sd": [
-      "https://realitatealive.md/tv/rlive.m3u8"
+    "realamericasvoice.us@kpvmld": [
+      "https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8"
     ],
-    "reporter": [
-      "http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8"
+    "reporter tv": [
+      "https://cdn.pishow.tv/ott/live/1510/master.m3u8"
     ],
-    "reporter.ua@sd": [
-      "http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8"
+    "reportertv.in@sd": [
+      "https://cdn.pishow.tv/ott/live/1510/master.m3u8"
+    ],
+    "republic tv": [
+      "https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8"
+    ],
+    "republictv.in@sd": [
+      "https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8"
+    ],
+    "republikanews tv": [
+      "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8"
+    ],
+    "republikanewstv.ro@sd": [
+      "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8"
     ],
     "reuters tv": [
       "https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8"
@@ -1568,81 +1534,83 @@
     "reuterstv.us@sd": [
       "https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8"
     ],
+    "rnn dos": [
+      "https://live.obitv.com.do/canal67.m3u8"
+    ],
+    "rnn.do@dos": [
+      "https://live.obitv.com.do/canal67.m3u8"
+    ],
     "rt arabic": [
       "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8"
     ],
     "rtarabic.ru@sd": [
       "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8"
     ],
-    "rt en espanol": [
-      "http://168.196.127.137:6001/play/a0a9/index.m3u8"
+    "russia 24": [
+      "https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8"
     ],
-    "rtenespanol.ru@sd": [
-      "http://168.196.127.137:6001/play/a0a9/index.m3u8"
+    "russia24.ru@sd": [
+      "https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8"
     ],
-    "rudaw tv": [
-      "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8"
+    "sabc lehae": [
+      "https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8"
     ],
-    "rudawtv.iq@sd": [
-      "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8"
+    "sabclehae.za@sd": [
+      "https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8"
     ],
-    "sc currents": [
-      "https://reflect-communitytv.cablecast.tv/live-5/live/stream-3/live.m3u8"
+    "sach bedhadak": [
+      "https://sbnews.nexcdn.online/sbnews/live/index.m3u8"
     ],
-    "sccurrents.us@sd": [
-      "https://reflect-communitytv.cablecast.tv/live-5/live/stream-3/live.m3u8"
+    "sachbedhadak.in@sd": [
+      "https://sbnews.nexcdn.online/sbnews/live/index.m3u8"
     ],
-    "seraj tv": [
-      "https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8"
+    "salaam tv": [
+      "https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8"
     ],
-    "serajtv.ps@sd": [
-      "https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8"
+    "salaamtv.in@sd": [
+      "https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8"
     ],
-    "shams tv": [
-      "https://stream.shams.tv/hls/stream.m3u8"
+    "like gecko chrome 147 0 0 0 safari 537 36 group title news samachar plus 24x7": [
+      "https://fta.ektv.in/live/589/master.m3u8"
     ],
-    "shamstv.iq@sd": [
-      "https://stream.shams.tv/hls/stream.m3u8"
+    "samacharplus24x7.in@sd": [
+      "https://fta.ektv.in/live/589/master.m3u8"
+    ],
+    "sbt news": [
+      "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
+    ],
+    "sbtnews.br@sd": [
+      "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
+    ],
+    "sk 1": [
+      "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8"
+    ],
+    "sk1.ua@sd": [
+      "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8"
     ],
     "sky news arabia": [
-      "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
-      "https://stream.skynewsarabia.com/ott/ott.m3u8"
+      "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8"
     ],
     "skynewsarabia.ae@hd": [
       "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8"
     ],
-    "skynewsarabia.ae@sd": [
-      "https://stream.skynewsarabia.com/ott/ott.m3u8"
+    "sky news arabia vertical": [
+      "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8"
     ],
-    "sochi24": [
-      "http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8"
+    "skynewsarabiavertical.ae@hd": [
+      "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8"
     ],
-    "sochi24.ru@sd": [
-      "http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8"
+    "suvarna news": [
+      "https://streams.tangotv.in/SUVARNANEWS/ORIGIN/index.m3u8"
     ],
-    "suceso tv": [
-      "https://live.enhdtv.com:8081/8060/index.m3u8"
+    "suvarnanews.in@sd": [
+      "https://streams.tangotv.in/SUVARNANEWS/ORIGIN/index.m3u8"
     ],
-    "sucesotv.py@sd": [
-      "https://live.enhdtv.com:8081/8060/index.m3u8"
+    "swaraj express smbc": [
+      "https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8"
     ],
-    "sudarshan news": [
-      "https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8"
-    ],
-    "sudarshannews.in@sd": [
-      "https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8"
-    ],
-    "super express tv": [
-      "https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8"
-    ],
-    "superexpresstv.pl@fast": [
-      "https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8"
-    ],
-    "syri": [
-      "https://stream.syritv.al/live/syritv/playlist.m3u8"
-    ],
-    "syri.al@sd": [
-      "https://stream.syritv.al/live/syritv/playlist.m3u8"
+    "swarajexpresssmbc.in@sd": [
+      "https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8"
     ],
     "syrian news channel": [
       "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8"
@@ -1650,29 +1618,23 @@
     "syriannewschannel.sy@sd": [
       "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8"
     ],
-    "telemoldova": [
-      "https://vdo.ssl-stream.com:3247/stream/play.m3u8"
+    "t news": [
+      "https://cdn.pishow.tv/ott/live/385/master.m3u8"
     ],
-    "telemoldovaplus.ro@sd": [
-      "https://vdo.ssl-stream.com:3247/stream/play.m3u8"
+    "tnews.in@sd": [
+      "https://cdn.pishow.tv/ott/live/385/master.m3u8"
     ],
-    "tgrt haber": [
-      "https://canli.tgrthaber.com/tgrt.m3u8"
+    "telesur": [
+      "http://181.78.211.244:8005/play/a0cc/index.m3u8"
     ],
-    "tgrthaber.tr@sd": [
-      "https://canli.tgrthaber.com/tgrt.m3u8"
+    "telesur.ve@sd": [
+      "http://181.78.211.244:8005/play/a0cc/index.m3u8"
     ],
-    "top news marathi": [
-      "https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8"
+    "trt arabi": [
+      "https://tv-trtarabi.medya.trt.com.tr/master.m3u8"
     ],
-    "topnewsmarathi.in@sd": [
-      "https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8"
-    ],
-    "trailers uk": [
-      "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8"
-    ],
-    "trailers.es@uk": [
-      "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8"
+    "trtarabi.tr@sd": [
+      "https://tv-trtarabi.medya.trt.com.tr/master.m3u8"
     ],
     "trt haber": [
       "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
@@ -1680,59 +1642,47 @@
     "trthaber.tr@sd": [
       "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
     ],
-    "turno": [
-      "https://redirector.dps.live/hls/turno/playlist.m3u8"
+    "turkhaber tv": [
+      "https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8"
     ],
-    "turno.cl@sd": [
-      "https://redirector.dps.live/hls/turno/playlist.m3u8"
+    "turkhabertv.tr@sd": [
+      "https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8"
     ],
-    "tv9 gujarati": [
-      "https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8"
+    "tv5 news": [
+      "https://cdn.pishow.tv/ott/live/387/master.m3u8"
     ],
-    "tv9gujarati.in@sd": [
-      "https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8"
+    "tv5news.in@sd": [
+      "https://cdn.pishow.tv/ott/live/387/master.m3u8"
     ],
-    "tv9 kannada": [
-      "https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8"
+    "tv9 telugu": [
+      "https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8"
     ],
-    "tv9kannada.in@sd": [
-      "https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8"
+    "tv9telugu.in@sd": [
+      "https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8"
     ],
-    "tv9 telemaremma": [
-      "https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8"
+    "tv30 india": [
+      "https://stream.tv30bharat.com/hls/shree/bhattji.m3u8"
     ],
-    "tv9telemaremma.it@hd": [
-      "https://rtmp-live-ingest-us-east-1-universe-dacast-com.akamaized.net/transmuxv1/streams/2095a288-1384-ed2e-5da0-278ccbb72295.m3u8"
+    "tv30india.in@sd": [
+      "https://stream.tv30bharat.com/hls/shree/bhattji.m3u8"
     ],
-    "tv jadran": [
-      "https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8"
+    "tvk stella": [
+      "https://stream.tvkstella.pl/stella/stella.m3u8"
     ],
-    "tvjadran.hr@sd": [
-      "https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8"
+    "tvkstella.pl@sd": [
+      "https://stream.tvkstella.pl/stella/stella.m3u8"
     ],
-    "tv zoom": [
-      "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
+    "tvn24": [
+      "https://edge.essastream.com/vozzmedia/index.m3u8"
     ],
-    "tvzoom.br@sd": [
-      "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
+    "tvn24.do@sd": [
+      "https://edge.essastream.com/vozzmedia/index.m3u8"
     ],
-    "tvn news": [
-      "https://cdn.pishow.tv/ott/live/10010/master.m3u8"
+    "une tv": [
+      "http://45.166.93.156:9999/play/a0jo/index.m3u8"
     ],
-    "tvnnews.in@sd": [
-      "https://cdn.pishow.tv/ott/live/10010/master.m3u8"
-    ],
-    "tvr info": [
-      "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8"
-    ],
-    "tvrinfo.ro@sd": [
-      "https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8"
-    ],
-    "un24": [
-      "https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8"
-    ],
-    "un24.ve@sd": [
-      "https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8"
+    "unetv.hn@sd": [
+      "http://45.166.93.156:9999/play/a0jo/index.m3u8"
     ],
     "unifranz": [
       "https://edge.enhdtv.com/8192/index.m3u8"
@@ -1740,41 +1690,41 @@
     "unifranz.bo@hd": [
       "https://edge.enhdtv.com/8192/index.m3u8"
     ],
-    "vergina tv": [
-      "https://verginanews.gr:8443/hls_live/stream1.m3u8"
+    "vive tv": [
+      "https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8"
     ],
-    "verginatv.gr@sd": [
-      "https://verginanews.gr:8443/hls_live/stream1.m3u8"
+    "vivetv.ar@hd": [
+      "https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8"
     ],
-    "vinh long tv 1": [
-      "https://dethich.pw/thvl1/index.m3u8"
+    "vtv": [
+      "https://sunplay-cdn.bitratelabs.com/live/local-channel/vtv-7a0f24809c234ea78d972b1f336ac1b9/index.m3u8"
     ],
-    "vinhlongtv1.vn@sd": [
-      "https://dethich.pw/thvl1/index.m3u8"
+    "vtv.mv@sd": [
+      "https://sunplay-cdn.bitratelabs.com/live/local-channel/vtv-7a0f24809c234ea78d972b1f336ac1b9/index.m3u8"
     ],
-    "voa tv persian": [
-      "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8"
+    "wsoc now": [
+      "https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8"
     ],
-    "voatvpersian.us@sd": [
-      "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8"
+    "wsocnow.us@sd": [
+      "https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8"
     ],
-    "w14dk d 14 2": [
-      "https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8"
+    "zee 24 ghanta": [
+      "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8"
     ],
-    "w14dkd142.us@sd": [
-      "https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8"
+    "zee24ghanta.in@sd": [
+      "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8"
     ],
-    "welt": [
-      "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+    "zee 24 taas": [
+      "https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8"
     ],
-    "welt.de@sd": [
-      "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+    "zee24taas.in@sd": [
+      "https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8"
     ],
-    "zee 24 kalak": [
-      "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8"
+    "zee delhi ncr haryana": [
+      "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8"
     ],
-    "zee24kalak.in@sd": [
-      "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8"
+    "zeedelhincrharyana.in@sd": [
+      "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8"
     ],
     "zee kannada news": [
       "https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8"
@@ -1782,29 +1732,11 @@
     "zeekannadanews.in@sd": [
       "https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8"
     ],
-    "zee madhya pradesh chhattisgarh": [
-      "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8"
-    ],
-    "zeemadhyapradeshchhattisgarh.in@sd": [
-      "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8"
-    ],
-    "zee punjab haryana himachal": [
-      "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8"
-    ],
-    "zeepunjabharyanahimachal.in@sd": [
-      "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8"
-    ],
     "zee uttar pradesh uttarakhand": [
       "https://duw35ict5q7th.cloudfront.net/index_3.m3u8"
     ],
     "zeeuttarpradeshuttarakhand.in@sd": [
       "https://duw35ict5q7th.cloudfront.net/index_3.m3u8"
-    ],
-    "zillarbarta news": [
-      "https://server.zillarbarta.com/zillarbarta/index.m3u8"
-    ],
-    "zillarbartanews.in@hd": [
-      "https://server.zillarbarta.com/zillarbarta/index.m3u8"
     ]
   }
 }
