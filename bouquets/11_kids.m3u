@@ -45,6 +45,12 @@ http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 tvg-id="4KidsTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://i.imgur.com/507piHp.png" group-title="Kids",4Kids TV HD - قناة فور كيدز الجزائرية
 http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 
+#EXTINF:-1 tvg-id="ToyorAlJanah.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Toyor Al Janah HD - طيور الجنة
+https://www.youtube.com/@toyoraljanahtv/live;;https://www.youtube.com/@toyorlive/live
+
+#EXTINF:-1 tvg-id="ToyorBaby.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Toyor Baby HD - طيور بيبي
+https://www.youtube.com/@toyorbabytv/live;;https://www.youtube.com/@toyorlive/live
+
 #EXTINF:-1 tvg-id="AtfalMawaheb.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/8QG9vJ6.png" group-title="Kids",Atfal & Mawaheb HD - قناة أطفال ومواهب الفضائية
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 
