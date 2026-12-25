@@ -82,11 +82,11 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playli
 #EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+ En Clair HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_color.png?h=100" group-title="France",Canal+ En Clair HD
 http://ar.ycncdn.online/live/106/index.m3u8;;https://vavoo.to/live2/play3/1839597702.m3u8
 #EXTINF:-1 tvg-id="CanalPlusCinema.fr" tvg-name="Canal+ Cinéma HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Cinema_color.png?h=100" group-title="France",Canal+ Cinéma HD
-http://ar.ycncdn.online/live/107/index.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Cin%C3%A9ma.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8;;http://ar.ycncdn.online/live/107/index.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Cin%C3%A9ma.m3u8
 #EXTINF:-1 tvg-id="CanalPlusSport.fr" tvg-name="Canal+ Sport HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Sport_color.png?h=100" group-title="France",Canal+ Sport HD
 https://blcco.linkip.org/live/843_.m3u8;;http://ar.ycncdn.online/live/117/index.m3u8;;https://vavoo.to/live2/play3/1881505779.m3u8
 #EXTINF:-1 tvg-id="CanalPlusFoot.fr" tvg-name="Canal+ Foot HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Foot_color.png?h=100" group-title="France",Canal+ Foot HD
-https://blcco.linkip.org/live/836_.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Foot.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_foot/index.m3u8;;https://blcco.linkip.org/live/836_.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Foot.m3u8
 #EXTINF:-1 tvg-id="CanalPlusKids.fr" tvg-name="Canal+ Kids HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Kids_color.png?h=100" group-title="France",Canal+ Kids HD
 https://blcco.linkip.org/live/848_.m3u8;;http://ar.ycncdn.online/live/110/index.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Kids.m3u8
 #EXTINF:-1 tvg-id="InfosportPlus.fr" tvg-name="INFOSPORT+ HD" tvg-country="FR" tvg-language="fr" group-title="France",INFOSPORT+ HD (Canal+)
@@ -98,11 +98,11 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8;;https://r
 #EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-name="Ciné+ Emotion HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Emotion_color.png?h=100" group-title="France",Ciné+ Émotion HD
 https://vavoo.to/live2/play3/2737270354.m3u8;;https://vavoo.to/live2/play3/4012587463.m3u8;;https://vavoo.to/live2/play3/227860977.m3u8;;https://vavoo.to/live2/play3/1356146615.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_emotion/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePlusFamily.fr" tvg-name="Ciné+ Family HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Famiz_color.png?h=100" group-title="France",Ciné+ Family HD
-https://vavoo.to/live2/play3/2182084046.m3u8;;https://vavoo.to/live2/play3/2755354291.m3u8;;https://vavoo.to/live2/play3/2833341917.m3u8;;https://vavoo.to/live2/play3/3406691536.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_family/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8;;https://vavoo.to/live2/play3/2182084046.m3u8;;https://vavoo.to/live2/play3/2755354291.m3u8;;https://vavoo.to/live2/play3/2833341917.m3u8;;https://vavoo.to/live2/play3/3406691536.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_family/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePlusFestival.fr" tvg-name="Ciné+ Festival HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Club_color.png?h=100" group-title="France",Ciné+ Festival HD
 https://vavoo.to/live2/play3/399822143.m3u8;;https://vavoo.to/live2/play3/2651402557.m3u8;;https://vavoo.to/live2/play3/1800537483.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_festival/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="Ciné+ Classic HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Classic_color.png?h=100" group-title="France",Ciné+ Classic HD
-https://vavoo.to/live2/play3/581219766.m3u8;;https://vavoo.to/live2/play3/3677483481.m3u8;;https://vavoo.to/live2/play3/3342642717.m3u8;;https://vavoo.to/live2/play3/3743809175.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_classic/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8;;https://vavoo.to/live2/play3/581219766.m3u8;;https://vavoo.to/live2/play3/3677483481.m3u8;;https://vavoo.to/live2/play3/3342642717.m3u8;;https://vavoo.to/live2/play3/3743809175.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_classic/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5Monde.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/tv5monde.png" group-title="France",TV5Monde France HD
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_life.png" group-title="Lifestyle",RMC Life HD

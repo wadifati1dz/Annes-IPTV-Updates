@@ -107,10 +107,10 @@ https://jmp2.uk/plu-6971fc6dca441014e4600f2c.m3u8
 https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport1Moto.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Eurosport 1 FR HD - يوروسبورت 1 فرنسا (سباقات الدراجات ولومان)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport2Moto.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_automobile.png" group-title="Auto & Moto",Eurosport 2 FR HD - يوروسبورت 2 فرنسا (سباقات المحركات والراليات)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MotoGPChannel.us" tvg-country="US" tvg-language="en" tvg-logo="annes_automobile.png" group-title="Auto & Moto",MotoGP Channel HD - قناة بطولة العالم للدراجات النارية MotoGP
 https://d1kqz1q7knpsue.cloudfront.net/MotoGP.m3u8
