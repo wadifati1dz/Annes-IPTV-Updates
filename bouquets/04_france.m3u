@@ -33,6 +33,12 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 
 #EXTINF:-1 tvg-id="RMCSport2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/RMC_Sport_2_logo_2018.svg/240px-RMC_Sport_2_logo_2018.svg.png" group-title="France",RMC Sport 2 FHD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_2/index.m3u8
+
+#EXTINF:-1 tvg-id="DAZN1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 1 FR (Ligue 1) FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_1/index.m3u8
+
+#EXTINF:-1 tvg-id="DAZN2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 2 FR (Ligue 1) FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_2/index.m3u8
 #EXTINF:-1 tvg-id="Arte.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/arte_fr.png" group-title="France",Arte France HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/playlists/paratv/group/tf1plus/tf1plus.m3u?chno=207
 #EXTINF:-1 tvg-id="LCP.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/lcp.png" group-title="France",LCP - Public Sénat HD
