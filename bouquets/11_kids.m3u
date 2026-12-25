@@ -4,13 +4,13 @@
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="MBC3.ae" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-3-ae.png" group-title="Kids",MBC 3 HD - إم بي سي 3 للأطفال
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live-orng.shahid.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.lg.mncdn.com/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3/946fc698e47c30df2193962ca541d868/index.mpd
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live-orng.shahid.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.lg.mncdn.com/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3/946fc698e47c30df2193962ca541d868/index.mpd
 
 #EXTINF:-1 tvg-id="Baraem.qa" tvg-country="QA" tvg-language="ar" tvg-logo="baraem.jpg" group-title="Kids",Baraem HD - قناة براعم للأطفال
-https://blcco.linkip.org/live/1917_.m3u8;;https://lb.oz-tv.store/channel/Baraem.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8;;https://blcco.linkip.org/live/1917_.m3u8;;https://lb.oz-tv.store/channel/Baraem.m3u8
 
 #EXTINF:-1 tvg-id="JeemTV.qa" tvg-country="QA" tvg-language="ar" tvg-logo="jeem_tv.png" group-title="Kids",Jeem TV HD - تلفزيون ج للأطفال
-https://blcco.linkip.org/live/1903_.m3u8;;https://lb.oz-tv.store/channel/Jeem.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8;;https://blcco.linkip.org/live/1903_.m3u8;;https://lb.oz-tv.store/channel/Jeem.m3u8
 
 #EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="Kids",Be Junior HD - بي جونيور للأطفال
 http://ar.ycncdn.online/live/082/index.m3u8;;https://lb.oz-tv.store/channel/Be_Junior.m3u8
@@ -28,7 +28,10 @@ https://blcco.linkip.org/live/1912_.m3u8
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 
 #EXTINF:-1 tvg-id="NickJrArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nick-jr-us.png" group-title="Kids",Nick Jr Arabia HD - نيك جونيور بالعربية
-https://blcco.linkip.org/live/1842_.m3u8;;https://blcco.linkip.org/live/585_.m3u8
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8;;https://blcco.linkip.org/live/1842_.m3u8;;https://blcco.linkip.org/live/585_.m3u8
+
+#EXTINF:-1 tvg-id="NicktoonsArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Nicktoons Arabia HD - نيكتونز بالعربية
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="Wanasah.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/wanasah-ae.png" group-title="Kids",Wanasah HD - قناة وناسة للأطفال
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
@@ -50,6 +53,18 @@ https://www.youtube.com/@toyoraljanahtv/live;;https://www.youtube.com/@toyorlive
 
 #EXTINF:-1 tvg-id="ToyorBaby.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Toyor Baby HD - طيور بيبي
 https://www.youtube.com/@toyorbabytv/live;;https://www.youtube.com/@toyorlive/live
+
+#EXTINF:-1 tvg-id="Karameesh.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Karameesh TV HD - قناة كراميش للأطفال
+https://www.youtube.com/@karameeshchannel/live
+
+#EXTINF:-1 tvg-id="MajidKids.ae" tvg-country="AE" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Majid Kids TV HD - قناة ماجد للأطفال
+https://www.youtube.com/@MajidKidsTV/live
+
+#EXTINF:-1 tvg-id="TahaTV.lb" tvg-country="LB" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Taha TV HD - قناة طه للأطفال
+https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
+
+#EXTINF:-1 tvg-id="KoogiTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Koogi TV HD - قناة كوجي للأطفال
+https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AtfalMawaheb.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/8QG9vJ6.png" group-title="Kids",Atfal & Mawaheb HD - قناة أطفال ومواهب الفضائية
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
