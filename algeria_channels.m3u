@@ -8431,3 +8431,40 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
 #EXTINF:-1 tvg-id="GBNewsUKTalkDebates.pod" tvg-language="en" tvg-logo="https://i.imgur.com/7k2m3pC.png" group-title="Podcast",GB News (UK Talk & Debates)
 https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
+
+# ==============================================================================
+# باقة الرياضات القتالية والمصارعة (Combat Sports — MMA / Boxing / WWE / Kickboxing)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="WWENetwork.us" tvg-country="US" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/240px-WWE_Logo.svg.png" group-title="Combat Sports",WWE Network HD - المصارعة الحرة WWE
+http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
+
+#EXTINF:-1 tvg-id="DAZNCombat.uk" tvg-country="GB" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="Combat Sports",DAZN Combat HD - دازن للقتال والملاكمة
+https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+
+#EXTINF:-1 tvg-id="PFLMMA.us" tvg-country="US" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/PFL_Logo.svg/240px-PFL_Logo.svg.png" group-title="Combat Sports",PFL MMA HD - فنون القتال المختلطة PFL
+https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
+
+#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-country="US" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bellator_MMA_logo.svg/240px-Bellator_MMA_logo.svg.png" group-title="Combat Sports",Bellator MMA HD - بيلاتور MMA
+https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
+
+#EXTINF:-1 tvg-id="FightBox.eu" tvg-country="EU" tvg-language="en" tvg-logo="https://i.imgur.com/7J5v5bV.png" group-title="Combat Sports",FightBox HD - فايت بوكس للقتال
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="GloryKickboxing.eu" tvg-country="EU" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Glory_Kickboxing_logo.svg/240px-Glory_Kickboxing_logo.svg.png" group-title="Combat Sports",Glory Kickboxing HD - غلوري كيك بوكسينغ
+https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MMATV.us" tvg-country="US" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat Sports",MMA-TV FHD - قناة MMA العالمية
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SwerveCombat.us" tvg-country="US" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat Sports",Swerve Combat FHD - سويرف للرياضات القتالية
+https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PersianaFight.eu" tvg-country="EU" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat Sports",Persiana Fight HD - برسيانا فايت
+https://fighthls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="TVSBoxing.us" tvg-country="US" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat Sports",TVS Boxing - قناة الملاكمة الكلاسيكية
+https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
+
+#EXTINF:-1 tvg-id="FastAndFunBox.eu" tvg-country="EU" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat Sports",Fast&FunBox HD - الرياضات القتالية والخطرة
+https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
