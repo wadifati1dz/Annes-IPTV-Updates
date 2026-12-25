@@ -175,7 +175,7 @@ https://bac12.backendcloud.cyou/miranorm2/ymunqbqupxcg/index.html;;dramalive://l
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="4KidsTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://i.imgur.com/507piHp.png" group-title="DZ",4Kids TV HD - قناة فور كيدز الجزائرية
-http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8;;dramalive://live_tv_4kids?server=0;;https://www.youtube.com/@4kidstvdz/live
 
 #EXTINF:-1 tvg-id="QudsunaTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/qudsuna_tv.png" group-title="DZ",Qudsuna TV - قناة قدسنا الفضائية
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=0;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=1;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=2;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=3;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=4
@@ -1727,7 +1727,7 @@ dramalive://live_tv_panel_4636e33dccebc110ca838b2702ff7f7d?server=0
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="4KidsTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://i.imgur.com/507piHp.png" group-title="Kids",4Kids TV HD - قناة فور كيدز الجزائرية
-http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8;;dramalive://live_tv_4kids?server=0;;https://www.youtube.com/@4kidstvdz/live
 
 #EXTINF:-1 tvg-id="ToyorAlJanah.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Toyor Al Janah HD - طيور الجنة
 https://www.youtube.com/@toyoraljanahtv/live;;https://www.youtube.com/@toyorlive/live
