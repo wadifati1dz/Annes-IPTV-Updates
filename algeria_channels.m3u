@@ -60,6 +60,11 @@ dramalive://live_tv_beinsportfr2?server=0;;dramalive://live_tv_beinsportfr2?serv
 
 #EXTINF:-1 tvg-id="beINSPORTS3FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr3.png" group-title="beIN Sports",beIN SPORTS 3 FR HD - بي إن سبورتس الفرنسية 3
 dramalive://live_tv_beinsportfr3?server=0;;dramalive://live_tv_beinsportfr3?server=1;;dramalive://live_tv_beinsportfr3?server=2;;dramalive://live_tv_beinsportfr3?server=3;;dramalive://live_tv_beinsportfr3?server=4
+#EXTINF:-1 tvg-id="beINSPORTS4FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 4 FR HD - بي إن سبورتس الفرنسية 4
+dramalive://live_tv_beinsportfr4?server=0;;dramalive://live_tv_beinsportfr4?server=1;;dramalive://live_tv_beinsportfr4?server=2;;dramalive://live_tv_beinsportmax4?server=0;;dramalive://live_tv_beinsportmax4?server=1
+
+#EXTINF:-1 tvg-id="beINSPORTS5FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 5 FR HD - بي إن سبورتس الفرنسية 5
+dramalive://live_tv_beinsportfr5?server=0;;dramalive://live_tv_beinsportfr5?server=1;;dramalive://live_tv_beinsportfr5?server=2;;dramalive://live_tv_beinsportmax5?server=0;;dramalive://live_tv_beinsportmax5?server=1
 
 #EXTINF:-1 tvg-id="beINSPORTS1EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en1.png" group-title="beIN Sports",beIN SPORTS 1 EN HD - بي إن سبورتس الإنجليزية 1
 dramalive://live_tv_beinsport11?server=0;;dramalive://live_tv_beinsport11?server=1;;dramalive://live_tv_beinsport11?server=2
