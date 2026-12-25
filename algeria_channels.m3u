@@ -1231,16 +1231,16 @@ https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04
 # باقة القنوات الرياضية العربية (Arab Sports) (37 قناة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="KSASports1.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ksa_sport_1.jpg" group-title="Sports",KSA Sports 1 - السعودية الرياضية 1
-https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport
+http://edge02.cdn.omxx.net/live/ar/sa/xx/ksa_sports_1/index.m3u8;;https://www.youtube.com/@riyadiyatv/live
 
 #EXTINF:-1 tvg-id="KSASports2.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ksa_sport_2.jpg" group-title="Sports",KSA Sports 2 - السعودية الرياضية 2
-https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport2
+http://edge02.cdn.omxx.net/live/ar/sa/xx/ksa_sports_2/index.m3u8;;https://www.youtube.com/@riyadiyatv/live
 
 #EXTINF:-1 tvg-id="KSASports3.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ksa_sport_3.jpg" group-title="Sports",KSA Sports 3 - السعودية الرياضية 3
-https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport3
+http://edge02.cdn.omxx.net/live/ar/sa/xx/ksa_sports_3/index.m3u8;;https://www.youtube.com/@riyadiyatv/live
 
 #EXTINF:-1 tvg-id="KSASports4.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ksa_sport_4.jpg" group-title="Sports",KSA Sports 4 - السعودية الرياضية 4
-https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport4
+https://www.youtube.com/@riyadiyatv/live;;http://edge02.cdn.omxx.net/live/ar/sa/xx/ksa_sports_1/index.m3u8
 
 #EXTINF:-1 tvg-id="OnTimeSports1.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ontime_sports1.jpg" group-title="Sports",ON Time Sports 1 - أون تايم سبورت 1
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=on_time_sports1
