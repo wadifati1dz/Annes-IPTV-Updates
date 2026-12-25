@@ -605,3 +605,5 @@ https://folxapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="FolxSlovenija.si" tvg-country="SI" tvg-logo="annes_music.png" group-title="Music",Folx Slovenija (SI)
 https://folxsloapp.b-cdn.net/1080p/index.m3u8
 
+#EXTINF:-1 tvg-id="Wanasah.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/wanasah-ae.png" group-title="Music",Wanasah HD - قناة وناسة للموسيقى
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
