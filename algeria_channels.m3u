@@ -803,7 +803,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paramount_channel/live.livx/pla
 #EXTINF:-1 tvg-id="Syfy.fr" tvg-country="FR" tvg-language="fr" group-title="France",Syfy France HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="13emeRue.fr" tvg-country="FR" tvg-language="fr" group-title="France",13ème Rue France HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/13eme_rue/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/13eme_rue/live.livx/playlist.m3u8
 
 # --- Bouquet RMC (Sport & Documentaires) ---
 #EXTINF:-1 tvg-id="RMCMystere.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Mystère HD (Documentaire)
