@@ -90,20 +90,6 @@ dramalive://live_tv_beinsporttr3?server=0;;dramalive://live_tv_beinsporttr3?serv
 #EXTINF:-1 tvg-id="beINSPORTS4TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr4.png" group-title="beIN Sports",beIN SPORTS 4 TR HD - بي إن سبورتس التركية 4
 dramalive://live_tv_beinsporttr4?server=0;;dramalive://live_tv_beinsporttr4?server=1;;dramalive://live_tv_beinsporttr4?server=2;;dramalive://live_tv_beinsporttr4?server=3;;dramalive://live_tv_beinsporttr4?server=4;;https://alwanlive.stream/?channel=bein_tr4
 
-#EXTINF:-1 tvg-id="beINSPORTS1ES.es" tvg-country="ES" tvg-language="es" tvg-logo="bein_sports_xtra_es.png" group-title="beIN Sports",beIN SPORTS 1 ES HD - بي إن سبورتس الإسبانية 1
-dramalive://live_tv_beinsportes1?server=0;;dramalive://live_tv_beinsportes1?server=1;;dramalive://live_tv_beinsportes?server=0;;https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-
-#EXTINF:-1 tvg-id="beINSPORTS2ES.es" tvg-country="ES" tvg-language="es" tvg-logo="bein_sports_xtra_es.png" group-title="beIN Sports",beIN SPORTS 2 ES HD - بي إن سبورتس الإسبانية 2
-dramalive://live_tv_beinsportes2?server=0;;dramalive://live_tv_beinsportes2?server=1;;dramalive://live_tv_beinsportes?server=1
-
-#EXTINF:-1 tvg-id="beINSPORTS3ES.es" tvg-country="ES" tvg-language="es" tvg-logo="bein_sports_xtra_es.png" group-title="beIN Sports",beIN SPORTS 3 ES HD - بي إن سبورتس الإسبانية 3
-dramalive://live_tv_beinsportes3?server=0;;dramalive://live_tv_beinsportes3?server=1;;dramalive://live_tv_beinsportes?server=2
-
-#EXTINF:-1 tvg-id="beINSPORTS4ES.es" tvg-country="ES" tvg-language="es" tvg-logo="bein_sports_xtra_es.png" group-title="beIN Sports",beIN SPORTS 4 ES HD - بي إن سبورتس الإسبانية 4
-dramalive://live_tv_beinsportes4?server=0;;dramalive://live_tv_beinsportes4?server=1;;dramalive://live_tv_beinsportn?server=0
-
-#EXTINF:-1 tvg-id="beINSPORTS5ES.es" tvg-country="ES" tvg-language="es" tvg-logo="bein_sports_xtra_es.png" group-title="beIN Sports",beIN SPORTS 5 ES HD - بي إن سبورتس الإسبانية 5
-dramalive://live_tv_beinsportes5?server=0;;dramalive://live_tv_beinsportes5?server=1;;dramalive://live_tv_beinsportn?server=1
 
 # ==============================================================================
 # Bouquet: 02_algeria.m3u
