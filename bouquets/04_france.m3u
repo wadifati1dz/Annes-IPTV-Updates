@@ -96,7 +96,7 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_foot/index.m3u8;;https://blcco.
 #EXTINF:-1 tvg-id="CanalPlusKids.fr" tvg-name="Canal+ Kids HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Kids_color.png?h=100" group-title="France",Canal+ Kids HD
 https://blcco.linkip.org/live/848_.m3u8;;http://ar.ycncdn.online/live/110/index.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Kids.m3u8
 #EXTINF:-1 tvg-id="InfosportPlus.fr" tvg-name="INFOSPORT+ HD" tvg-country="FR" tvg-language="fr" group-title="France",INFOSPORT+ HD (Canal+)
-https://lb.oz-tv.store/channel/Infosport.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/infosport_hd/index.m3u8
 #EXTINF:-1 tvg-id="CanalJ.fr" tvg-name="Canal J HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_J_color.png?h=100" group-title="France",Canal J HD
 https://lb.oz-tv.store/channel/Canal_J.m3u8
 #EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-name="Ciné+ Frisson HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Frisson_color.png?h=100" group-title="France",Ciné+ Frisson HD
