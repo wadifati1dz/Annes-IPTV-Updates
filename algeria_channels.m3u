@@ -2581,7 +2581,7 @@ https://www.youtube.com/c/MESatLiveg/live;;https://www.youtube.com/@MESatTVLive/
 dramalive://live_tv_marrocow1?server=0;;dramalive://live_tv_marrocow1?server=1;;https://www.youtube.com/@astvstreamlive/live
 
 #EXTINF:-1 tvg-id="AlAoulaInter.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/alaoula.jpg" group-title="General",Al Aoula Inter HD - الأولى المغربية الدولية
-dramalive://live_tv_marrocow1?server=0;;dramalive://live_tv_marrocow1?server=1
+dramalive://live_tv_marrocow1?server=0;;dramalive://live_tv_marrocow1?server=1;;https://www.youtube.com/@AlAoulaTV/live;;https://www.youtube.com/@astvstreamlive/live
 
 #EXTINF:-1 tvg-id="2M.ma" tvg-country="MA" tvg-language="ar" tvg-logo="https://www.elahmad.ru/tv/mobiletv/images/2m_ma_tv.jpg" group-title="General",2M Maroc HD - القناة الثانية دوزيم
 dramalive://live_tv_marrocow2?server=0;;dramalive://live_tv_marrocow2?server=1;;https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
