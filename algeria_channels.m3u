@@ -372,6 +372,32 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlis
 
 #EXTINF:-1 tvg-id="E.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/E%21_Logo.svg/240px-E%21_Logo.svg.png" group-title="France",E! Entertainment FR HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/e_fr/live.livx/playlist.m3u8;;https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/e_fr/live.livx/playlist.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/e/index.m3u8
+#EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/632/w512" group-title="France",RMC Découverte FHD
+https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_decouverte/index.m3u8
+
+#EXTINF:-1 tvg-id="RMCStory.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/631/w512" group-title="France",RMC Story FHD
+https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_story/index.m3u8
+
+#EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="France",RMC Life FHD
+https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
+
+#EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/RMC_Sport_1_logo_2018.svg/240px-RMC_Sport_1_logo_2018.svg.png" group-title="France",RMC Sport 1 FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+
+#EXTINF:-1 tvg-id="RMCSport2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/RMC_Sport_2_logo_2018.svg/240px-RMC_Sport_2_logo_2018.svg.png" group-title="France",RMC Sport 2 FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_2/index.m3u8
+
+#EXTINF:-1 tvg-id="DAZN1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 1 FR (Ligue 1) FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_1/index.m3u8
+
+#EXTINF:-1 tvg-id="DAZN2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 2 FR (Ligue 1) FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_2/index.m3u8
+
+#EXTINF:-1 tvg-id="Seasons.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/41/Logo_Seasons_2015.svg/240px-Logo_Seasons_2015.svg.png" group-title="France",Seasons FR HD - سيزونز للصيد والطبيعة
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/seasons/live.livx/playlist.m3u8;;https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/seasons/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ChasseEtPeche.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/e/e7/Chasse_et_P%C3%AAche_logo.svg/240px-Chasse_et_P%C3%AAche_logo.svg.png" group-title="France",Chasse & Pêche FR HD - الصيد البري والبحري
+http://edge02.cdn.omxx.net/live/fr/fr/unit/chasse_peche/index.m3u8
 #EXTINF:-1 tvg-id="Arte.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/arte_fr.png" group-title="France",Arte France HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/playlists/paratv/group/tf1plus/tf1plus.m3u?chno=207
 #EXTINF:-1 tvg-id="LCP.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/lcp.png" group-title="France",LCP - Public Sénat HD
