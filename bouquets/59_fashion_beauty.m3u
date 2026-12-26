@@ -46,9 +46,6 @@ https://jmp2.uk/plu-67a09e5921af38000808900a.m3u8
 #EXTINF:-1 tvg-id="DmodaChannel.fashion" tvg-language="es" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Dmoda Channel FHD - قناة الموضة
 https://master.tucableip.com/dmoda/index.m3u8
 
-#EXTINF:-1 tvg-id="FarmodaTV.fashion" tvg-language="es" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Farmoda TV FHD - فارمودا للموضة
-https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-
 #EXTINF:-1 tvg-id="NTVStyle.fashion" tvg-language="ru" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",NTV Style - ستايل والموضة
 https://cdn.ntv.ru/th_style/playlist.m3u8
 
