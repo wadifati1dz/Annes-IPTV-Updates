@@ -371,7 +371,7 @@ http://99.27.51.147:8080/M6/index.m3u8;;https://n-5-2.eu.cdn-redge.media/livehls
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="E.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/E%21_Logo.svg/240px-E%21_Logo.svg.png" group-title="France",E! Entertainment FR HD
-http://edge02.cdn.omxx.net/live/fr/fr/unit/e/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/e_fr/live.livx/playlist.m3u8;;https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/e_fr/live.livx/playlist.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/e/index.m3u8
 #EXTINF:-1 tvg-id="Arte.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/arte_fr.png" group-title="France",Arte France HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/playlists/paratv/group/tf1plus/tf1plus.m3u?chno=207
 #EXTINF:-1 tvg-id="LCP.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/lcp.png" group-title="France",LCP - Public Sénat HD
@@ -3882,7 +3882,7 @@ https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="E.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/E%21_Logo.svg/240px-E%21_Logo.svg.png" group-title="France",E! Entertainment FR HD
-http://edge02.cdn.omxx.net/live/fr/fr/unit/e/index.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/e_fr/live.livx/playlist.m3u8;;https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/e_fr/live.livx/playlist.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/e/index.m3u8
 
 #EXTINF:-1 tvg-id="Melody.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_music.png" group-title="Music",Melody FR - ميلودي (أغاني ومنوعات الزمن الجميل الفرنسية)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
