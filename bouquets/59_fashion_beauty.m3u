@@ -4,62 +4,62 @@
 # باقة الموضة والجمال (Fashion & Beauty)
 # ==============================================================================
 
-#EXTINF:-1 tvg-id="FashionTVParis.fr" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FashionTV Paris L'Original FHD - فاشن تي في باريس
+#EXTINF:-1 tvg-id="FashionTVParis.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FashionTV Paris L'Original FHD - فاشن تي في باريس
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 
-#EXTINF:-1 tvg-id="GlobalFashionChannel.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Global Fashion Channel FHD - قناة الموضة العالمية
+#EXTINF:-1 tvg-id="GlobalFashionChannel.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Global Fashion Channel FHD - قناة الموضة العالمية
 https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FashionBox.eu" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FashionBox HD - فاشن بوكس للأزياء
+#EXTINF:-1 tvg-id="FashionBox.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FashionBox HD - فاشن بوكس للأزياء
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CodeFashionTV.bg" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Code Fashion TV FHD - كود فاشن للموضة
+#EXTINF:-1 tvg-id="CodeFashionTV.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Code Fashion TV FHD - كود فاشن للموضة
 https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
 
-#EXTINF:-1 tvg-id="FashionTVRussia.ru" tvg-language="ru" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FashionTV FHD - فاشن تي في
+#EXTINF:-1 tvg-id="FashionTVRussia.fashion" tvg-language="ru" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FashionTV FHD - فاشن تي في
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FashionFinds.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Fashion Finds HD - عروض الأزياء والموضة
+#EXTINF:-1 tvg-id="FashionFinds.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Fashion Finds HD - عروض الأزياء والموضة
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
 
-#EXTINF:-1 tvg-id="QVCBeauty.uk" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",QVC Beauty - عالم الجمال والتجميل
+#EXTINF:-1 tvg-id="QVCBeauty.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",QVC Beauty - عالم الجمال والتجميل
 https://qvcuk-live.akamaized.net/hls/live/2097112/qby/master.m3u8
 
-#EXTINF:-1 tvg-id="QVCStyleUK.uk" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",QVC Style UK - الأناقة والموضة
+#EXTINF:-1 tvg-id="QVCStyleUK.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",QVC Style UK - الأناقة والموضة
 https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8
 
-#EXTINF:-1 tvg-id="QVCStyleDE.de" tvg-language="de" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",QVC Style DE - الموضة والأناقة
+#EXTINF:-1 tvg-id="QVCStyleDE.fashion" tvg-language="de" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",QVC Style DE - الموضة والأناقة
 https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
 
-#EXTINF:-1 tvg-id="BeautyON.eu" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Beauty ON HD - قناة الجمال
+#EXTINF:-1 tvg-id="BeautyON.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Beauty ON HD - قناة الجمال
 http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 
-#EXTINF:-1 tvg-id="Beautyz.il" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Beautyz HD - بيوتيز للجمال
+#EXTINF:-1 tvg-id="Beautyz.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Beautyz HD - بيوتيز للجمال
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AmericasNextTopModel.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",America's Next Top Model HD - عارضات الأزياء
+#EXTINF:-1 tvg-id="AmericasNextTopModel.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",America's Next Top Model HD - عارضات الأزياء
 https://jmp2.uk/plu-68757c45759366af05b3b199.m3u8
 
-#EXTINF:-1 tvg-id="BritainsNextTopModel.uk" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Britain's Next Top Model HD - مسابقة عارضات الأزياء
+#EXTINF:-1 tvg-id="BritainsNextTopModel.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Britain's Next Top Model HD - مسابقة عارضات الأزياء
 https://jmp2.uk/plu-67a09e5921af38000808900a.m3u8
 
-#EXTINF:-1 tvg-id="DmodaChannel.es" tvg-language="es" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Dmoda Channel FHD - قناة الموضة
+#EXTINF:-1 tvg-id="DmodaChannel.fashion" tvg-language="es" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Dmoda Channel FHD - قناة الموضة
 https://master.tucableip.com/dmoda/index.m3u8
 
-#EXTINF:-1 tvg-id="FarmodaTV.es" tvg-language="es" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Farmoda TV FHD - فارمودا للموضة
+#EXTINF:-1 tvg-id="FarmodaTV.fashion" tvg-language="es" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Farmoda TV FHD - فارمودا للموضة
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NTVStyle.ru" tvg-language="ru" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",NTV Style - ستايل والموضة
+#EXTINF:-1 tvg-id="NTVStyle.fashion" tvg-language="ru" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",NTV Style - ستايل والموضة
 https://cdn.ntv.ru/th_style/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVNStyle.pl" tvg-language="pl" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",TVN Style HD - تي في إن ستايل
+#EXTINF:-1 tvg-id="TVNStyle.fashion" tvg-language="pl" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",TVN Style HD - تي في إن ستايل
 http://91.226.96.110:5555/tvnstyle/index.m3u8
 
-#EXTINF:-1 tvg-id="TheDesignNetwork.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",The Design Network FHD - التصميم والأناقة
+#EXTINF:-1 tvg-id="TheDesignNetwork.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",The Design Network FHD - التصميم والأناقة
 https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SmartLifeStyleTV.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Smart LifeStyle TV HD - أسلوب الحياة والجمال
+#EXTINF:-1 tvg-id="SmartLifeStyleTV.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Smart LifeStyle TV HD - أسلوب الحياة والجمال
 https://brightstar-sls-pull-secure.akamaized.net/brightstarsls/stream.m3u8
 
-#EXTINF:-1 tvg-id="FreeTVLifestyle.il" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FreeTV Lifestyle FHD - لايف ستايل والموضة
+#EXTINF:-1 tvg-id="FreeTVLifestyle.fashion" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FreeTV Lifestyle FHD - لايف ستايل والموضة
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
