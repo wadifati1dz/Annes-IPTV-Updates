@@ -33,6 +33,11 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 
 #EXTINF:-1 tvg-id="RMCSport2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/RMC_Sport_2_logo_2018.svg/240px-RMC_Sport_2_logo_2018.svg.png" group-title="France",RMC Sport 2 FHD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_2/index.m3u8
+#EXTINF:-1 tvg-id="DAZN1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 1 (Ligue 1) FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_1/index.m3u8
+
+#EXTINF:-1 tvg-id="DAZN2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 2 (Ligue 1) FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_2/index.m3u8
 
 #EXTINF:-1 tvg-id="ChasseEtPeche.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/e/e7/Chasse_et_P%C3%AAche_logo.svg/240px-Chasse_et_P%C3%AAche_logo.svg.png" group-title="France",Chasse & Pêche FR HD - الصيد البري والبحري
 http://edge02.cdn.omxx.net/live/fr/fr/unit/chasse_peche/index.m3u8
