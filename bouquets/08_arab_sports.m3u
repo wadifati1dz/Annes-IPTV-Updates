@@ -119,7 +119,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",RMC Sport 1 FR HD
-https://lb.oz-tv.store/channel/RMC_Sport_1
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8;;https://lb.oz-tv.store/channel/RMC_Sport_1
 
 #EXTINF:-1 tvg-id="LEquipe.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",L'Équipe FR HD
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8

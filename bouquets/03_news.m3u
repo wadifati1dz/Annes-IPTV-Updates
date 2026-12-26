@@ -74,13 +74,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BFM2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bfm_tv.png" group-title="New",BFM 2 HD
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/2.m3u8
+https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/2.m3u8
 
 #EXTINF:-1 tvg-id="BFMBusiness.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bfm_business.png" group-title="New",BFM Business HD
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/business.m3u8
 
 #EXTINF:-1 tvg-id="BFMTechCo.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bfm_tv.png" group-title="New",BFM Tech & Co HD
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/techandco.m3u8
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/techandco.m3u8
 
 #EXTINF:-1 tvg-id="CNewsPrime.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cnews.png" group-title="New",CNews Prime HD
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnewsprime-clair-hd.m3u8
@@ -95,7 +95,7 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
 https://jmp2.uk/stvp-FR300005WY
 
 #EXTINF:-1 tvg-id="Europe1TV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/europe-1-fr.png" group-title="New",Europe 1 TV HD
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/europe1tv-clair-hd.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/europe1tv-clair-hd.m3u8
 
 #EXTINF:-1 tvg-id="LeFigaroTV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/le-figaro-tv-fr.png" group-title="New",Le Figaro TV HD
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8

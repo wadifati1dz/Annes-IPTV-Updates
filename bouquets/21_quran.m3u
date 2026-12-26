@@ -20,10 +20,10 @@ https://ma.tooncd.workers.dev/assadissa.m3u8
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
 
 #EXTINF:-1 tvg-id="AlMajdQuran.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",قناة المجد للقرآن الكريم HD
-https://live.kwikmotion.com/almajdquranlive/almajdquran.smil/playlist.m3u8
+https://www.youtube.com/@AlmajdQuranTV/live;;https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8;;https://live.kwikmotion.com/almajdquranlive/almajdquran.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlMajdHadith.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",قناة المجد للحديث النبوي HD
-https://live.kwikmotion.com/almajdhadithlive/almajdhadith.smil/playlist.m3u8
+https://www.youtube.com/@AlmajdHadithTV/live;;https://live.kwikmotion.com/almajdhadithlive/almajdhadith.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HudaTV.eg" tvg-country="EG" tvg-language="en" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="القرآن الكريم",قناة الهدى الإسلامية (Huda TV) HD
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8

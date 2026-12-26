@@ -151,7 +151,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/planete_aventure/live.livx/play
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/discovery_science/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryFR2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_voyages.png" group-title="Documentary",Discovery Channel FR (redge) HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/discovery_channel/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/discovery_channel/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="wedotvBigStories.ch" tvg-country="CH" tvg-language="fr" tvg-logo="annes_voyages.png" group-title="Documentary",wedotv Big Stories HD
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8

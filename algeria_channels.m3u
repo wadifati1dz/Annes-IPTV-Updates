@@ -258,13 +258,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BFM2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bfm_tv.png" group-title="New",BFM 2 HD
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/2.m3u8
+https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/2.m3u8
 
 #EXTINF:-1 tvg-id="BFMBusiness.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bfm_business.png" group-title="New",BFM Business HD
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/business.m3u8
 
 #EXTINF:-1 tvg-id="BFMTechCo.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bfm_tv.png" group-title="New",BFM Tech & Co HD
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/techandco.m3u8
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rmc-bfm/bfm/techandco.m3u8
 
 #EXTINF:-1 tvg-id="CNewsPrime.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cnews.png" group-title="New",CNews Prime HD
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnewsprime-clair-hd.m3u8
@@ -279,7 +279,7 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
 https://jmp2.uk/stvp-FR300005WY
 
 #EXTINF:-1 tvg-id="Europe1TV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/europe-1-fr.png" group-title="New",Europe 1 TV HD
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/europe1tv-clair-hd.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/europe1tv-clair-hd.m3u8
 
 #EXTINF:-1 tvg-id="LeFigaroTV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/le-figaro-tv-fr.png" group-title="New",Le Figaro TV HD
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
@@ -397,7 +397,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="T18.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tv-logo.com/pt-data/uploads/images/t18.png" group-title="France",T18 HD
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
 #EXTINF:-1 tvg-id="NOVO19.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tv-logo.com/pt-data/uploads/images/novo19.png" group-title="France",NOVO19 HD
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/playlists/paratv/group/tf1plus/tf1plus.m3u?chno=209
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/playlists/paratv/group/tf1plus/tf1plus.m3u?chno=209
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/tf1_series_films.png" group-title="France",TF1 Séries Films HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="LEquipe.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/lequipe.png" group-title="France",L'Équipe TV HD
@@ -968,7 +968,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/planete_aventure/live.livx/play
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/discovery_science/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryFR2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_voyages.png" group-title="Documentary",Discovery Channel FR (redge) HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/discovery_channel/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/discovery_channel/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="wedotvBigStories.ch" tvg-country="CH" tvg-language="fr" tvg-logo="annes_voyages.png" group-title="Documentary",wedotv Big Stories HD
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
@@ -1346,7 +1346,7 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8;;https://r.eu.
 http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",RMC Sport 1 FR HD
-https://lb.oz-tv.store/channel/RMC_Sport_1
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8;;https://lb.oz-tv.store/channel/RMC_Sport_1
 
 #EXTINF:-1 tvg-id="LEquipe.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",L'Équipe FR HD
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
@@ -2820,10 +2820,10 @@ https://ma.tooncd.workers.dev/assadissa.m3u8
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
 
 #EXTINF:-1 tvg-id="AlMajdQuran.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",قناة المجد للقرآن الكريم HD
-https://live.kwikmotion.com/almajdquranlive/almajdquran.smil/playlist.m3u8
+https://www.youtube.com/@AlmajdQuranTV/live;;https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8;;https://live.kwikmotion.com/almajdquranlive/almajdquran.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlMajdHadith.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_quran.png" group-title="القرآن الكريم",قناة المجد للحديث النبوي HD
-https://live.kwikmotion.com/almajdhadithlive/almajdhadith.smil/playlist.m3u8
+https://www.youtube.com/@AlmajdHadithTV/live;;https://live.kwikmotion.com/almajdhadithlive/almajdhadith.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HudaTV.eg" tvg-country="EG" tvg-language="en" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="القرآن الكريم",قناة الهدى الإسلامية (Huda TV) HD
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
