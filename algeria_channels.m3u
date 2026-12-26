@@ -59,7 +59,7 @@ dramalive://live_tv_beinsportfr1?server=0;;dramalive://live_tv_beinsportfr1?serv
 dramalive://live_tv_beinsportfr2?server=0;;dramalive://live_tv_beinsportfr2?server=1;;dramalive://live_tv_beinsportfr2?server=2;;dramalive://live_tv_beinsportfr2?server=3
 
 #EXTINF:-1 tvg-id="beINSPORTS3FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr3.png" group-title="beIN Sports",beIN SPORTS 3 FR HD - بي إن سبورتس الفرنسية 3
-dramalive://live_tv_beinsportfr3?server=0;;dramalive://live_tv_beinsportfr3?server=1;;dramalive://live_tv_beinsportfr3?server=2;;dramalive://live_tv_beinsportfr3?server=3;;dramalive://live_tv_beinsportfr3?server=4
+http://ua.online24.pm/play/1103/350B326FB34F4B8/video.m3u8;;dramalive://live_tv_beinsportfr3?server=0;;dramalive://live_tv_beinsportfr3?server=1;;dramalive://live_tv_beinsportfr3?server=2
 #EXTINF:-1 tvg-id="beINSPORTS4FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 4 FR HD - بي إن سبورتس الفرنسية 4
 dramalive://live_tv_beinsportfr4?server=0;;dramalive://live_tv_beinsportfr4?server=1;;dramalive://live_tv_beinsportfr4?server=2;;dramalive://live_tv_beinsportmax4?server=0;;dramalive://live_tv_beinsportmax4?server=1
 
