@@ -8490,3 +8490,21 @@ https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
 
 #EXTINF:-1 tvg-id="FastAndFunBox.eu" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat & MMA",Fast&FunBox HD - الرياضات القتالية والخطرة
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ONEChampionship.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat & MMA",ONE Championship Live - بطولة ONE للفنون القتالية
+https://www.youtube.com/@ONEChampionship/live
+
+#EXTINF:-1 tvg-id="KarateCombat.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat & MMA",Karate Combat Live - كاراتيه كومبات
+https://www.youtube.com/@KarateCombat/live
+
+#EXTINF:-1 tvg-id="BRAVECF.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat & MMA",BRAVE CF Live - بريف MMA
+https://www.youtube.com/@BraveCombatFederation/live
+
+#EXTINF:-1 tvg-id="BKFC.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat & MMA",BKFC Live - ملاكمة بدون قفازات BKFC
+https://www.youtube.com/@bareknucklefc/live
+
+#EXTINF:-1 tvg-id="K1Kickboxing.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat & MMA",K-1 Kickboxing Live - كيك بوكسينغ K-1
+https://www.youtube.com/@k1wgp_pr/live
+
+#EXTINF:-1 tvg-id="Rajadamnern.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat & MMA",Rajadamnern Muay Thai Live - مواي تاي راجادامنيرن
+https://www.youtube.com/@RajadamnernStadium/live
