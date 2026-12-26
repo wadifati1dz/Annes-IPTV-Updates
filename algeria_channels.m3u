@@ -8491,38 +8491,106 @@ https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
 #EXTINF:-1 tvg-id="FastAndFunBox.eu" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Fast&FunBox HD - الرياضات القتالية والخطرة
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ONEChampionship.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",ONE Championship Live - بطولة ONE للفنون القتالية
-https://www.youtube.com/@ONEChampionship/live
+#EXTINF:-1 tvg-id="NonStopKungFu.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",NonStop Kung Fu HD - فنون الكونغ فو
+https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
 
-#EXTINF:-1 tvg-id="KarateCombat.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Karate Combat Live - كاراتيه كومبات
-https://www.youtube.com/@KarateCombat/live
+#EXTINF:-1 tvg-id="WuTangCollection.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Wu Tang Collection HD - الكونغ فو والكاراتيه
+https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
 
-#EXTINF:-1 tvg-id="BRAVECF.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",BRAVE CF Live - بريف MMA
-https://www.youtube.com/@BraveCombatFederation/live
+#EXTINF:-1 tvg-id="AntennaMartialArts.ru" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Antenna Martial Arts - الفنون القتالية
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 
-#EXTINF:-1 tvg-id="BKFC.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",BKFC Live - ملاكمة بدون قفازات BKFC
-https://www.youtube.com/@bareknucklefc/live
+#EXTINF:-1 tvg-id="HardKnocksFC.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Hard Knocks FC HD - بطولة القتال الحر MMA
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
 
-#EXTINF:-1 tvg-id="K1Kickboxing.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",K-1 Kickboxing Live - كيك بوكسينغ K-1
-https://www.youtube.com/@k1wgp_pr/live
+#EXTINF:-1 tvg-id="TNAWrestling.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",TNA Wrestling HD - المصارعة الحرة TNA
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
 
-#EXTINF:-1 tvg-id="Rajadamnern.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Rajadamnern Muay Thai Live - مواي تاي راجادامنيرن
-https://www.youtube.com/@RajadamnernStadium/live
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",American Ninja Warrior FHD - محارب النينجا
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 
-#EXTINF:-1 tvg-id="WKFKarate.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",WKF Karate Live - الاتحاد الدولي للكاراتيه
-https://www.youtube.com/@WKFKarateWorldChamps/live
+#EXTINF:-1 tvg-id="PlutoTVPeleas.es" tvg-language="es" tvg-logo="annes_sport.png" group-title="Combat",Pluto TV Peleas HD - نزالات القتال والملاكمة
+https://jmp2.uk/plu-5e98b0447665f200078caded.m3u8
 
-#EXTINF:-1 tvg-id="IJFJudo.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",IJF Judo Live - الاتحاد الدولي للجودو
-https://www.youtube.com/@judo/live
+#EXTINF:-1 tvg-id="FlicksOfFury.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Flicks of Fury HD - فنون القتال والكونغ فو
+https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
 
-#EXTINF:-1 tvg-id="WorldTaekwondo.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",World Taekwondo Live - الاتحاد الدولي للتايكوندو
-https://www.youtube.com/@worldtaekwondo/live
+#EXTINF:-1 tvg-id="UltimateClassicWrestling.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Ultimate Classic Wrestling - المصارعة الكلاسيكية
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/652516fb7971630008a58e74/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 
-#EXTINF:-1 tvg-id="UWWWrestling.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",UWW Wrestling Live - الاتحاد الدولي للمصارعة
-https://www.youtube.com/@unitedworldwrestling/live
+#EXTINF:-1 tvg-id="StrongmanCL.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Strongman Champions League FHD - أبطال القوة البدنية
+https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FIASSambo.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",FIAS Sambo Live - الاتحاد الدولي للسامبو
-https://www.youtube.com/@SAMBOFIAS/live
+#EXTINF:-1 tvg-id="FUELTV.eu" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",FUEL TV FHD - الرياضات القتالية والخطرة
+https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
 
-#EXTINF:-1 tvg-id="AEWWrestling.yt" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",AEW Wrestling Live - المصارعة الحرة AEW
-https://www.youtube.com/@AEW/live
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Red Bull TV FHD - منافسات وتحديات ريد بول
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 tvg-id="ESPNTheOcho.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",ESPN8 The Ocho FHD - منافسات ومبارزات متنوعة
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+
+
+# ==============================================================================
+# Bouquet: 59_fashion_beauty.m3u
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="FashionTVParis.fr" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FashionTV Paris L'Original FHD - فاشن تي في باريس
+https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+
+#EXTINF:-1 tvg-id="GlobalFashionChannel.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Global Fashion Channel FHD - قناة الموضة العالمية
+https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FashionBox.eu" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FashionBox HD - فاشن بوكس للأزياء
+https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CodeFashionTV.bg" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Code Fashion TV FHD - كود فاشن للموضة
+https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
+
+#EXTINF:-1 tvg-id="FashionTVRussia.ru" tvg-language="ru" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FashionTV FHD - فاشن تي في
+http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FashionFinds.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Fashion Finds HD - عروض الأزياء والموضة
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
+
+#EXTINF:-1 tvg-id="QVCBeauty.uk" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",QVC Beauty - عالم الجمال والتجميل
+https://qvcuk-live.akamaized.net/hls/live/2097112/qby/master.m3u8
+
+#EXTINF:-1 tvg-id="QVCStyleUK.uk" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",QVC Style UK - الأناقة والموضة
+https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8
+
+#EXTINF:-1 tvg-id="QVCStyleDE.de" tvg-language="de" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",QVC Style DE - الموضة والأناقة
+https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
+
+#EXTINF:-1 tvg-id="BeautyON.eu" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Beauty ON HD - قناة الجمال
+http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="Beautyz.il" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Beautyz HD - بيوتيز للجمال
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AmericasNextTopModel.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",America's Next Top Model HD - عارضات الأزياء
+https://jmp2.uk/plu-68757c45759366af05b3b199.m3u8
+
+#EXTINF:-1 tvg-id="BritainsNextTopModel.uk" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Britain's Next Top Model HD - مسابقة عارضات الأزياء
+https://jmp2.uk/plu-67a09e5921af38000808900a.m3u8
+
+#EXTINF:-1 tvg-id="DmodaChannel.es" tvg-language="es" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Dmoda Channel FHD - قناة الموضة
+https://master.tucableip.com/dmoda/index.m3u8
+
+#EXTINF:-1 tvg-id="FarmodaTV.es" tvg-language="es" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Farmoda TV FHD - فارمودا للموضة
+https://avr.host247.net/live/FarmodaTV/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NTVStyle.ru" tvg-language="ru" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",NTV Style - ستايل والموضة
+https://cdn.ntv.ru/th_style/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVNStyle.pl" tvg-language="pl" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",TVN Style HD - تي في إن ستايل
+http://91.226.96.110:5555/tvnstyle/index.m3u8
+
+#EXTINF:-1 tvg-id="TheDesignNetwork.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",The Design Network FHD - التصميم والأناقة
+https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SmartLifeStyleTV.us" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",Smart LifeStyle TV HD - أسلوب الحياة والجمال
+https://brightstar-sls-pull-secure.akamaized.net/brightstarsls/stream.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVLifestyle.il" tvg-language="en" tvg-logo="annes_tv.png" group-title="Fashion & Beauty",FreeTV Lifestyle FHD - لايف ستايل والموضة
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
