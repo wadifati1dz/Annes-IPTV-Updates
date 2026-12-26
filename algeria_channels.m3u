@@ -443,7 +443,7 @@ http://ar.ycncdn.online/live/106/index.m3u8;;https://vavoo.to/live2/play3/183959
 #EXTINF:-1 tvg-id="CanalPlusCinema.fr" tvg-name="Canal+ Cinéma HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Cinema_color.png?h=100" group-title="France",Canal+ Cinéma HD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8;;http://ar.ycncdn.online/live/107/index.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Cin%C3%A9ma.m3u8
 #EXTINF:-1 tvg-id="CanalPlusSport.fr" tvg-name="Canal+ Sport HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Sport_color.png?h=100" group-title="France",Canal+ Sport HD
-https://blcco.linkip.org/live/843_.m3u8;;http://ar.ycncdn.online/live/117/index.m3u8;;https://vavoo.to/live2/play3/1881505779.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8;;http://ar.ycncdn.online/live/117/index.m3u8
 #EXTINF:-1 tvg-id="CanalPlusFoot.fr" tvg-name="Canal+ Foot HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Foot_color.png?h=100" group-title="France",Canal+ Foot HD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_foot/index.m3u8;;https://blcco.linkip.org/live/836_.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Foot.m3u8
 #EXTINF:-1 tvg-id="CanalPlusKids.fr" tvg-name="Canal+ Kids HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Kids_color.png?h=100" group-title="France",Canal+ Kids HD
