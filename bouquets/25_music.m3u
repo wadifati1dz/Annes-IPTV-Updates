@@ -32,19 +32,19 @@ https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
 #EXTINF:-1 tvg-id="PanoramaFM.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/music_panorama_fm_hd.png" group-title="Music",Panorama FM HD - بانوراما إف إم
 https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8
 
-#EXTINF:-1 tvg-id="Tarab.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Tarab HD - قناة طرب (روائع الطرب العربي)
+#EXTINF:-1 tvg-id="Tarab.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/music_tarab_hd.jpg" group-title="Music",Tarab HD - قناة طرب (روائع الطرب العربي)
 https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Fairuz.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/music_fairuz_hd.png" group-title="Music",Fairuz HD - قناة فيروز 24/7
 https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MohammedAbdo.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Mohammed Abdo HD - قناة فنان العرب محمد عبده 24/7
+#EXTINF:-1 tvg-id="MohammedAbdo.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/music_mohammed_abdo_hd.webp" group-title="Music",Mohammed Abdo HD - قناة فنان العرب محمد عبده 24/7
 https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
 
-#EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Abdulmajeed Abdullah HD - قناة عبدالمجيد عبدالله 24/7
+#EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/music_abdulmajeed_abdullah_hd.jpg" group-title="Music",Abdulmajeed Abdullah HD - قناة عبدالمجيد عبدالله 24/7
 https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
 
-#EXTINF:-1 tvg-id="RashidAlMajed.sa" tvg-country="SA" tvg-language="ar" tvg-logo="annes_music.png" group-title="Music",Rashed Al Majed HD - قناة راشد الماجد 24/7
+#EXTINF:-1 tvg-id="RashidAlMajed.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/music_rashed_al_majed_hd.jpg" group-title="Music",Rashed Al Majed HD - قناة راشد الماجد 24/7
 https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8
 
 #EXTINF:-1 tvg-id="MajidAlMohandis.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/music_majid_al_mohandis_hd.jpg" group-title="Music",Majid Al Mohandis HD - قناة ماجد المهندس 24/7
