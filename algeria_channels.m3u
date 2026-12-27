@@ -8473,7 +8473,7 @@ https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="SwerveCombat.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Swerve Combat FHD - سويرف للرياضات القتالية
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PersianaFight.eu" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Persiana Fight HD - برسيانا فايت
+#EXTINF:-1 tvg-id="PersianaFight.eu" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/persiana_fight.png" group-title="Combat",Persiana Fight HD - برسيانا فايت
 https://fighthls.persiana.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="TVSBoxing.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",TVS Boxing - قناة الملاكمة الكلاسيكية
@@ -8491,7 +8491,7 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_cha
 #EXTINF:-1 tvg-id="AntennaMartialArts.ru" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Antenna Martial Arts - الفنون القتالية
 https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 
-#EXTINF:-1 tvg-id="HardKnocksFC.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Hard Knocks FC HD - بطولة القتال الحر MMA
+#EXTINF:-1 tvg-id="HardKnocksFC.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/hard_knocks_fc.jpg" group-title="Combat",Hard Knocks FC HD - بطولة القتال الحر MMA
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
 
 #EXTINF:-1 tvg-id="TNAWrestling.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",TNA Wrestling HD - المصارعة الحرة TNA
@@ -8506,7 +8506,7 @@ https://jmp2.uk/plu-5e98b0447665f200078caded.m3u8
 #EXTINF:-1 tvg-id="FlicksOfFury.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Flicks of Fury HD - فنون القتال والكونغ فو
 https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
 
-#EXTINF:-1 tvg-id="UltimateClassicWrestling.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Ultimate Classic Wrestling - المصارعة الكلاسيكية
+#EXTINF:-1 tvg-id="UltimateClassicWrestling.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ultimate_classic_wrestling.jpg" group-title="Combat",Ultimate Classic Wrestling - المصارعة الكلاسيكية
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/652516fb7971630008a58e74/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 
 #EXTINF:-1 tvg-id="StrongmanCL.us" tvg-language="en" tvg-logo="annes_sport.png" group-title="Combat",Strongman Champions League FHD - أبطال القوة البدنية
