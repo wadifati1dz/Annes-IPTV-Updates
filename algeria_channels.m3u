@@ -382,10 +382,10 @@ https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_life.jpg" group-title="France",RMC Life FHD
 https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
 
-#EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/RMC_Sport_1_logo_2018.svg/240px-RMC_Sport_1_logo_2018.svg.png" group-title="France",RMC Sport 1 FHD
+#EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport 1 FHD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 
-#EXTINF:-1 tvg-id="RMCSport2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/RMC_Sport_2_logo_2018.svg/240px-RMC_Sport_2_logo_2018.svg.png" group-title="France",RMC Sport 2 FHD
+#EXTINF:-1 tvg-id="RMCSport2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport 2 FHD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_2/index.m3u8
 #EXTINF:-1 tvg-id="DAZN1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_dazn_combat_hd.png" group-title="France",DAZN 1 (Ligue 1) FHD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_1/index.m3u8
@@ -463,7 +463,7 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8;;https://vavo
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_life.png" group-title="Lifestyle",RMC Life HD
 https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
-#EXTINF:-1 tvg-id="RMCTalkSport.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1100002RF_20260622T063925SQUARE.png" group-title="Sports",RMC Sport Talk - After Foot TV HD
+#EXTINF:-1 tvg-id="RMCTalkSport.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="Sports",RMC Sport Talk - After Foot TV HD
 https://jmp2.uk/stvp-FR1100002RF
 #EXTINF:-1 tvg-id="RMCMecanic.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300003ZB_20241015T042802SQUARE.png" group-title="Sports;Auto",RMC Mecanic HD
 https://jmp2.uk/stvp-FR300003ZB
@@ -1368,7 +1368,7 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8;;https://r.eu.
 #EXTINF:-1 tvg-id="Eurosport2.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",Eurosport 2 FR HD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",RMC Sport 1 FR HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",RMC Sport 1 FR HD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8;;https://lb.oz-tv.store/channel/RMC_Sport_1
 
 #EXTINF:-1 tvg-id="LEquipe.fr" tvg-country="FR" tvg-language="fr" group-title="Sports",L'Équipe FR HD
