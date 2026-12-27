@@ -7223,7 +7223,7 @@ https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 tvg-id="BEKSports.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/1l3t5jd.png" group-title="US",BEK Sports West
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/VBKoLHk.png" group-title="US",Bellator MMA
+#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_bellator_mma_hd.png" group-title="US",Bellator MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 
 #EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="US",CBS Sports Golazo Network
@@ -8454,16 +8454,16 @@ http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
 #EXTINF:-1 tvg-id="DAZNCombat.uk" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_dazn_combat_hd.png" group-title="Combat",DAZN Combat HD - دازن للقتال والملاكمة
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 
-#EXTINF:-1 tvg-id="PFLMMA.us" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/PFL_Logo.svg/240px-PFL_Logo.svg.png" group-title="Combat",PFL MMA HD - فنون القتال المختلطة PFL
+#EXTINF:-1 tvg-id="PFLMMA.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_pfl_mma_hd.jpg" group-title="Combat",PFL MMA HD - فنون القتال المختلطة PFL
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 
-#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bellator_MMA_logo.svg/240px-Bellator_MMA_logo.svg.png" group-title="Combat",Bellator MMA HD - بيلاتور MMA
+#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_bellator_mma_hd.png" group-title="Combat",Bellator MMA HD - بيلاتور MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 
 #EXTINF:-1 tvg-id="FightBox.eu" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_fightbox_hd.png" group-title="Combat",FightBox HD - فايت بوكس للقتال
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 
-#EXTINF:-1 tvg-id="GloryKickboxing.eu" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Glory_Kickboxing_logo.svg/240px-Glory_Kickboxing_logo.svg.png" group-title="Combat",Glory Kickboxing HD - غلوري كيك بوكسينغ
+#EXTINF:-1 tvg-id="GloryKickboxing.eu" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_glory_kickboxing_hd.jpg" group-title="Combat",Glory Kickboxing HD - غلوري كيك بوكسينغ
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MMATV.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_mma_tv_fhd.png" group-title="Combat",MMA-TV FHD - قناة MMA العالمية
@@ -8517,5 +8517,5 @@ https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_r
 #EXTINF:-1 tvg-id="RedBullTV.at" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_red_bull_tv_fhd.png" group-title="Combat",Red Bull TV FHD - منافسات وتحديات ريد بول
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
-#EXTINF:-1 tvg-id="ESPNTheOcho.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_espn8_the_ocho_fhd.png" group-title="Combat",ESPN8 The Ocho FHD - منافسات ومبارزات متنوعة
+#EXTINF:-1 tvg-id="ESPNTheOcho.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_espn8_the_ocho_fhd.jpg" group-title="Combat",ESPN8 The Ocho FHD - منافسات ومبارزات متنوعة
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
