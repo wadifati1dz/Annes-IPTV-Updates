@@ -31,7 +31,7 @@ http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 #EXTINF:-1 tvg-id="Beautyz.fashion" tvg-language="en" tvg-logo="https://cbilling-tv.app/logos/d1ac0595dc05.webp" group-title="Fashion TV",Beautyz HD - بيوتيز للجمال
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CJOnStyle.fashion" tvg-language="ko" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/annes_fashion.png" group-title="Fashion TV",CJ OnStyle K-Beauty - الموضة والجمال الكوري
+#EXTINF:-1 tvg-id="CJOnStyle.fashion" tvg-language="ko" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cj_onstyle.jpg" group-title="Fashion TV",CJ OnStyle K-Beauty - الموضة والجمال الكوري
 https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8;;https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AmericasNextTopModel.fashion" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/68679fc6bb46d0bdd38ac9a4/colorLogoPNG_1756466390265.png" group-title="Fashion TV",America's Next Top Model HD - عارضات الأزياء
@@ -46,10 +46,10 @@ https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BrideTV.fashion" tvg-language="en" tvg-logo="https://i.imgur.com/snZMucg.png" group-title="Fashion TV",Bride TV - قناة العروس والجمال
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_013/Stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LuxeLife.fashion" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/annes_fashion.png" group-title="Fashion TV",30A Luxe Life HD - الفخامة والموضة
+#EXTINF:-1 tvg-id="LuxeLife.fashion" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/luxe_life.jpg" group-title="Fashion TV",30A Luxe Life HD - الفخامة والموضة
 https://30a-tv.com/feeds/vidaa/luxelife.m3u8
 
-#EXTINF:-1 tvg-id="EEntertainment.fashion" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/annes_fashion.png" group-title="Fashion TV",E! Entertainment FHD - الموضة والسجادة الحمراء
+#EXTINF:-1 tvg-id="EEntertainment.fashion" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/e_entertainment.png" group-title="Fashion TV",E! Entertainment FHD - الموضة والسجادة الحمراء
 http://23.237.104.106:8080/USA_E/index.m3u8
 
 #EXTINF:-1 tvg-id="Bravo.fashion" tvg-language="en" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png" group-title="Fashion TV",Bravo HD - الموضة والتصميم
