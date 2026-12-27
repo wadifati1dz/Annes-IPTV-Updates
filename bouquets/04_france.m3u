@@ -419,51 +419,51 @@ https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8
 
 # --- Rakuten TV France ---
-#EXTINF:-1 tvg-id="CineNanar.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/YnUZd3W.png" group-title="France",Rakuten TV - Cine Nanar FR
+#EXTINF:-1 tvg-id="CineNanar.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" group-title="France",Rakuten TV - Cine Nanar FR
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CineWestern.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/tteOFkL.png" group-title="France",Rakuten TV - Cine Western (France) FR
+#EXTINF:-1 tvg-id="CineWestern.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" group-title="France",Rakuten TV - Cine Western (France) FR
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="EmotionL.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/MP34aaj.png" group-title="France",Rakuten TV - Emotion L FR
+#EXTINF:-1 tvg-id="EmotionL.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" group-title="France",Rakuten TV - Emotion L FR
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-id="FrequenceNovelas.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/fEjNAps.png" group-title="France",Rakuten TV - Frequence Novelas FR
+#EXTINF:-1 tvg-id="FrequenceNovelas.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" group-title="France",Rakuten TV - Frequence Novelas FR
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-id="IntoCrime.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/43at4M2.png" group-title="France",Rakuten TV - Into Crime FR
+#EXTINF:-1 tvg-id="IntoCrime.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" group-title="France",Rakuten TV - Into Crime FR
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-country="FR" tvg-language="fr" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="France",Rakuten TV - Mr Bean Animated FR FR
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" group-title="France",Rakuten TV - Mr Bean Animated FR FR
 https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="NatureTime.ca" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="France",Rakuten TV - NatureTime France FR
+#EXTINF:-1 tvg-id="NatureTime.ca" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" group-title="France",Rakuten TV - NatureTime France FR
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ScreamIN.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="France",Rakuten TV - ScreamIN FR
+#EXTINF:-1 tvg-id="ScreamIN.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" group-title="France",Rakuten TV - ScreamIN FR
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-id="RakutenTVWestern.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV Western & Rétro FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenTVWestern.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV Western & Rétro FR
 https://jmp2.uk/stvp-FR900003DP
-#EXTINF:-1 tvg-id="Brefcinema.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Brefcinema FR FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="Brefcinema.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Brefcinema FR FR
 https://jmp2.uk/stvp-FRBA1000009KO
-#EXTINF:-1 tvg-id="RakutenFR11.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - BBC Top Gear France FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenFR11.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - BBC Top Gear France FR
 https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RakutenFR12.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Beyblade FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenFR12.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Beyblade FR
 https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="RakutenFR13.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - FilmRise Binge Watch France FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenFR13.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - FilmRise Binge Watch France FR
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021
-#EXTINF:-1 tvg-id="RakutenFR14.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - FilmRise Séries France FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenFR14.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - FilmRise Séries France FR
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883033
-#EXTINF:-1 tvg-id="RakutenFR15.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - FilmRise Z Nation France FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenFR15.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - FilmRise Z Nation France FR
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883103
-#EXTINF:-1 tvg-id="RakutenFR16.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - ITV Un Village Français FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenFR16.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - ITV Un Village Français FR
 https://amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancais-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="RakutenFR17.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - MyTime Movie Network France FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenFR17.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - MyTime Movie Network France FR
 https://mytimemoviefrance-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RakutenFR18.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Travelxp France FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenFR18.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Travelxp France FR
 https://travelxp-travelxp-4-fr.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RakutenFR19.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Vevo Hip-Hop et RnB FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="RakutenFR19.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Vevo Hip-Hop et RnB FR
 https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - CGTN Français FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="CGTNFrench.cn" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - CGTN Français FR
 https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-id="QwestTV.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Qwest TV FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="QwestTV.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Qwest TV FR
 https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
-#EXTINF:-1 tvg-id="TraceUrban.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Trace Urban FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="TraceUrban.fr" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Trace Urban FR
 https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-id="VevoPop.us" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Vevo Pop FR
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rakuten_tv.png" tvg-id="VevoPop.us" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Vevo Pop FR
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/59/Paramount_Channel.svg/240px-Paramount_Channel.svg.png" tvg-id="ParamountChannel.fr" tvg-country="FR" tvg-language="fr" group-title="France",Paramount Channel FR HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paramount_channel/live.livx/playlist.m3u8
