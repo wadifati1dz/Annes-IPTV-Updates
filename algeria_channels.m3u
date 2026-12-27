@@ -370,7 +370,7 @@ http://99.27.51.147:8080/M6/index.m3u8;;https://n-5-2.eu.cdn-redge.media/livehls
 #EXTINF:-1 tvg-id="M6Music.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630" group-title="France",M6 Music HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="E.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/E%21_Logo.svg/240px-E%21_Logo.svg.png" group-title="France",E! Entertainment FR HD
+#EXTINF:-1 tvg-id="E.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_e_entertainment.png" group-title="France",E! Entertainment FR HD
 http://23.237.104.106:8080/USA_E/index.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/e/index.m3u8
 
 #EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/632/w512" group-title="France",RMC Découverte FHD
@@ -379,7 +379,7 @@ https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="RMCStory.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/631/w512" group-title="France",RMC Story FHD
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_story/index.m3u8
 
-#EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="France",RMC Life FHD
+#EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_life.jpg" group-title="France",RMC Life FHD
 https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
 
 #EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/RMC_Sport_1_logo_2018.svg/240px-RMC_Sport_1_logo_2018.svg.png" group-title="France",RMC Sport 1 FHD
@@ -393,7 +393,7 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_1/index.m3u8
 #EXTINF:-1 tvg-id="DAZN2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_dazn_combat_hd.png" group-title="France",DAZN 2 (Ligue 1) FHD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_2/index.m3u8
 
-#EXTINF:-1 tvg-id="ChasseEtPeche.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/e/e7/Chasse_et_P%C3%AAche_logo.svg/240px-Chasse_et_P%C3%AAche_logo.svg.png" group-title="France",Chasse & Pêche FR HD - الصيد البري والبحري
+#EXTINF:-1 tvg-id="ChasseEtPeche.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_chasse_peche.jpg" group-title="France",Chasse & Pêche FR HD - الصيد البري والبحري
 http://edge02.cdn.omxx.net/live/fr/fr/unit/chasse_peche/index.m3u8
 #EXTINF:-1 tvg-id="Arte.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/arte_fr.png" group-title="France",Arte France HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8;;https://raw.githubusercontent.com/Paradise-91/ParaTV/main/playlists/paratv/group/tf1plus/tf1plus.m3u?chno=207
@@ -431,7 +431,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8;;https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8;;https://lb.oz-tv.store/channel/RMC_Story
 #EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_decouverte.png" group-title="France",RMC Découverte HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8;;https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8;;https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Cherie25.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Ch%C3%A9rie_25_%282015%29.svg/500px-Logo_Ch%C3%A9rie_25_%282015%29.svg.png" group-title="France",RMC Life (Chérie 25) HD
+#EXTINF:-1 tvg-id="Cherie25.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_life.jpg" group-title="France",RMC Life (Chérie 25) HD
 http://99.27.51.147:8080/Cherie25/index.m3u8;;https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8;;https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ParisPremiere.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Paris_Premiere_color.png?h=100" group-title="France",Paris Première HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
@@ -441,13 +441,13 @@ http://ar.ycncdn.online/live/106/index.m3u8;;https://vavoo.to/live2/play3/183959
 http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_cinema/index.m3u8;;http://ar.ycncdn.online/live/107/index.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Cin%C3%A9ma.m3u8
 #EXTINF:-1 tvg-id="CanalPlusSport.fr" tvg-name="Canal+ Sport HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Sport_color.png?h=100" group-title="France",Canal+ Sport HD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_sport/index.m3u8;;http://ar.ycncdn.online/live/117/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusFoot.fr" tvg-name="Canal+ Foot HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Foot_color.png?h=100" group-title="France",Canal+ Foot HD
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr" tvg-name="Canal+ Foot HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_canal_foot.png" group-title="France",Canal+ Foot HD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_foot/index.m3u8;;https://blcco.linkip.org/live/836_.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Foot.m3u8
-#EXTINF:-1 tvg-id="CanalPlusKids.fr" tvg-name="Canal+ Kids HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_Kids_color.png?h=100" group-title="France",Canal+ Kids HD
+#EXTINF:-1 tvg-id="CanalPlusKids.fr" tvg-name="Canal+ Kids HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_canal_kids.jpg" group-title="France",Canal+ Kids HD
 https://blcco.linkip.org/live/848_.m3u8;;http://ar.ycncdn.online/live/110/index.m3u8;;https://lb.oz-tv.store/channel/Canal_+_Kids.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/infosport_plus.png" tvg-id="InfosportPlus.fr" tvg-name="INFOSPORT+ HD" tvg-country="FR" tvg-language="fr" group-title="France",INFOSPORT+ HD (Canal+)
 http://edge02.cdn.omxx.net/live/fr/fr/unit/infosport_hd/index.m3u8
-#EXTINF:-1 tvg-id="CanalJ.fr" tvg-name="Canal J HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_J_color.png?h=100" group-title="France",Canal J HD
+#EXTINF:-1 tvg-id="CanalJ.fr" tvg-name="Canal J HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_canal_j.jpg" group-title="France",Canal J HD
 https://lb.oz-tv.store/channel/Canal_J.m3u8
 #EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-name="Ciné+ Frisson HD" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Cine_Frisson_color.png?h=100" group-title="France",Ciné+ Frisson HD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/tracks-v1a1/mono.ts.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cine_frisson/live.livx/playlist.m3u8
@@ -477,15 +477,15 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.
 https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8
 #EXTINF:-1 tvg-id="PlutoSeriesFR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/pluto_series.png" group-title="Entertainment",Pluto TV Séries FR
 https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8
-#EXTINF:-1 tvg-id="ChassePeche.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/chasse_peche.png" group-title="France",Chasse & Pêche HD
+#EXTINF:-1 tvg-id="ChassePeche.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_chasse_peche.jpg" group-title="France",Chasse & Pêche HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Animaux.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/animaux.png" group-title="France",Animaux HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Automoto.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/automoto.png" group-title="France",Automoto HD
+#EXTINF:-1 tvg-id="Automoto.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_automoto.jpg" group-title="France",Automoto HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Action.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/action.png" group-title="France",Action HD
+#EXTINF:-1 tvg-id="Action.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_action.png" group-title="France",Action HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="AB1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ab1.png" group-title="France",AB1 HD
+#EXTINF:-1 tvg-id="AB1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_ab1.jpg" group-title="France",AB1 HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Mangas.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mangas.png" group-title="France",Mangas HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
@@ -743,9 +743,9 @@ https://jmp2.uk/plu-6130d9c712c2b000070abb50.m3u8
 https://jmp2.uk/plu-66b227b446762a000846c208.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2nd5Cox.png" group-title="France" tvg-id="6ter.fr@SD",6ter (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9C7UsOe.png" group-title="France" tvg-id="AB1.fr@SD",AB1 (720p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_ab1.jpg" group-title="France" tvg-id="AB1.fr@SD",AB1 (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Zv9VsVq.png" group-title="France" tvg-id="Action.fr@SD",Action (540p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_action.png" group-title="France" tvg-id="Action.fr@SD",Action (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="France" tvg-id="ADNTVPlus.fr@SD",ADN TV+ (720p)
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
@@ -765,7 +765,7 @@ https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EPIMMaB.png" group-title="France" tvg-id="AntenneReunion.fr@SD",Antenne Réunion (720p) [Not 24/7]
 https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ebf2uc7.png" group-title="France" tvg-id="Automotolachaine.fr@SD",Automoto la chaine (720p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_automoto.jpg" group-title="France" tvg-id="Automotolachaine.fr@SD",Automoto la chaine (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg" group-title="France" tvg-id="BFM2.fr@HD",BFM2 (1080p)
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
