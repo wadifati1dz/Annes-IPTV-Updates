@@ -75,3 +75,6 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
 #EXTINF:-1 tvg-id="ESPNTheOcho.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_espn8_the_ocho_fhd.jpg" group-title="Combat",ESPN8 The Ocho FHD - منافسات ومبارزات متنوعة
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportCombat.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport_combat.png" group-title="Combat",RMC Sport Combat FHD - آر إم سي للقتال
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_combat/index.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8

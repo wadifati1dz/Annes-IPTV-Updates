@@ -8531,3 +8531,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a3
 
 #EXTINF:-1 tvg-id="ShahidSBC.sa" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/shahid_green.png" group-title="Shahid",Shahid SBC FHD - قناة SBC
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportCombat.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport_combat.png" group-title="Combat",RMC Sport Combat FHD - آر إم سي للقتال
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_combat/index.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportCombat.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport_combat.png" group-title="France",RMC Sport Combat FHD
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_combat/index.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
