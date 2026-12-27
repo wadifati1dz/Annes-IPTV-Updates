@@ -85,9 +85,6 @@ https://freem3u.xyz/api/live/play.m3u8?vid=215;;dramalive://live_tv_new_auto_058
 #EXTINF:-1 tvg-id="GurmeTV.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://i.imgur.com/Q8ITIMl.png" group-title="Cooking",beΙN Gurme HD - بي إن غورميه التركية (المطبخ التركي والعالمي)
 https://vavoo.to/live2/play3/3583230858.m3u8;;https://vavoo.to/live2/play3/950394656.m3u8
 
-#EXTINF:-1 tvg-id="CasaeCozinha.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://i.imgur.com/DMRkYYx.png" group-title="Cooking",Casa e Cozinha HD - كازا إي كوزينيا البرتغالية (الطبخ وفنون المطبخ)
-https://vavoo.to/live2/play3/3354497993.m3u8
-
 #EXTINF:-1 tvg-id="CanalPlusKuchnia.pl" tvg-country="PL" tvg-language="pl" tvg-logo="https://i.imgur.com/d1JTJBl.png" group-title="Cooking",Canal+ Kuchnia HD - كانال بلوس كوخنيا البولندية (الطبخ والوصفات العالمية)
 http://92.114.85.87:8019/play/a009/index.m3u8;;https://vavoo.to/live2/play3/2826721201.m3u8;;dramalive://live_tv_new_auto_8310b289b172e7bbaf269a1f46bb42ea
 
