@@ -8519,3 +8519,22 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
 #EXTINF:-1 tvg-id="ESPNTheOcho.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_espn8_the_ocho_fhd.jpg" group-title="Combat",ESPN8 The Ocho FHD - منافسات ومبارزات متنوعة
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+
+#EXTINF:-1 tvg-id="ShahidBabAlHara.sa" tvg-language="ar" tvg-logo="annes_shahid.png" group-title="Shahid",Shahid Bab Al Hara FHD - باب الحارة 24/7
+https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ShahidMaraya.sa" tvg-language="ar" tvg-logo="annes_shahid.png" group-title="Shahid",Shahid Maraya FHD - مرايا 24/7
+https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ShahidAflam.sa" tvg-language="ar" tvg-logo="annes_shahid.png" group-title="Shahid",Shahid Aflam FHD - أفلام شاهد 24/7
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ShahidMoviesAction.sa" tvg-language="ar" tvg-logo="annes_shahid.png" group-title="Shahid",Shahid Movies Action FHD - أفلام أكشن 24/7
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ShahidMoviesThriller.sa" tvg-language="ar" tvg-logo="annes_shahid.png" group-title="Shahid",Shahid Movies Thriller FHD - أفلام إثارة 24/7
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ShahidBigTimePlus.sa" tvg-language="ar" tvg-logo="annes_shahid.png" group-title="Shahid",Shahid Big Time Plus FHD - بيغ تايم بلس
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
+
