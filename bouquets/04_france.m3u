@@ -473,11 +473,11 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/13eme_rue/live.livx/playlist.m3u8
 
 # --- Bouquet RMC (Sport & Documentaires) ---
-#EXTINF:-1 tvg-id="RMCMystere.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Mystère HD (Documentaire)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_mystere.jpg" tvg-id="RMCMystere.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Mystère HD (Documentaire)
 https://jmp2.uk/stvp-FR300006GF
-#EXTINF:-1 tvg-id="RMCAlerteSecours.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Alerte Secours HD (Documentaire)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_alerte_secours.jpg" tvg-id="RMCAlerteSecours.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Alerte Secours HD (Documentaire)
 https://jmp2.uk/stvp-FR30000271
-#EXTINF:-1 tvg-id="RMCJiraiDormir.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC J'irai dormir chez vous HD (Documentaire)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_jirai_dormir.png" tvg-id="RMCJiraiDormir.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC J'irai dormir chez vous HD (Documentaire)
 https://jmp2.uk/stvp-FRBD4800001P4
-#EXTINF:-1 tvg-id="RMCTalkSport.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Grands Reportages & Sport HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_grands_reportages.png" tvg-id="RMCTalkSport.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Grands Reportages & Sport HD
 https://jmp2.uk/stvp-FR300004J5

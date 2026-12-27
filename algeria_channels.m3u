@@ -827,13 +827,13 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/13eme_rue/index.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/13eme_rue/live.livx/playlist.m3u8
 
 # --- Bouquet RMC (Sport & Documentaires) ---
-#EXTINF:-1 tvg-id="RMCMystere.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Mystère HD (Documentaire)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_mystere.jpg" tvg-id="RMCMystere.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Mystère HD (Documentaire)
 https://jmp2.uk/stvp-FR300006GF
-#EXTINF:-1 tvg-id="RMCAlerteSecours.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Alerte Secours HD (Documentaire)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_alerte_secours.jpg" tvg-id="RMCAlerteSecours.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Alerte Secours HD (Documentaire)
 https://jmp2.uk/stvp-FR30000271
-#EXTINF:-1 tvg-id="RMCJiraiDormir.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC J'irai dormir chez vous HD (Documentaire)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_jirai_dormir.png" tvg-id="RMCJiraiDormir.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC J'irai dormir chez vous HD (Documentaire)
 https://jmp2.uk/stvp-FRBD4800001P4
-#EXTINF:-1 tvg-id="RMCTalkSport.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Grands Reportages & Sport HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_grands_reportages.png" tvg-id="RMCTalkSport.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Grands Reportages & Sport HD
 https://jmp2.uk/stvp-FR300004J5
 
 # ==============================================================================
@@ -864,13 +864,13 @@ https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="RMCMystere.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300006GF_20241106T142644SQUARE.png" group-title="Documentary",RMC Mystère FR HD - آر إم سي الألغاز والغموض
+#EXTINF:-1 tvg-id="RMCMystere.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_mystere.jpg" group-title="Documentary",RMC Mystère FR HD - آر إم سي الألغاز والغموض
 https://jmp2.uk/stvp-FR300006GF
 
-#EXTINF:-1 tvg-id="RMCAlerteSecours.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR30000271_20260721T035912SQUARE.png" group-title="Documentary",RMC Alerte Secours FR HD - آر إم سي الإنقاذ والطوارئ
+#EXTINF:-1 tvg-id="RMCAlerteSecours.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_alerte_secours.jpg" group-title="Documentary",RMC Alerte Secours FR HD - آر إم سي الإنقاذ والطوارئ
 https://jmp2.uk/stvp-FR30000271
 
-#EXTINF:-1 tvg-id="RMCJiraiDormir.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4800001P4_20260310T031732SQUARE.png" group-title="Documentary",RMC J'irai dormir chez vous FR HD - سأنام عندك وثائقي المغامرات
+#EXTINF:-1 tvg-id="RMCJiraiDormir.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_jirai_dormir.png" group-title="Documentary",RMC J'irai dormir chez vous FR HD - سأنام عندك وثائقي المغامرات
 https://jmp2.uk/stvp-FRBD4800001P4
 
 #EXTINF:-1 tvg-id="BFMGrandsReportages.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300004J5_20241015T040221SQUARE.png" group-title="Documentary",BFM Grands Reportages FR HD - التحقيقات والتقارير الكبرى
