@@ -1,9 +1,9 @@
 {
-  "sha256": "2e0d32ed561617ea08474f1e5068a11cf0534109127ecba8435242d919eb7721",
+  "sha256": "261f3188cb81fc60f0a9b819096c10c29192dc6f8bbd0d6e94f780ed7c418c6d",
   "channels": 2719,
   "bouquets": 59,
   "updatedAt": 1798401402,
-  "version": 3,
+  "version": 4,
   "channel_count": 2740,
-  "updated_at": "2026-12-27T20:30:09Z"
+  "updated_at": "2026-12-27T20:34:13Z"
 }
