@@ -66,3 +66,6 @@ https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1 tvg-id="ShahidBigTimePlus.sa" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/shahid_green.png" group-title="Shahid",Shahid Big Time Plus FHD - بيغ تايم بلس
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
 
+
+#EXTINF:-1 tvg-id="ShahidSBC.sa" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/shahid_green.png" group-title="Shahid",Shahid SBC FHD - قناة SBC
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
