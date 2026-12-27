@@ -16,62 +16,62 @@ https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 #EXTINF:-1 tvg-id="BellatorMMA.us" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bellator_MMA_logo.svg/240px-Bellator_MMA_logo.svg.png" group-title="Combat",Bellator MMA HD - بيلاتور MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 
-#EXTINF:-1 tvg-id="FightBox.eu" tvg-language="en" tvg-logo="https://i.imgur.com/7J5v5bV.png" group-title="Combat",FightBox HD - فايت بوكس للقتال
+#EXTINF:-1 tvg-id="FightBox.eu" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_fightbox_hd.png" group-title="Combat",FightBox HD - فايت بوكس للقتال
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="GloryKickboxing.eu" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Glory_Kickboxing_logo.svg/240px-Glory_Kickboxing_logo.svg.png" group-title="Combat",Glory Kickboxing HD - غلوري كيك بوكسينغ
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MMATV.us" tvg-language="en" tvg-logo="https://i.imgur.com/Qxco1eW.png" group-title="Combat",MMA-TV FHD - قناة MMA العالمية
+#EXTINF:-1 tvg-id="MMATV.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_mma_tv_fhd.png" group-title="Combat",MMA-TV FHD - قناة MMA العالمية
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SwerveCombat.us" tvg-language="en" tvg-logo="https://i.imgur.com/eFZh7aG.png" group-title="Combat",Swerve Combat FHD - سويرف للرياضات القتالية
+#EXTINF:-1 tvg-id="SwerveCombat.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_swerve_combat_fhd.png" group-title="Combat",Swerve Combat FHD - سويرف للرياضات القتالية
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PersianaFight.eu" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/persiana_fight.png" group-title="Combat",Persiana Fight HD - برسيانا فايت
 https://fighthls.persiana.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="TVSBoxing.us" tvg-language="en" tvg-logo="https://i.imgur.com/30ZoF75.png" group-title="Combat",TVS Boxing - قناة الملاكمة الكلاسيكية
+#EXTINF:-1 tvg-id="TVSBoxing.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_tvs_boxing.png" group-title="Combat",TVS Boxing - قناة الملاكمة الكلاسيكية
 https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
 
-#EXTINF:-1 tvg-id="FastAndFunBox.eu" tvg-language="en" tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="Combat",Fast&FunBox HD - الرياضات القتالية والخطرة
+#EXTINF:-1 tvg-id="FastAndFunBox.eu" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_fast_funbox_hd.png" group-title="Combat",Fast&FunBox HD - الرياضات القتالية والخطرة
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NonStopKungFu.us" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" group-title="Combat",NonStop Kung Fu HD - فنون الكونغ فو
+#EXTINF:-1 tvg-id="NonStopKungFu.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_nonstop_kung_fu_hd.png" group-title="Combat",NonStop Kung Fu HD - فنون الكونغ فو
 https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
 
-#EXTINF:-1 tvg-id="WuTangCollection.us" tvg-language="en" tvg-logo="https://i.imgur.com/sz55sBl.png" group-title="Combat",Wu Tang Collection HD - الكونغ فو والكاراتيه
+#EXTINF:-1 tvg-id="WuTangCollection.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_wu_tang_collection_hd.png" group-title="Combat",Wu Tang Collection HD - الكونغ فو والكاراتيه
 https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
 
-#EXTINF:-1 tvg-id="AntennaMartialArts.ru" tvg-language="en" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" group-title="Combat",Antenna Martial Arts - الفنون القتالية
+#EXTINF:-1 tvg-id="AntennaMartialArts.ru" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_antenna_martial_arts.png" group-title="Combat",Antenna Martial Arts - الفنون القتالية
 https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 
 #EXTINF:-1 tvg-id="HardKnocksFC.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/hard_knocks_fc.jpg" group-title="Combat",Hard Knocks FC HD - بطولة القتال الحر MMA
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
 
-#EXTINF:-1 tvg-id="TNAWrestling.us" tvg-language="en" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-title="Combat",TNA Wrestling HD - المصارعة الحرة TNA
+#EXTINF:-1 tvg-id="TNAWrestling.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_tna_wrestling_hd.png" group-title="Combat",TNA Wrestling HD - المصارعة الحرة TNA
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
 
-#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="Combat",American Ninja Warrior FHD - محارب النينجا
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_american_ninja_warrior_fhd.png" group-title="Combat",American Ninja Warrior FHD - محارب النينجا
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 
-#EXTINF:-1 tvg-id="PlutoTVPeleas.es" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5e98b0447665f200078caded/colorLogoPNG.png" group-title="Combat",Pluto TV Peleas HD - نزالات القتال والملاكمة
+#EXTINF:-1 tvg-id="PlutoTVPeleas.es" tvg-language="es" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_pluto_tv_peleas_hd.png" group-title="Combat",Pluto TV Peleas HD - نزالات القتال والملاكمة
 https://jmp2.uk/plu-5e98b0447665f200078caded.m3u8
 
-#EXTINF:-1 tvg-id="FlicksOfFury.us" tvg-language="en" tvg-logo="https://i.imgur.com/rtL5L81.png" group-title="Combat",Flicks of Fury HD - فنون القتال والكونغ فو
+#EXTINF:-1 tvg-id="FlicksOfFury.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_flicks_of_fury_hd.png" group-title="Combat",Flicks of Fury HD - فنون القتال والكونغ فو
 https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
 
 #EXTINF:-1 tvg-id="UltimateClassicWrestling.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ultimate_classic_wrestling.jpg" group-title="Combat",Ultimate Classic Wrestling - المصارعة الكلاسيكية
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/652516fb7971630008a58e74/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 
-#EXTINF:-1 tvg-id="StrongmanCL.us" tvg-language="en" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="Combat",Strongman Champions League FHD - أبطال القوة البدنية
+#EXTINF:-1 tvg-id="StrongmanCL.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_strongman_champions_league_fhd.png" group-title="Combat",Strongman Champions League FHD - أبطال القوة البدنية
 https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FUELTV.eu" tvg-language="en" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Combat",FUEL TV FHD - الرياضات القتالية والخطرة
+#EXTINF:-1 tvg-id="FUELTV.eu" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_fuel_tv_fhd.png" group-title="Combat",FUEL TV FHD - الرياضات القتالية والخطرة
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
 
-#EXTINF:-1 tvg-id="RedBullTV.at" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Combat",Red Bull TV FHD - منافسات وتحديات ريد بول
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_red_bull_tv_fhd.png" group-title="Combat",Red Bull TV FHD - منافسات وتحديات ريد بول
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
-#EXTINF:-1 tvg-id="ESPNTheOcho.us" tvg-language="en" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" group-title="Combat",ESPN8 The Ocho FHD - منافسات ومبارزات متنوعة
+#EXTINF:-1 tvg-id="ESPNTheOcho.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_espn8_the_ocho_fhd.png" group-title="Combat",ESPN8 The Ocho FHD - منافسات ومبارزات متنوعة
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8

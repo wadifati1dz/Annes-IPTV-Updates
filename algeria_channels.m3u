@@ -2298,7 +2298,7 @@ https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FightBox.nl" tvg-country="NL" tvg-language="en" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Box Premium",FightBox HD
 https://webtvstream.bhtelecom.ba/fightbox.m3u8
 
-#EXTINF:-1 tvg-id="FastFunBox.nl" tvg-country="NL" tvg-language="en" tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="Box Premium",Fast&FunBox HD
+#EXTINF:-1 tvg-id="FastFunBox.nl" tvg-country="NL" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_fast_funbox_hd.png" group-title="Box Premium",Fast&FunBox HD
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FashionBox.nl" tvg-country="NL" tvg-language="en" tvg-logo="https://i.imgur.com/Taqj4yi.png" group-title="Box Premium",FashionBox HD
@@ -3687,7 +3687,7 @@ https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8
 #EXTINF:-1 tvg-id="FifthGear.uk" tvg-country="UK" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3000022R9_20260915T042127SQUARE.png" group-title="Auto & Moto",Fifth Gear HD - فيفث جير (البرنامج البريطاني الشهير لاختبارات وتجارب السيارات)
 https://jmp2.uk/stvp-IN3000022R9
 
-#EXTINF:-1 tvg-id="FastFunBox.nl" tvg-country="NL" tvg-language="en" tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="Auto & Moto",Fast & FunBox HD - فاست آند فان بوكس (سباقات المحركات، موتوكروس والرياضات الجريئة)
+#EXTINF:-1 tvg-id="FastFunBox.nl" tvg-country="NL" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_fast_funbox_hd.png" group-title="Auto & Moto",Fast & FunBox HD - فاست آند فان بوكس (سباقات المحركات، موتوكروس والرياضات الجريئة)
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SPEEDVISION.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/motorsport.png" group-title="Auto & Moto",SPEEDVISION HD - سبيد فيجن (سباقات وتعديل السيارات الكلاسيكية والرياضية)
@@ -5226,7 +5226,7 @@ https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
 #EXTINF:-1 tvg-id="RealMadridTVEnglish.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="ES",Real Madrid TV English
 http://88.212.15.50/live/real_madrid_tv/index.m3u8
 
-#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="ES",Red Bull TV ES
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="ES" tvg-language="es" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_red_bull_tv_fhd.png" group-title="ES",Red Bull TV ES
 https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SevillaFCTV.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/yujGVbm.png" group-title="ES",Sevilla FC TV
@@ -5997,7 +5997,7 @@ https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 tvg-id="MotorvisionPlus.de" tvg-country="DE" tvg-language="de" tvg-logo="https://i.imgur.com/5cs5GkJ.png" group-title="DE",Motorvision+
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="DE" tvg-language="de" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="DE",Red Bull TV DE
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="DE" tvg-language="de" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_red_bull_tv_fhd.png" group-title="DE",Red Bull TV DE
 https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Sport1.de" tvg-country="DE" tvg-language="de" tvg-logo="https://i.imgur.com/Tsjt7v9.png" group-title="DE",Sport1 (Germany)
@@ -6302,7 +6302,7 @@ https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYn
 #EXTINF:-1 tvg-id="PlutoTVEsportes.us" tvg-country="BR" tvg-language="pt" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg" group-title="BR",Pluto TV Esportes
 https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
 
-#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="BR" tvg-language="pt" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="BR",Red Bull TV BR
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="BR" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_red_bull_tv_fhd.png" group-title="BR",Red Bull TV BR
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BETPlutoTV.us" tvg-country="BR" tvg-language="pt" tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png" group-title="BR",BET Pluto TV BR
@@ -7208,7 +7208,7 @@ https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ACLCornholeTV.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-title="US",ACL Cornhole TV
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 
-#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="US",American Ninja Warrior
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_american_ninja_warrior_fhd.png" group-title="US",American Ninja Warrior
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 
 #EXTINF:-1 tvg-id="beINSportsUSA.us" tvg-country="US" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="US",beIN Sports USA
@@ -7488,7 +7488,7 @@ https://tvsen6.aynaott.com/golfchannel/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSnooker900.us" tvg-country="CA" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/639b4f75d3d35c0007d37b30/colorLogoPNG_1759333260607.png" group-title="CA",Pluto TV Snooker 900 (United States)
 https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
 
-#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="CA" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="CA",Red Bull TV US
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="CA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_red_bull_tv_fhd.png" group-title="CA",Red Bull TV US
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TSNTheOcho.ca" tvg-country="CA" tvg-language="en" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="CA",TSN The Ocho
@@ -8345,7 +8345,7 @@ https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 #EXTINF:-1 tvg-id="BellatorMMA.us" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bellator_MMA_logo.svg/240px-Bellator_MMA_logo.svg.png" group-title="Combat",Bellator MMA HD - بيلاتور MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 
-#EXTINF:-1 tvg-id="FightBox.eu" tvg-language="en" tvg-logo="https://i.imgur.com/7J5v5bV.png" group-title="Combat",FightBox HD - فايت بوكس للقتال
+#EXTINF:-1 tvg-id="FightBox.eu" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_fightbox_hd.png" group-title="Combat",FightBox HD - فايت بوكس للقتال
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="GloryKickboxing.eu" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Glory_Kickboxing_logo.svg/240px-Glory_Kickboxing_logo.svg.png" group-title="Combat",Glory Kickboxing HD - غلوري كيك بوكسينغ
