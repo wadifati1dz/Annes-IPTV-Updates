@@ -4,10 +4,10 @@
 # باقة الرياضات القتالية والمصارعة (Combat Sports — MMA / Boxing / WWE / Kickboxing)
 # ==============================================================================
 
-#EXTINF:-1 tvg-id="WWENetwork.us" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/240px-WWE_Logo.svg.png" group-title="Combat",WWE Network HD - المصارعة الحرة WWE
+#EXTINF:-1 tvg-id="WWENetwork.us" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_wwe_network_hd.png" group-title="Combat",WWE Network HD - المصارعة الحرة WWE
 http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
 
-#EXTINF:-1 tvg-id="DAZNCombat.uk" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="Combat",DAZN Combat HD - دازن للقتال والملاكمة
+#EXTINF:-1 tvg-id="DAZNCombat.uk" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/combat_dazn_combat_hd.png" group-title="Combat",DAZN Combat HD - دازن للقتال والملاكمة
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 
 #EXTINF:-1 tvg-id="PFLMMA.us" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/PFL_Logo.svg/240px-PFL_Logo.svg.png" group-title="Combat",PFL MMA HD - فنون القتال المختلطة PFL
