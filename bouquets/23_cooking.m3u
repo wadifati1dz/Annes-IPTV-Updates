@@ -48,13 +48,13 @@ https://jmp2.uk/stvp-FRBD4100002R7
 #EXTINF:-1 tvg-id="PlutoTVCuisine.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA3300044VR_20241015T042753SQUARE.png" group-title="Cooking",Pluto TV Cuisine HD - بلوتو كويزين (أشهى المأكولات والحلويات الباريسية 24/7)
 https://jmp2.uk/stvp-FRBA3300044VR;;https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8
 
-#EXTINF:-1 tvg-id="CuisineCulture.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_cuisine.png" group-title="Cooking",Cuisine Culture FR HD - ثقافة وفنون الطبخ الفرنسي
+#EXTINF:-1 tvg-id="CuisineCulture.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cuisine_culture.jpg" group-title="Cooking",Cuisine Culture FR HD - ثقافة وفنون الطبخ الفرنسي
 https://streams2.sofast.tv/umaxx/v1/01970b146c091ebd470414fa6dc31a/01970b14d5f11ea506ec1fab16cfb0/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VoyagesSaveurs.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600005C7_20260707T051824SQUARE.png" group-title="Cooking",Voyages & Saveurs HD - رحلات ونكهات (استكشاف فن الطبخ حول العالم)
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
 
-#EXTINF:-1 tvg-id="TopChefVault.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Top Chef Vault HD - توب شيف (أقوى المواسم والتحديات)
+#EXTINF:-1 tvg-id="TopChefVault.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/top_chef_vault.jpg" group-title="Cooking",Top Chef Vault HD - توب شيف (أقوى المواسم والتحديات)
 https://xumo-xumoent-vc-116-hrcw0.fast.nbcuni.com/live/master.m3u8
 
 # --- 3. قنوات الطبخ العالمية ---
@@ -151,13 +151,13 @@ https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="IntheKitchen.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/HrRUd6r.png" group-title="Cooking",In the Kitchen HD - في المطبخ (وصفات وأدوات الطهي)
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
 
-#EXTINF:-1 tvg-id="ChefChampion.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Chef Champion HD - شيف تشامبيون (تحديات الطبخ)
+#EXTINF:-1 tvg-id="ChefChampion.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/chef_champion.png" group-title="Cooking",Chef Champion HD - شيف تشامبيون (تحديات الطبخ)
 https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
 
-#EXTINF:-1 tvg-id="ChefRocShow.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Chef Roc Show HD - برنامج الشيف روك للطبخ
+#EXTINF:-1 tvg-id="ChefRocShow.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/chef_roc_show.jpg" group-title="Cooking",Chef Roc Show HD - برنامج الشيف روك للطبخ
 https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8
 
-#EXTINF:-1 tvg-id="MadDogMerrill.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Mad Dog & Merrill BBQ HD - فنون الشواء والمشويات
+#EXTINF:-1 tvg-id="MadDogMerrill.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mad_dog_merrill.png" group-title="Cooking",Mad Dog & Merrill BBQ HD - فنون الشواء والمشويات
 https://rpn.bozztv.com/gusa/gusa-mwg/index.m3u8
 
 #EXTINF:-1 tvg-id="BobbyFlayFN.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/food_network.png" group-title="Cooking",Best of Bobby Flay (Food Network) HD - أفضل وصفات بوبي فلاي
@@ -175,5 +175,5 @@ https://jmp2.uk/plu-68bb16916523408b14bac7f8.m3u8
 #EXTINF:-1 tvg-id="IronChef.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/rk7fMNe.png" group-title="Cooking",Iron Chef HD - الشيف الحديدي 24/7
 https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8
 
-#EXTINF:-1 tvg-id="KitchenBattles.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Kitchen Battles HD - معارك المطبخ وتحديات الطهاة
+#EXTINF:-1 tvg-id="KitchenBattles.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/kitchen_battles.jpg" group-title="Cooking",Kitchen Battles HD - معارك المطبخ وتحديات الطهاة
 https://jmp2.uk/plu-62fb66c867976d0007647e54.m3u8
