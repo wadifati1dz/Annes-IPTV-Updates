@@ -465,7 +465,7 @@ https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakute
 https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-id="VevoPop.us" tvg-country="FR" tvg-language="fr" group-title="France",Rakuten TV - Vevo Pop FR
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="ParamountChannel.fr" tvg-country="FR" tvg-language="fr" group-title="France",Paramount Channel FR HD
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/5/59/Paramount_Channel.svg/240px-Paramount_Channel.svg.png" tvg-id="ParamountChannel.fr" tvg-country="FR" tvg-language="fr" group-title="France",Paramount Channel FR HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paramount_channel/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4fMWhUE.png" tvg-id="Syfy.fr" tvg-country="FR" tvg-language="fr" group-title="France",Syfy France HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
