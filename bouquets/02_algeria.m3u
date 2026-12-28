@@ -23,7 +23,7 @@ https://bac12.backendcloud.cyou/miranorm2/gpounkundtha/index.html;;dramalive://l
 https://bac12.backendcloud.cyou/miranorm2/kaxzetrnxypg/index.html;;dramalive://live_tv_aljeria5?server=0
 
 #EXTINF:-1 tvg-id="TV6Jeunesse.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie6.jpg" group-title="DZ",TV6 Jeunesse (TV6) - الجزائرية السادسة الشبابية (TV6)
-http://149.100.11.252:8000/play/a04j/index.m3u8;;https://spe12.speedfastnet.cfd/mirsp/pqdzcirfctca/index.html;;dramalive://live_tv_aljeria6?server=0;;dramalive://live_tv_aljeria6?server=1
+https://spe12.speedfastnet.cfd/mirsp/pqdzcirfctca/index.html;;dramalive://live_tv_aljeria6?server=0;;dramalive://live_tv_aljeria6?server=1
 
 #EXTINF:-1 tvg-id="TV7ElMaarifa.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/algerie7.jpg" group-title="DZ",TV7 El Maarifa (TV7) - القناة السابعة المعرفة (TV7)
 https://bac12.backendcloud.cyou/miranorm2/zkawogsrwneu/index.html;;dramalive://live_tv_aljeria7?server=0
@@ -78,9 +78,6 @@ https://bac12.backendcloud.cyou/miranorm2/ymunqbqupxcg/index.html;;dramalive://l
 
 #EXTINF:-1 tvg-id="AmouYazidTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amouyazid.jpg" group-title="DZ",Amou Yazid TV - قناة عمو يزيد للأطفال
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="4KidsTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://i.imgur.com/507piHp.png" group-title="DZ",4Kids TV HD - قناة فور كيدز الجزائرية
-http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/tracks-v1a1/mono.ts.m3u8;;http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8;;dramalive://live_tv_4kids?server=0
 
 #EXTINF:-1 tvg-id="QudsunaTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/qudsuna_tv.png" group-title="DZ",Qudsuna TV - قناة قدسنا الفضائية
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=0;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=1;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=2;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=3;;dramalive://live_tv_new_auto_b8a07e28281a2051d12175d7099a0f2f?server=4

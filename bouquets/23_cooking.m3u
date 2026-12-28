@@ -1,10 +1,12 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
 
 # ==============================================================================
-# باقة المطبخ وفنون الطهي (العربية -> الفرنسية -> العالمية)
+# باقة المطبخ وفنون الطهي العربية والعالمية (Cuisine & Gastronomie) (57 قناة مفحوصة وبدون تكرار)
 # ==============================================================================
 
-# --- 1. قنوات الطبخ العربية ---
+# ------------------------------------------------------------------------------
+# أولاً: قنوات الطبخ العربية في أعلى القائمة (Arabic Cooking Channels)
+# ------------------------------------------------------------------------------
 #EXTINF:-1 tvg-id="SamiraTV" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/samira_tv.jpg" group-title="Cooking",Samira TV - سميرة تي في (الطبخ الجزائري والعربي والحلويات)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/samira/index.m3u8;;dramalive://live_tv_algeriasamia?server=0;;dramalive://live_tv_algeriasamia?server=1;;dramalive://live_tv_algeriasamia?server=2;;dramalive://live_tv_algeriasamia?server=3
 
@@ -32,32 +34,9 @@ http://ar.ycncdn.online/live/074/index.m3u8;;dramalive://live_tv_beingourmet?ser
 #EXTINF:-1 tvg-id="NessmaCuisine.tn" tvg-country="TN" tvg-language="ar" tvg-logo="https://i.imgur.com/66CJtdz.png" group-title="Cooking",Nessma Cuisine - نسمة كوجينة (الطبخ التونسي والوصفات المغاربية)
 https://www.youtube.com/@nessmacuisine/live;;dramalive://live_tv_tunisnismah?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=nessma
 
-#EXTINF:-1 tvg-id="ElGourmet.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/ByMyRI9.png" group-title="Cooking",El Gourmet HD - إل غورميه (المطبخ اللاتيني والعالمي والحلويات)
-http://15.204.246.24:8080/ElGourmetHD/index.m3u8;;https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8;;http://138.121.15.230:9002/EL-GOURMET/index.m3u8;;http://190.61.101.11:7050/play/a09s/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="DulceElGourmet.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/ByMyRI9.png" group-title="Cooking",Dulce by elGourmet HD - حلويات ومخبوزات إل غورميه
-https://jmp2.uk/plu-6894fc3f66f164e402f4fd14.m3u8
-
-# --- 2. قنوات الطبخ الفرنسية ---
-#EXTINF:-1 tvg-id="TV5MONDEChefs.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1300003HM_20251013T054012SQUARE.png" group-title="Cooking",TV5MONDE Chefs HD - تي في 5 موند شيف (برامج كبار الطهاة الفرنسيين)
-https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8;;https://jmp2.uk/stvp-FR1300003HM;;dramalive://live_tv_new_auto_912780bd695436138834b8c730494a0b
-
-#EXTINF:-1 tvg-id="750g.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100002R7_20260528T055254SQUARE.png" group-title="Cooking",750g HD - 750 غرام (أشهر مرجع للوصفات وفنون الطهي الفرنسي)
-https://jmp2.uk/stvp-FRBD4100002R7
-
-#EXTINF:-1 tvg-id="PlutoTVCuisine.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA3300044VR_20241015T042753SQUARE.png" group-title="Cooking",Pluto TV Cuisine HD - بلوتو كويزين (أشهى المأكولات والحلويات الباريسية 24/7)
-https://jmp2.uk/stvp-FRBA3300044VR;;https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8
-
-#EXTINF:-1 tvg-id="CuisineCulture.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/cuisine_culture.jpg" group-title="Cooking",Cuisine Culture FR HD - ثقافة وفنون الطبخ الفرنسي
-https://streams2.sofast.tv/umaxx/v1/01970b146c091ebd470414fa6dc31a/01970b14d5f11ea506ec1fab16cfb0/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VoyagesSaveurs.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600005C7_20260707T051824SQUARE.png" group-title="Cooking",Voyages & Saveurs HD - رحلات ونكهات (استكشاف فن الطبخ حول العالم)
-https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
-
-#EXTINF:-1 tvg-id="TopChefVault.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/top_chef_vault.jpg" group-title="Cooking",Top Chef Vault HD - توب شيف (أقوى المواسم والتحديات)
-https://xumo-xumoent-vc-116-hrcw0.fast.nbcuni.com/live/master.m3u8
-
-# --- 3. قنوات الطبخ العالمية ---
+# ------------------------------------------------------------------------------
+# ثانياً: قنوات الطبخ العالمية الرئيسية (Global Culinary Networks)
+# ------------------------------------------------------------------------------
 #EXTINF:-1 tvg-id="FoodNetwork.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/food_network.png" group-title="Cooking",Food Network HD - فود نيتورك العالمية (وصفات ومسابقات كبار الطهاة)
 http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8;;http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8;;dramalive://live_tv_new_auto_32d120f6541ae9d1649b3e2c9f8163fa
 
@@ -69,6 +48,9 @@ https://gusto-xumo.amagi.tv/playlist.m3u8;;https://amg01077-gusto-gustous-firetv
 
 #EXTINF:-1 tvg-id="CanalCocina.es" tvg-country="ES" tvg-language="es" tvg-logo="https://i.imgur.com/OYB7lJ0.png" group-title="Cooking",Canal Cocina HD - كانال كوسينا (المطبخ الإسباني والعالمي)
 https://vavoo.to/live2/play3/3418635035.m3u8;;https://vavoo.to/live2/play3/3095520235.m3u8
+
+#EXTINF:-1 tvg-id="ElGourmet.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/ByMyRI9.png" group-title="Cooking",El Gourmet HD - إل غورميه (المطبخ اللاتيني والعالمي والحلويات)
+http://15.204.246.24:8080/ElGourmetHD/index.m3u8;;https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8;;http://138.121.15.230:9002/EL-GOURMET/index.m3u8;;http://190.61.101.11:7050/play/a09s/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="GamberoRossoChannel.it" tvg-country="IT" tvg-language="it" tvg-logo="https://i.imgur.com/x5cwb1q.png" group-title="Cooking",Gambero Rosso Channel HD - غامبيرو روسو (فنون الطبخ والمطاعم الإيطالية)
 https://jmp2.uk/plu-6971fc07c945e6e4e5bc46bf.m3u8;;https://vavoo.to/live2/play3/2373121667.m3u8;;dramalive://live_tv_new_auto_a0c2aa013e90155679e754843b7eab38
@@ -82,12 +64,21 @@ https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 #EXTINF:-1 tvg-id="AsianFoodNetwork.sg" tvg-country="SG" tvg-language="en" tvg-logo="https://i.imgur.com/pux6WN8.png" group-title="Cooking",Asian Food Network HD - شبكة المطبخ الآسيوي (وصفات ومسابقات الطهي الآسيوية)
 https://freem3u.xyz/api/live/play.m3u8?vid=215;;dramalive://live_tv_new_auto_058c141c2f7ba73aa7cee9a0b0d3a4fd
 
+#EXTINF:-1 tvg-id="TV5MONDEChefs.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1300003HM_20251013T054012SQUARE.png" group-title="Cooking",TV5MONDE Chefs HD - تي في 5 موند شيف (برامج كبار الطهاة الفرنسيين)
+https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8;;https://jmp2.uk/stvp-FR1300003HM;;dramalive://live_tv_new_auto_912780bd695436138834b8c730494a0b
+
 #EXTINF:-1 tvg-id="GurmeTV.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://i.imgur.com/Q8ITIMl.png" group-title="Cooking",beΙN Gurme HD - بي إن غورميه التركية (المطبخ التركي والعالمي)
 https://vavoo.to/live2/play3/3583230858.m3u8;;https://vavoo.to/live2/play3/950394656.m3u8
+
+#EXTINF:-1 tvg-id="CasaeCozinha.pt" tvg-country="PT" tvg-language="pt" tvg-logo="https://i.imgur.com/DMRkYYx.png" group-title="Cooking",Casa e Cozinha HD - كازا إي كوزينيا البرتغالية (الطبخ وفنون المطبخ)
+https://vavoo.to/live2/play3/3354497993.m3u8
 
 #EXTINF:-1 tvg-id="CanalPlusKuchnia.pl" tvg-country="PL" tvg-language="pl" tvg-logo="https://i.imgur.com/d1JTJBl.png" group-title="Cooking",Canal+ Kuchnia HD - كانال بلوس كوخنيا البولندية (الطبخ والوصفات العالمية)
 http://92.114.85.87:8019/play/a009/index.m3u8;;https://vavoo.to/live2/play3/2826721201.m3u8;;dramalive://live_tv_new_auto_8310b289b172e7bbaf269a1f46bb42ea
 
+# ------------------------------------------------------------------------------
+# ثالثاً: قنوات طبخ عالمية إضافية تم التحقق من نشاط بثها (Verified Extra Networks)
+# ------------------------------------------------------------------------------
 #EXTINF:-1 tvg-id="24Kitchen.nl" tvg-country="NL" tvg-language="nl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/24Kitchen.png/960px-24Kitchen.png" group-title="Cooking",24Kitchen HD - 24 كيتشن العالمية (أشهر برامج الطهي على مدار الساعة)
 https://vavoo.to/live2/play3/1552571249.m3u8;;https://vavoo.to/live2/play3/3909993444.m3u8;;https://vavoo.to/live2/play3/3329504843.m3u8;;https://vavoo.to/live2/play3/1629878879.m3u8
 
@@ -102,6 +93,21 @@ https://vavoo.to/live2/play3/2021521631.m3u8
 
 #EXTINF:-1 tvg-id="PlutoKFood.kr" tvg-country="KR" tvg-language="ko" tvg-logo="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png" group-title="Cooking",Pluto TV K-Food HD - المطبخ الكوري وأسرار الأطباق الآسيوية
 https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8
+
+# ------------------------------------------------------------------------------
+# رابعاً: قنوات الطهاة والحلويات والبرامج المتخصصة (Specialty Chefs & Baking)
+# ------------------------------------------------------------------------------
+#EXTINF:-1 tvg-id="750g.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100002R7_20260528T055254SQUARE.png" group-title="Cooking",750g HD - 750 غرام (أشهر مرجع للوصفات وفنون الطهي الفرنسي)
+https://jmp2.uk/stvp-FRBD4100002R7
+
+#EXTINF:-1 tvg-id="PlutoTVCuisine.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA3300044VR_20241015T042753SQUARE.png" group-title="Cooking",Pluto TV Cuisine HD - بلوتو كويزين (أشهى المأكولات والحلويات الباريسية 24/7)
+https://jmp2.uk/stvp-FRBA3300044VR;;https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8
+
+#EXTINF:-1 tvg-id="CuisineCulture.fr" tvg-country="FR" tvg-language="fr" tvg-logo="annes_cuisine.png" group-title="Cooking",Cuisine Culture FR HD - ثقافة وفنون الطبخ الفرنسي
+https://streams2.sofast.tv/umaxx/v1/01970b146c091ebd470414fa6dc31a/01970b14d5f11ea506ec1fab16cfb0/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VoyagesSaveurs.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600005C7_20260707T051824SQUARE.png" group-title="Cooking",Voyages & Saveurs HD - رحلات ونكهات (استكشاف فن الطبخ حول العالم)
+https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
 
 #EXTINF:-1 tvg-id="TheJamieOliverChannel.uk" tvg-country="GB" tvg-language="en" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC4000002H3_20261124T073258SQUARE.png" group-title="Cooking",The Jamie Oliver Channel HD - جيمي أوليفر (وصفات 15 دقيقة والطبخ الإيطالي)
 https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8;;https://jmp2.uk/stvp-GBBC4000002H3
@@ -136,8 +142,11 @@ https://jmp2.uk/stvp-GBAJ700002OS;;https://jmp2.uk/plu-5ddf930548ff9b00090d5686.
 #EXTINF:-1 tvg-id="PlutoTVCocina.es" tvg-country="ES" tvg-language="es" tvg-logo="https://images.pluto.tv/channels/5f1acdaa8ba90f0007d5e760/colorLogoPNG.png" group-title="Cooking",Pluto TV Cocina HD - بلوتو كوسينا (المطبخ الإسباني واللاتيني 24/7)
 https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVCucina.it" tvg-country="IT" tvg-language="it" tvg-logo="https://images.pluto.tv/channels/608aa718a8ec810007d87fee/colorLogoPNG_1774519163545.png" group-title="Cooking",Pluto TV Cucina HD - بلوتو كوتشينا (أشهر الوصفات الإيطالية 24/7)
+#EXTINF:-1 tvg-id="PlutoTVCucina.it" tvg-country="IT" tvg-language="it" tvg-logo="annes_cuisine.png" group-title="Cooking",Pluto TV Cucina HD - بلوتو كوتشينا (أشهر الوصفات الإيطالية 24/7)
 https://jmp2.uk/plu-608aa718a8ec810007d87fee.m3u8
+
+#EXTINF:-1 tvg-id="DulceElGourmet.ar" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/ByMyRI9.png" group-title="Cooking",Dulce by elGourmet HD - حلويات ومخبوزات إل غورميه
+https://jmp2.uk/plu-6894fc3f66f164e402f4fd14.m3u8
 
 #EXTINF:-1 tvg-id="MasterChefsAcademy.uk" tvg-country="GB" tvg-language="en" tvg-logo="https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png" group-title="Cooking",Master Chefs Academy HD - أكاديمية ماستر شيف (تقنيات وفنون الطبخ الاحترافي)
 https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
@@ -151,13 +160,13 @@ https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="IntheKitchen.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/HrRUd6r.png" group-title="Cooking",In the Kitchen HD - في المطبخ (وصفات وأدوات الطهي)
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
 
-#EXTINF:-1 tvg-id="ChefChampion.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/chef_champion.png" group-title="Cooking",Chef Champion HD - شيف تشامبيون (تحديات الطبخ)
+#EXTINF:-1 tvg-id="ChefChampion.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Chef Champion HD - شيف تشامبيون (تحديات الطبخ)
 https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
 
-#EXTINF:-1 tvg-id="ChefRocShow.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/chef_roc_show.jpg" group-title="Cooking",Chef Roc Show HD - برنامج الشيف روك للطبخ
+#EXTINF:-1 tvg-id="ChefRocShow.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Chef Roc Show HD - برنامج الشيف روك للطبخ
 https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8
 
-#EXTINF:-1 tvg-id="MadDogMerrill.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mad_dog_merrill.png" group-title="Cooking",Mad Dog & Merrill BBQ HD - فنون الشواء والمشويات
+#EXTINF:-1 tvg-id="MadDogMerrill.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Mad Dog & Merrill BBQ HD - فنون الشواء والمشويات
 https://rpn.bozztv.com/gusa/gusa-mwg/index.m3u8
 
 #EXTINF:-1 tvg-id="BobbyFlayFN.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/food_network.png" group-title="Cooking",Best of Bobby Flay (Food Network) HD - أفضل وصفات بوبي فلاي
@@ -172,8 +181,11 @@ https://jmp2.uk/plu-68bb16ba3efb41cd971f3ce6.m3u8
 #EXTINF:-1 tvg-id="HomeCookingFN.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/food_network.png" group-title="Cooking",Home Cooking (Food Network) HD - الطبخ المنزلي
 https://jmp2.uk/plu-68bb16916523408b14bac7f8.m3u8
 
-#EXTINF:-1 tvg-id="IronChef.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/rk7fMNe.png" group-title="Cooking",Iron Chef HD - الشيف الحديدي 24/7
+#EXTINF:-1 tvg-id="TopChefVault.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Top Chef Vault HD - توب شيف (أقوى المواسم والتحديات)
+https://xumo-xumoent-vc-116-hrcw0.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 tvg-id="IronChef.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Iron Chef HD - الشيف الحديدي 24/7
 https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8
 
-#EXTINF:-1 tvg-id="KitchenBattles.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/kitchen_battles.jpg" group-title="Cooking",Kitchen Battles HD - معارك المطبخ وتحديات الطهاة
+#EXTINF:-1 tvg-id="KitchenBattles.us" tvg-country="US" tvg-language="en" tvg-logo="annes_cuisine.png" group-title="Cooking",Kitchen Battles HD - معارك المطبخ وتحديات الطهاة
 https://jmp2.uk/plu-62fb66c867976d0007647e54.m3u8

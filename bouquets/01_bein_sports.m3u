@@ -37,7 +37,7 @@ dramalive://live_tv_beinsport8?server=0;;https://alwanlive.stream/?channel=bein8
 dramalive://live_tv_beinsport9?server=1;;https://alwanlive.stream/?channel=bein9;;dramalive://live_tv_beinsport9?server=2;;dramalive://live_tv_beinsport9?server=0
 
 #EXTINF:-1 tvg-id="beINSPORTSNBA.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_sports_hd.png" group-title="beIN Sports",beIN SPORTS NBA HD - بي إن سبورتس NBA
-http://23.237.104.106:8080/USA_NBA/index.m3u8;;dramalive://live_tv_beinsportnba?server=0;;dramalive://live_tv_beinsportnba?server=1;;dramalive://live_tv_beinsportnba?server=2;;https://alwanlive.stream/?channel=bein_nba
+http://23.237.104.106:8080/USA_NBA/index.m3u8;;https://alwanlive.stream/?channel=bein_nba
 
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-country="QA" tvg-language="en" tvg-logo="bein_sports_xtra.png" group-title="beIN Sports",beIN SPORTS XTRA 1 HD
 https://bein-xtra-bein.amagi.tv/playlist.m3u8;;https://jmp2.uk/stvp-CABA8000043F
@@ -54,36 +54,26 @@ dramalive://live_tv_beinsportfr1?server=0;;dramalive://live_tv_beinsportfr1?serv
 #EXTINF:-1 tvg-id="beINSPORTS2FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr2.png" group-title="beIN Sports",beIN SPORTS 2 FR HD - بي إن سبورتس الفرنسية 2
 dramalive://live_tv_beinsportfr2?server=0;;dramalive://live_tv_beinsportfr2?server=1;;dramalive://live_tv_beinsportfr2?server=2;;dramalive://live_tv_beinsportfr2?server=3
 
-#EXTINF:-1 tvg-id="beINSPORTS3FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr3.png" group-title="beIN Sports",beIN SPORTS 3 FR HD - بي إن سبورتس الفرنسية 3
-http://ua.online24.pm/play/1103/350B326FB34F4B8/video.m3u8;;dramalive://live_tv_beinsportfr3?server=0;;dramalive://live_tv_beinsportfr3?server=1;;dramalive://live_tv_beinsportfr3?server=2
-
-#EXTINF:-1 tvg-id="beINSPORTS4FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 4 FR HD - بي إن سبورتس الفرنسية 4
-dramalive://live_tv_beinsportfr4?server=0;;dramalive://live_tv_beinsportfr4?server=1;;dramalive://live_tv_beinsportfr4?server=2;;dramalive://live_tv_beinsportmax4?server=0;;dramalive://live_tv_beinsportmax4?server=1
-
-#EXTINF:-1 tvg-id="beINSPORTS5FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 5 FR HD - بي إن سبورتس الفرنسية 5
-dramalive://live_tv_beinsportfr5?server=0;;dramalive://live_tv_beinsportfr5?server=1;;dramalive://live_tv_beinsportfr5?server=2;;dramalive://live_tv_beinsportmax5?server=0;;dramalive://live_tv_beinsportmax5?server=1
-
 #EXTINF:-1 tvg-id="beINSPORTS1EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en1.png" group-title="beIN Sports",beIN SPORTS 1 EN HD - بي إن سبورتس الإنجليزية 1
 dramalive://live_tv_beinsport11?server=0;;dramalive://live_tv_beinsport11?server=1;;dramalive://live_tv_beinsport11?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS2EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en2.png" group-title="beIN Sports",beIN SPORTS 2 EN HD - بي إن سبورتس الإنجليزية 2
-dramalive://live_tv_beinsporten2?server=0;;dramalive://live_tv_beinsporten2?server=1;;dramalive://live_tv_beinsport12?server=0;;dramalive://live_tv_beinsport12?server=1;;dramalive://live_tv_beinsport12?server=2;;dramalive://live_tv_beinsport12?server=3;;https://alwanlive.stream/?channel=bein_en2
+dramalive://live_tv_beinsport12?server=0;;dramalive://live_tv_beinsport12?server=1;;dramalive://live_tv_beinsport12?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS3EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en3.png" group-title="beIN Sports",beIN SPORTS 3 EN HD - بي إن سبورتس الإنجليزية 3
-dramalive://live_tv_beinsporten3?server=0;;dramalive://live_tv_beinsporten3?server=1;;dramalive://live_tv_beinsport13?server=0;;dramalive://live_tv_beinsport13?server=1;;dramalive://live_tv_beinsport13?server=2;;dramalive://live_tv_beinsport13?server=3;;https://alwanlive.stream/?channel=bein_en3
+dramalive://live_tv_beinsport13?server=0
 
 #EXTINF:-1 tvg-id="beINSPORTS4EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en4.png" group-title="beIN Sports",beIN SPORTS 4 EN HD - بي إن سبورتس الإنجليزية 4
-dramalive://live_tv_beinsporten4?server=0;;dramalive://live_tv_beinsporten4?server=1;;dramalive://live_tv_beinsport14?server=0;;dramalive://live_tv_beinsport14?server=1;;dramalive://live_tv_beinsport14?server=2;;dramalive://live_tv_beinsport14?server=3;;https://alwanlive.stream/?channel=bein_en4;;https://tvsen6.aynaott.com/beinsports/index.m3u8
+https://tvsen6.aynaott.com/beinsports/index.m3u8;;dramalive://live_tv_beinsport14?server=0
 
 #EXTINF:-1 tvg-id="beINSPORTS1TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr1.png" group-title="beIN Sports",beIN SPORTS 1 TR HD - بي إن سبورتس التركية 1
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8;;dramalive://live_tv_beinsporttr1?server=0;;dramalive://live_tv_beinsporttr1?server=1;;dramalive://live_tv_beinsporttr1?server=2
+dramalive://live_tv_beinsporttr1?server=0;;dramalive://live_tv_beinsporttr1?server=1;;dramalive://live_tv_beinsporttr1?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS2TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr2.png" group-title="beIN Sports",beIN SPORTS 2 TR HD - بي إن سبورتس التركية 2
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8;;dramalive://live_tv_beinsporttr2?server=0;;dramalive://live_tv_beinsporttr2?server=1;;dramalive://live_tv_beinsporttr2?server=2;;dramalive://live_tv_beinsporttr2?server=3;;dramalive://live_tv_beinsporttr2?server=4;;https://alwanlive.stream/?channel=bein_tr2
+dramalive://live_tv_beinsporttr2?server=0;;dramalive://live_tv_beinsporttr2?server=1
 
 #EXTINF:-1 tvg-id="beINSPORTS3TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr3.png" group-title="beIN Sports",beIN SPORTS 3 TR HD - بي إن سبورتس التركية 3
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8;;dramalive://live_tv_beinsporttr3?server=0;;dramalive://live_tv_beinsporttr3?server=1;;dramalive://live_tv_beinsporttr3?server=2;;dramalive://live_tv_beinsporttr3?server=3;;dramalive://live_tv_beinsporttr3?server=4;;https://alwanlive.stream/?channel=bein_tr3
+dramalive://live_tv_beinsporttr3?server=0;;dramalive://live_tv_beinsporttr3?server=1
 
 #EXTINF:-1 tvg-id="beINSPORTS4TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr4.png" group-title="beIN Sports",beIN SPORTS 4 TR HD - بي إن سبورتس التركية 4
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8;;dramalive://live_tv_beinsporttr4?server=0;;dramalive://live_tv_beinsporttr4?server=1;;dramalive://live_tv_beinsporttr4?server=2;;dramalive://live_tv_beinsporttr4?server=3;;dramalive://live_tv_beinsporttr4?server=4;;https://alwanlive.stream/?channel=bein_tr4
-
+dramalive://live_tv_beinsporttr4?server=0;;dramalive://live_tv_beinsporttr4?server=1

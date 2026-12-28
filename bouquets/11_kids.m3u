@@ -1,16 +1,17 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
 # ==============================================================================
 # باقة الأطفال والرسوم المتحركة (Kids & Animation - AR/FR/EN) (151 قناة مؤكدة ومجربة 100%)
 # ==============================================================================
 
 #EXTINF:-1 tvg-id="MBC3.ae" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-3-ae.png" group-title="Kids",MBC 3 HD - إم بي سي 3 للأطفال
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live-orng.shahid.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.lg.mncdn.com/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3/946fc698e47c30df2193962ca541d868/index.mpd
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live-orng.shahid.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.lg.mncdn.com/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.akamaized.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8;;https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3/946fc698e47c30df2193962ca541d868/index.mpd
 
 #EXTINF:-1 tvg-id="Baraem.qa" tvg-country="QA" tvg-language="ar" tvg-logo="baraem.jpg" group-title="Kids",Baraem HD - قناة براعم للأطفال
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8;;https://blcco.linkip.org/live/1917_.m3u8;;https://lb.oz-tv.store/channel/Baraem.m3u8
+https://blcco.linkip.org/live/1917_.m3u8;;https://lb.oz-tv.store/channel/Baraem.m3u8
 
 #EXTINF:-1 tvg-id="JeemTV.qa" tvg-country="QA" tvg-language="ar" tvg-logo="jeem_tv.png" group-title="Kids",Jeem TV HD - تلفزيون ج للأطفال
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8;;https://blcco.linkip.org/live/1903_.m3u8;;https://lb.oz-tv.store/channel/Jeem.m3u8
+https://blcco.linkip.org/live/1903_.m3u8;;https://lb.oz-tv.store/channel/Jeem.m3u8
 
 #EXTINF:-1 tvg-id="BeJunior.qa" tvg-country="QA" tvg-language="ar" tvg-logo="bein_entertainment.png" group-title="Kids",Be Junior HD - بي جونيور للأطفال
 http://ar.ycncdn.online/live/082/index.m3u8;;https://lb.oz-tv.store/channel/Be_Junior.m3u8
@@ -28,10 +29,10 @@ https://blcco.linkip.org/live/1912_.m3u8
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 
 #EXTINF:-1 tvg-id="NickJrArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nick-jr-us.png" group-title="Kids",Nick Jr Arabia HD - نيك جونيور بالعربية
-http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8;;https://blcco.linkip.org/live/1842_.m3u8;;https://blcco.linkip.org/live/585_.m3u8
+https://blcco.linkip.org/live/1842_.m3u8;;https://blcco.linkip.org/live/585_.m3u8
 
-#EXTINF:-1 tvg-id="NicktoonsArabia.ae" tvg-country="AE" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Nicktoons Arabia HD - نيكتونز بالعربية
-http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
+#EXTINF:-1 tvg-id="Wanasah.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/wanasah-ae.png" group-title="Kids",Wanasah HD - قناة وناسة للأطفال
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
 
 #EXTINF:-1 tvg-id="RoyaKids.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Roya Kids HD - رؤيا أطفال
 https://fast.kwikmotion.com/roya/kids/playlist.m3u8;;dramalive://live_tv_panel_12ecbc4842944710469fc4ce4f121223?server=0
@@ -42,32 +43,8 @@ dramalive://live_tv_panel_4636e33dccebc110ca838b2702ff7f7d?server=0
 #EXTINF:-1 tvg-id="AmouYazid.kids" tvg-country="AR" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/amou_yazid.png" group-title="Kids",Amou Yazid HD - قناة عمو يزيد للأطفال
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="4KidsTV.dz" tvg-country="DZ" tvg-language="ar" tvg-logo="https://i.imgur.com/507piHp.png" group-title="Kids",4Kids TV HD - قناة فور كيدز الجزائرية
-http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/tracks-v1a1/mono.ts.m3u8;;http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8;;dramalive://live_tv_4kids?server=0
-
-#EXTINF:-1 tvg-id="ToyorAlJanah.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Toyor Al Janah HD - طيور الجنة
-https://www.youtube.com/@toyoraljanahtv/live;;https://www.youtube.com/@toyorlive/live
-
-#EXTINF:-1 tvg-id="ToyorBaby.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Toyor Baby HD - طيور بيبي
-https://www.youtube.com/@toyorbabytv/live;;https://www.youtube.com/@toyorlive/live
-
-#EXTINF:-1 tvg-id="Karameesh.jo" tvg-country="JO" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Karameesh TV HD - قناة كراميش للأطفال
-https://www.youtube.com/@karameeshchannel/live
-
-#EXTINF:-1 tvg-id="MajidKids.ae" tvg-country="AE" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Majid Kids TV HD - قناة ماجد للأطفال
-https://www.youtube.com/@MajidKidsTV/live
-
-#EXTINF:-1 tvg-id="TahaTV.lb" tvg-country="LB" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Taha TV HD - قناة طه للأطفال
-https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
-
-#EXTINF:-1 tvg-id="KoogiTV.eg" tvg-country="EG" tvg-language="ar" tvg-logo="annes_enfants.png" group-title="Kids",Koogi TV HD - قناة كوجي للأطفال
-https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AtfalMawaheb.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/8QG9vJ6.png" group-title="Kids",Atfal & Mawaheb HD - قناة أطفال ومواهب الفضائية
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="Kids",Afarin TV
-https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Gulli.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/gulli.png" group-title="Kids",Gulli France HD - غولي للأطفال فرنسا
 http://99.27.51.147:8080/Gulli/index.m3u8
@@ -89,30 +66,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3
 
 #EXTINF:-1 tvg-id="SpongeBob.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/spongebob-squarepants-us.png" group-title="Kids",Bob l'éponge FR HD - سبونج بوب الفرنسي 24/7
 https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
-
-#EXTINF:-1 tvg-id="ADNTVPlus.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="Kids",ADN TV+
-https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
-
-#EXTINF:-1 tvg-id="CanalJ.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png" group-title="Kids",Canal J
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
-
-#EXTINF:-1 tvg-id="DisneyChannel.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids",Disney Channel (France)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
-
-#EXTINF:-1 tvg-id="France4.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png" group-title="Kids",France 4
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Gong.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/lA9UFMG.png" group-title="Kids",Gong
-https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
-
-#EXTINF:-1 tvg-id="JapanimTV.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png" group-title="Kids",JapanimTV
-https://foxkidstv.be:3369/stream/play.m3u8
-
-#EXTINF:-1 tvg-id="Mangas.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/wmmEOza.png" group-title="Kids",Mangas
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PersianaJunior.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/zeKHZYG.png" group-title="Kids",Persiana Junior
-https://junhls.persiana.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannel.us" tvg-country="US" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png" group-title="Kids",Disney Channel USA HD - قناة ديزني العالمية
 http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
@@ -200,6 +153,33 @@ https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVKidsClub.us" tvg-country="US" tvg-language="en" tvg-logo="annes_enfants.png" group-title="Kids",Pluto TV Kids Club HD - نادي بلوتو كيدز 24/7
 https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
+
+#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-country="IQ" tvg-language="ar" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="Kids",Afarin TV
+https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ADNTVPlus.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="Kids",ADN TV+
+https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
+
+#EXTINF:-1 tvg-id="CanalJ.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png" group-title="Kids",Canal J
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
+
+#EXTINF:-1 tvg-id="DisneyChannel.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids",Disney Channel (France)
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
+
+#EXTINF:-1 tvg-id="France4.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png" group-title="Kids",France 4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Gong.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/lA9UFMG.png" group-title="Kids",Gong
+https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
+
+#EXTINF:-1 tvg-id="JapanimTV.be" tvg-country="BE" tvg-language="fr" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png" group-title="Kids",JapanimTV
+https://foxkidstv.be:3369/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="Mangas.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/wmmEOza.png" group-title="Kids",Mangas
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PersianaJunior.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/zeKHZYG.png" group-title="Kids",Persiana Junior
+https://junhls.persiana.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="90sKidsTV2.us" tvg-country="US" tvg-language="en" tvg-logo="https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png" group-title="Kids",90s Kids TV 2
 https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8

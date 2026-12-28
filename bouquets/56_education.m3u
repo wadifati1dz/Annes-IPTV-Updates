@@ -1,0 +1,119 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
+# ==============================================================================
+# باقة قنوات التعليم والتكوين واللغات (Education Bouquet - AR/FR/EN) (37 قناة مؤكدة 100%)
+# ==============================================================================
+
+# --- القنوات التعليمية والثقافية العربية ---
+#EXTINF:-1 tvg-id="AlAlamiya2.sd" tvg-country="SD" tvg-language="ar" tvg-logo="https://i.imgur.com/5FrE3Nv.png" group-title="Education",Al Alamiya 2
+http://82.212.74.98:8000/live/7815.m3u8
+
+#EXTINF:-1 tvg-id="AsharqDiscovery.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="Education",Asharq Discovery HD
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="Athaqafia.ma" tvg-country="MA" tvg-language="ar" tvg-logo="annes_education.png" group-title="Education",Athaqafia HD - الثقافية المغربية
+https://ma.tooncd.workers.dev/athaqafia.m3u8
+
+# --- القنوات التعليمية والثقافية الفرنسية ---
+#EXTINF:-1 tvg-id="Animaux.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/FM9FVAG.png" group-title="Education",Animaux HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ScienceVieTV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/9ELsSMI.png" group-title="Education",Science & Vie TV HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TV5MondeInfo.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/TV5MONDE_logo.png/512px-TV5MONDE_logo.png" group-title="Education",TV5Monde Info HD
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
+
+# --- قنوات تعلم اللغات والمهارات والجامعات الإنجليزية ---
+#EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-country="UK" tvg-language="en" tvg-logo="https://i.imgur.com/9FMvaRK.png" group-title="Education",English Club TV HD
+https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="CloudflareTV.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/l4m0is8.jpeg" group-title="Education",Cloudflare TV HD
+https://cloudflare.tv/hls/live.m3u8
+
+#EXTINF:-1 tvg-id="Create.us" tvg-country="US" tvg-language="en" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Create_TV_2006.svg/revision/latest/smart/width/386/height/259?cb=20240205233457" group-title="Education",Create WMPT HD
+https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MasterChefsAcademyTV.uk" tvg-country="UK" tvg-language="en" tvg-logo="https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png" group-title="Education",Master Chefs Academy TV HD
+https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
+
+#EXTINF:-1 tvg-id="UCTV.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/ehMz9T5.png" group-title="Education",UCTV HD
+https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TUTV.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/At0BPeA.png" group-title="Education",TUTV HD
+https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BUTV10.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/Iv1Fe67.png" group-title="Education",BUTV10 HD
+https://cdnapisec.kaltura.com/p/2184561/sp/218456100/playManifest/entryId/1_68qxw4eu/format/applehttp/a.m3u8
+
+#EXTINF:-1 tvg-id="Wonder.uk" tvg-country="UK" tvg-language="en" tvg-logo="https://i.imgur.com/LquGNbh.png" group-title="Education",Wonder HD
+https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SmithsonianChannelSelects.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/Kt5j8Vr.png" group-title="Education",Smithsonian Channel Selects
+https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVScience.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/uhunRoU.png" group-title="Education",Pluto TV Science
+https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
+
+#EXTINF:-1 tvg-id="PBSAmerica.uk" tvg-country="UK" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/PBS_America_2022.svg/960px-PBS_America_2022.svg.png" group-title="Education",PBS America HD
+http://185.19.191.2:8090/PBS/index.m3u8
+
+#EXTINF:-1 tvg-id="ClassicArtsShowcase.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/M6FFkc3.png" group-title="Education",Classic Arts Showcase HD
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+
+#EXTINF:-1 tvg-id="PBSKids.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/fg8c9WK.png" group-title="Education",PBS Kids HD
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+
+#EXTINF:-1 tvg-id="PBS.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Education",PBS WJXT HD
+https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
+
+#EXTINF:-1 tvg-id="ABCEntertains.au" tvg-country="AU" tvg-language="en" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png" group-title="Education",ABC Entertains HD
+https://c.mjh.nz/abc-me.m3u8
+
+#EXTINF:-1 tvg-id="BATVEducationalChannel.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/eDoJqtg.png" group-title="Education",BATV Educational Channel HD
+https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CMAC2.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/O0sYOED.png" group-title="Education",CMAC 2 HD
+https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8
+
+#EXTINF:-1 tvg-id="DerryTV23.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/MRR6UL3.png" group-title="Education",DerryTV 23 HD
+https://livestream.telvue.com/derrynh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DetroitChannel22.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/zAdcg9m.png" group-title="Education",Detroit Channel 22 HD
+https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8
+
+#EXTINF:-1 tvg-id="DKN.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/DIau0GB.png" group-title="Education",DKN HD
+https://video.oct.dc.gov/out/u/DKN.m3u8
+
+#EXTINF:-1 tvg-id="HCTVEducationalAccessChannel.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/bVbpgiD.png" group-title="Education",HCTV Educational Access Channel
+https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
+
+#EXTINF:-1 tvg-id="KOCTChannel19.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/6C71KwP.png" group-title="Education",KOCT Channel 19 HD
+https://securestream10.champds.com/LIVE/KOCTCALIVE2/KOCTCALIVE2.m3u8
+
+#EXTINF:-1 tvg-id="LA36.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/JxTzUEq.png" group-title="Education",LA36 HD
+https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8
+
+#EXTINF:-1 tvg-id="LeominsterTVEducational.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/Cy94oLl.png" group-title="Education",Leominster TV Educational HD
+https://livestream.telvue.com/leominster2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MCPSSTV.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/qo5sk1g.png" group-title="Education",MCPSS TV HD
+https://5b200f5268ceb.streamlock.net/MCPSS/MCPSS247.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MidpenMediaCenterChannel28.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/RPJiolQ.png" group-title="Education",Midpen Media Center Channel 28 HD
+https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannel.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/gS4x0uX.png" group-title="Education",Monroe Community Media Education Channel HD
+https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8
+
+#EXTINF:-1 tvg-id="NashuaETV.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/iv9Vfcb.png" group-title="Education",Nashua ETV HD
+https://livestream.telvue.com/nashuanh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NatickEducationChannel.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/VKU9qwy.png" group-title="Education",Natick Education Channel HD
+https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SMCTVChannel24.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/4Autljp.png" group-title="Education",SMCTV Channel 24 HD
+https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="StLuciePublicSchools.us" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/wnB0fWG.png" group-title="Education",St Lucie Public Schools
+https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8

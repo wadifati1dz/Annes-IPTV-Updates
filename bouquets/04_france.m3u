@@ -29,12 +29,12 @@ https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
 
 #EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport 1 FHD
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+https://vavoo.to/live2/play3/2893363456.m3u8;;https://vavoo.to/live2/play3/4198743891.m3u8;;https://vavoo.to/live2/play3/1751151029.m3u8;;https://vavoo.to/live2/play3/1756600583.m3u8;;https://vavoo.to/live2/play3/1684642409.m3u8
 
 #EXTINF:-1 tvg-id="RMCSport2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport 2 FHD
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_2/index.m3u8
+https://vavoo.to/live2/play3/2516059589.m3u8;;https://vavoo.to/live2/play3/1351366729.m3u8;;https://vavoo.to/live2/play3/335631470.m3u8;;https://vavoo.to/live2/play3/789832663.m3u8
 #EXTINF:-1 tvg-id="DAZN1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 1 (Ligue 1) FHD
-http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_1/index.m3u8
+https://vavoo.to/live2/play3/2117784948.m3u8;;https://vavoo.to/live2/play3/1224881617.m3u8;;https://vavoo.to/live2/play3/3110706438.m3u8
 
 #EXTINF:-1 tvg-id="DAZN2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 2 (Ligue 1) FHD
 http://edge02.cdn.omxx.net/live/fr/fr/unit/dazn_2/index.m3u8

@@ -1,0 +1,65 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/dz.xml"
+
+# ==============================================================================
+# باقة البودكاست والحوارات (Podcast & Talk Bouquet) (20 قناة حوارية شغالة: عربية، فرنسية، إنجليزية)
+# ==============================================================================
+
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/8v1k0bB.png" group-title="Podcast",Al Jazeera Mubasher - الجزيرة مباشر
+https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
+
+#EXTINF:-1 tvg-id="AlJazeeraDocumentary.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/7kQ1b2H.png" group-title="Podcast",Al Jazeera Documentary - الجزيرة الوثائقية
+https://live-hls-web-ajd.getaj.net/AJD/index.m3u8
+
+#EXTINF:-1 tvg-id="AlJazeeraArabic.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/8v1k0bB.png" group-title="Podcast",Al Jazeera Arabic - الجزيرة
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+
+#EXTINF:-1 tvg-id="AlArabiya.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/3n2zR5T.png" group-title="Podcast",Al Arabiya - العربية
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AlHadath.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/3n2zR5T.png" group-title="Podcast",Al Hadath - الحدث
+https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SkyNewsArabia.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/6Y2k3mL.png" group-title="Podcast",Sky News Arabia - سكاي نيوز عربية
+https://stream.skynewsarabia.com/hls/sna_720.m3u8
+
+#EXTINF:-1 tvg-id="France24Arabic.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/4m2k9pQ.png" group-title="Podcast",France 24 Arabic - فرانس 24 عربي
+https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-id="DWArabic.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/5k2m9pR.png" group-title="Podcast",DW Arabic - دويتشه فيله عربي
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCNewsArabic.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/2k9m3pS.png" group-title="Podcast",BBC News Arabic - بي بي سي عربي
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
+
+#EXTINF:-1 tvg-id="MosaiqueFMStudioTV.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/GDUykah.png" group-title="Podcast",Mosaique FM Studio TV - موزاييك بودكاست
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JawharaFMStudioTV.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/mRSQ5bP.png" group-title="Podcast",Jawhara FM Studio TV - جوهرة بودكاست
+https://streaming.toutech.net/live/jfm/index.m3u8
+
+#EXTINF:-1 tvg-id="AlHiwarTV.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/qYG1qLO.png" group-title="Podcast",Al Hiwar TV - قناة الحوار
+https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AlGhadTV.pod" tvg-language="ar" tvg-logo="https://i.imgur.com/7k2m3pU.png" group-title="Podcast",Al Ghad TV - قناة الغد
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportTalk.pod" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1100002RF_20260622T063925SQUARE.png" group-title="Podcast",RMC Sport Talk - After Foot TV
+https://jmp2.uk/stvp-FR1100002RF
+
+#EXTINF:-1 tvg-id="TV5MONDEInfoDbats.pod" tvg-language="fr" tvg-logo="https://i.imgur.com/3k9m2pV.png" group-title="Podcast",TV5MONDE Info & Débats
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
+
+#EXTINF:-1 tvg-id="LeFigaroTVTalkCulture.pod" tvg-language="fr" tvg-logo="https://i.imgur.com/9k2m3pY.png" group-title="Podcast",Le Figaro TV (Talk & Culture)
+https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
+
+#EXTINF:-1 tvg-id="BloombergTVGlobal.pod" tvg-language="en" tvg-logo="https://i.imgur.com/5k2m3pA.png" group-title="Podcast",Bloomberg TV Global
+https://www.bloomberg.com/media-manifest/streams/eu.m3u8
+
+#EXTINF:-1 tvg-id="YahooFinanceBusinessTalk.pod" tvg-language="en" tvg-logo="https://i.imgur.com/6k2m3pB.png" group-title="Podcast",Yahoo Finance (Business Talk)
+https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DWEnglishTalksAnalysis.pod" tvg-language="en" tvg-logo="https://i.imgur.com/5k2m9pR.png" group-title="Podcast",DW English (Talks & Analysis)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1 tvg-id="GBNewsUKTalkDebates.pod" tvg-language="en" tvg-logo="https://i.imgur.com/7k2m3pC.png" group-title="Podcast",GB News (UK Talk & Debates)
+https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
