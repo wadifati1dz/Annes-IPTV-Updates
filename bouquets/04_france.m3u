@@ -33,6 +33,12 @@ https://vavoo.to/live2/play3/2893363456.m3u8;;https://vavoo.to/live2/play3/41987
 
 #EXTINF:-1 tvg-id="RMCSport2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport 2 FHD
 https://vavoo.to/live2/play3/2516059589.m3u8;;https://vavoo.to/live2/play3/1351366729.m3u8;;https://vavoo.to/live2/play3/335631470.m3u8;;https://vavoo.to/live2/play3/789832663.m3u8
+
+#EXTINF:-1 tvg-id="RMCSport3.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport 3 FHD
+https://vavoo.to/live2/play3/2189627782.m3u8;;https://vavoo.to/live2/play3/1229896586.m3u8;;https://vavoo.to/live2/play3/1844187641.m3u8;;https://vavoo.to/live2/play3/2299442456.m3u8;;https://vavoo.to/live2/play3/309578343.m3u8
+
+#EXTINF:-1 tvg-id="RMCSport4.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport 4 FHD
+https://vavoo.to/live2/play3/3873602639.m3u8;;https://vavoo.to/live2/play3/1133228691.m3u8;;https://vavoo.to/live2/play3/3754741225.m3u8;;https://vavoo.to/live2/play3/3972210648.m3u8
 #EXTINF:-1 tvg-id="DAZN1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 1 (Ligue 1) FHD
 https://vavoo.to/live2/play3/2117784948.m3u8;;https://vavoo.to/live2/play3/1224881617.m3u8;;https://vavoo.to/live2/play3/3110706438.m3u8
 
@@ -483,4 +489,4 @@ https://jmp2.uk/stvp-FRBD4800001P4
 https://jmp2.uk/stvp-FR300004J5
 
 #EXTINF:-1 tvg-id="RMCSportCombat.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport_combat.png" group-title="France",RMC Sport Combat FHD
-http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_combat/index.m3u8;;http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+https://vavoo.to/live2/play3/2893363456.m3u8;;https://vavoo.to/live2/play3/4198743891.m3u8;;https://vavoo.to/live2/play3/1751151029.m3u8;;https://vavoo.to/live2/play3/1756600583.m3u8
