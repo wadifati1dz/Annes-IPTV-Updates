@@ -71,16 +71,16 @@ dramalive://live_tv_beinsport13?server=0
 https://tvsen6.aynaott.com/beinsports/index.m3u8;;dramalive://live_tv_beinsport14?server=0
 
 #EXTINF:-1 tvg-id="beINSPORTS1TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr1.png" group-title="beIN Sports",beIN SPORTS 1 TR HD - بي إن سبورتس التركية 1
-dramalive://live_tv_beinsporttr1?server=0;;dramalive://live_tv_beinsporttr1?server=1;;dramalive://live_tv_beinsporttr1?server=2
+https://vavoo.to/live2/play3/1352421053.m3u8;;https://vavoo.to/live2/play3/3840475653.m3u8;;https://vavoo.to/live2/play3/300113394.m3u8;;https://vavoo.to/live2/play3/3428984703.m3u8;;dramalive://live_tv_beinsporttr1?server=0;;dramalive://live_tv_beinsporttr1?server=1;;dramalive://live_tv_beinsporttr1?server=2
 
 #EXTINF:-1 tvg-id="beINSPORTS2TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr2.png" group-title="beIN Sports",beIN SPORTS 2 TR HD - بي إن سبورتس التركية 2
-dramalive://live_tv_beinsporttr2?server=0;;dramalive://live_tv_beinsporttr2?server=1
+https://vavoo.to/live2/play3/3694662475.m3u8;;https://vavoo.to/live2/play3/2851539143.m3u8;;https://vavoo.to/live2/play3/1447241506.m3u8;;https://vavoo.to/live2/play3/3236362911.m3u8;;dramalive://live_tv_beinsporttr2?server=0;;dramalive://live_tv_beinsporttr2?server=1
 
 #EXTINF:-1 tvg-id="beINSPORTS3TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr3.png" group-title="beIN Sports",beIN SPORTS 3 TR HD - بي إن سبورتس التركية 3
-dramalive://live_tv_beinsporttr3?server=0;;dramalive://live_tv_beinsporttr3?server=1
+https://vavoo.to/live2/play3/1700595801.m3u8;;https://vavoo.to/live2/play3/2834514943.m3u8;;https://vavoo.to/live2/play3/1797459602.m3u8;;https://vavoo.to/live2/play3/206371329.m3u8;;dramalive://live_tv_beinsporttr3?server=0;;dramalive://live_tv_beinsporttr3?server=1
 
 #EXTINF:-1 tvg-id="beINSPORTS4TR.tr" tvg-country="TR" tvg-language="tr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_tr4.png" group-title="beIN Sports",beIN SPORTS 4 TR HD - بي إن سبورتس التركية 4
-dramalive://live_tv_beinsporttr4?server=0;;dramalive://live_tv_beinsporttr4?server=1
+https://vavoo.to/live2/play3/1872232768.m3u8;;https://vavoo.to/live2/play3/450076655.m3u8;;https://vavoo.to/live2/play3/3640906370.m3u8;;https://vavoo.to/live2/play3/109703960.m3u8;;dramalive://live_tv_beinsporttr4?server=0;;dramalive://live_tv_beinsporttr4?server=1
 
 # ==============================================================================
 # Bouquet: 02_algeria.m3u
