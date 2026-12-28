@@ -849,46 +849,46 @@ https://jmp2.uk/stvp-FR300004J5
 # ==============================================================================
 # باقة قنوات RMC Sport (14 قناة)
 # ==============================================================================
-#EXTINF:-1 tvg-id="RMCSport1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport 1 FHD
+#EXTINF:-1 tvg-id="RMCSport1.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport 1 FHD
 https://vavoo.to/live2/play3/2893363456.m3u8;;https://vavoo.to/live2/play3/4198743891.m3u8;;https://vavoo.to/live2/play3/1751151029.m3u8;;https://vavoo.to/live2/play3/1756600583.m3u8;;https://vavoo.to/live2/play3/1684642409.m3u8
 
-#EXTINF:-1 tvg-id="RMCSport2.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport 2 FHD
+#EXTINF:-1 tvg-id="RMCSport2.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport 2 FHD
 https://vavoo.to/live2/play3/2516059589.m3u8;;https://vavoo.to/live2/play3/1351366729.m3u8;;https://vavoo.to/live2/play3/335631470.m3u8;;https://vavoo.to/live2/play3/789832663.m3u8
 
-#EXTINF:-1 tvg-id="RMCSport3.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport 3 FHD
+#EXTINF:-1 tvg-id="RMCSport3.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport 3 FHD
 https://vavoo.to/live2/play3/2189627782.m3u8;;https://vavoo.to/live2/play3/1229896586.m3u8;;https://vavoo.to/live2/play3/1844187641.m3u8;;https://vavoo.to/live2/play3/2299442456.m3u8;;https://vavoo.to/live2/play3/309578343.m3u8
 
-#EXTINF:-1 tvg-id="RMCSport4.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport 4 FHD
+#EXTINF:-1 tvg-id="RMCSport4.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport 4 FHD
 https://vavoo.to/live2/play3/3873602639.m3u8;;https://vavoo.to/live2/play3/1133228691.m3u8;;https://vavoo.to/live2/play3/3754741225.m3u8;;https://vavoo.to/live2/play3/3972210648.m3u8
 
-#EXTINF:-1 tvg-id="RMCSportNews.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport News HD
+#EXTINF:-1 tvg-id="RMCSportNews.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport News HD
 https://jmp2.uk/stvp-FR1100002RF;;https://vavoo.to/live2/play3/1958125138.m3u8;;https://jmp2.uk/stvp-FR300005WY
 
-#EXTINF:-1 tvg-id="RMCSportCombat.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport_combat.png" group-title="RMC",RMC Sport Combat FHD
+#EXTINF:-1 tvg-id="RMCSportCombat.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport_combat.png" group-title="RMC",RMC Sport Combat FHD
 https://vavoo.to/live2/play3/2893363456.m3u8;;https://vavoo.to/live2/play3/4198743891.m3u8;;https://vavoo.to/live2/play3/1751151029.m3u8;;https://vavoo.to/live2/play3/1756600583.m3u8
 
-#EXTINF:-1 tvg-id="RMCTalkSport.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Talk - After Foot TV HD
+#EXTINF:-1 tvg-id="RMCTalkSport.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Talk - After Foot TV HD
 https://jmp2.uk/stvp-FR1100002RF
 
-#EXTINF:-1 tvg-id="RMCSportLive5.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 5 HD
+#EXTINF:-1 tvg-id="RMCSportLive5.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 5 HD
 https://vavoo.to/live2/play3/2637381575.m3u8
 
-#EXTINF:-1 tvg-id="RMCSportLive6.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 6 HD
+#EXTINF:-1 tvg-id="RMCSportLive6.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 6 HD
 https://vavoo.to/live2/play3/3667084567.m3u8
 
-#EXTINF:-1 tvg-id="RMCSportLive7.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 7 HD
+#EXTINF:-1 tvg-id="RMCSportLive7.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 7 HD
 https://vavoo.to/live2/play3/2414807259.m3u8;;https://vavoo.to/live2/play3/3891489959.m3u8;;https://vavoo.to/live2/play3/748262697.m3u8
 
-#EXTINF:-1 tvg-id="RMCSportLive8.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 8 HD
+#EXTINF:-1 tvg-id="RMCSportLive8.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 8 HD
 https://vavoo.to/live2/play3/1705245558.m3u8
 
-#EXTINF:-1 tvg-id="RMCSportLive10.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 10 HD
+#EXTINF:-1 tvg-id="RMCSportLive10.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 10 HD
 https://vavoo.to/live2/play3/2045698089.m3u8
 
-#EXTINF:-1 tvg-id="RMCSportLive11.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 11 HD
+#EXTINF:-1 tvg-id="RMCSportLive11.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 11 HD
 https://vavoo.to/live2/play3/3041190071.m3u8
 
-#EXTINF:-1 tvg-id="RMCSportLive14.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 14 HD
+#EXTINF:-1 tvg-id="RMCSportLive14.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 14 HD
 https://vavoo.to/live2/play3/2639500260.m3u8
 
 # ==============================================================================
