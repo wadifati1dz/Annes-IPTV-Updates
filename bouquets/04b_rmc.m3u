@@ -44,3 +44,36 @@ https://vavoo.to/live2/play3/3041190071.m3u8
 
 #EXTINF:-1 tvg-id="RMCSportLive14.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="RMC",RMC Sport Live 14 HD
 https://vavoo.to/live2/play3/2639500260.m3u8
+
+# ==============================================================================
+# باقي قنوات RMC (الوثائقية والترفيهية والإخبارية) (10 قنوات)
+# ==============================================================================
+#EXTINF:-1 tvg-id="RMCDecouverte.rmc" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/632/w512" group-title="RMC",RMC Découverte FHD
+https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RMCStory.rmc" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/631/w512" group-title="RMC",RMC Story FHD
+https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RMCLife.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_life.jpg" group-title="RMC",RMC Life (Chérie 25) FHD
+https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8;;https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RMCTalkInfo.rmc" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/RMCTalkInfo100x100couleur.png?h=100" group-title="RMC",RMC Talk Info HD
+https://jmp2.uk/stvp-FR300005WY
+
+#EXTINF:-1 tvg-id="RMCMecanic.rmc" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300003ZB_20241015T042802SQUARE.png" group-title="RMC",RMC Mecanic HD
+https://jmp2.uk/stvp-FR300003ZB
+
+#EXTINF:-1 tvg-id="RMCWow.rmc" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300001M1_20241015T042812SQUARE.png" group-title="RMC",RMC WOW HD
+https://jmp2.uk/stvp-FR300001M1
+
+#EXTINF:-1 tvg-id="RMCMystere.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_mystere.jpg" group-title="RMC",RMC Mystère HD (Documentaire)
+https://jmp2.uk/stvp-FR300006GF
+
+#EXTINF:-1 tvg-id="RMCAlerteSecours.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_alerte_secours.jpg" group-title="RMC",RMC Alerte Secours HD (Documentaire)
+https://jmp2.uk/stvp-FR30000271
+
+#EXTINF:-1 tvg-id="RMCJiraiDormir.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_jirai_dormir.png" group-title="RMC",RMC J'irai dormir chez vous HD (Documentaire)
+https://jmp2.uk/stvp-FRBD4800001P4
+
+#EXTINF:-1 tvg-id="RMCGrandsReportages.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_grands_reportages.png" group-title="RMC",RMC Grands Reportages & Sport HD
+https://jmp2.uk/stvp-FR300004J5
