@@ -8461,65 +8461,65 @@ https://streaming.toutech.net/live/jfm/index.m3u8
 https://jmp2.uk/stvp-FR1100002RF
 
 # --- القنوات الناقلة للدوري والبطولات البرازيلية (Brazilian Football Channels) ---
-#EXTINF:-1 tvg-id="TVGloboBrasilia.pod" tvg-country="BR" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/TV_Globo_logo_2021.svg/512px-TV_Globo_logo_2021.svg.png" group-title="Conmebol",TV Globo HD - الدوري البرازيلي
+#EXTINF:-1 tvg-id="TVGloboBrasilia.pod" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/TV_Globo_logo_2021.svg/512px-TV_Globo_logo_2021.svg.png" group-title="Conmebol",TV Globo HD - الدوري البرازيلي
 http://79.127.238.228:14173
 
-#EXTINF:-1 tvg-id="RecordTVSP.pod" tvg-country="BR" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="Conmebol",Record TV HD - الدوري البرازيلي
+#EXTINF:-1 tvg-id="RecordTVSP.pod" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="Conmebol",Record TV HD - الدوري البرازيلي
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8;;http://200.77.176.130:8000/udp/224.0.0.4:49152
 
-#EXTINF:-1 tvg-id="Canal11PT.pod" tvg-country="PT" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal11.pt.png" group-title="Conmebol",Canal 11 Internacional - الدوري البرازيلي
+#EXTINF:-1 tvg-id="Canal11PT.pod" tvg-language="pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal11.pt.png" group-title="Conmebol",Canal 11 Internacional - الدوري البرازيلي
 https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVEsportesBR.pod" tvg-country="BR" tvg-language="pt" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg" group-title="Conmebol",Pluto TV Esportes BR
+#EXTINF:-1 tvg-id="PlutoTVEsportesBR.pod" tvg-language="pt" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg" group-title="Conmebol",Pluto TV Esportes BR
 https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
 
-#EXTINF:-1 tvg-id="FIFAPlusBR.pod" tvg-country="BR" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Conmebol",FIFA+ Portuguese BR
+#EXTINF:-1 tvg-id="FIFAPlusBR.pod" tvg-language="pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Conmebol",FIFA+ Portuguese BR
 https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
 
 # --- القنوات الناقلة للدوري والبطولات الأرجنتينية (Argentine Football Channels) ---
-#EXTINF:-1 tvg-id="ESPNPremiumAR.pod" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Conmebol",ESPN Premium HD - الدوري الأرجنتيني
+#EXTINF:-1 tvg-id="ESPNPremiumAR.pod" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Conmebol",ESPN Premium HD - الدوري الأرجنتيني
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 
-#EXTINF:-1 tvg-id="TNTSportsPremiumAR.pod" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png" group-title="Conmebol",TNT Sports Premium HD - الدوري الأرجنتيني
+#EXTINF:-1 tvg-id="TNTSportsPremiumAR.pod" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png" group-title="Conmebol",TNT Sports Premium HD - الدوري الأرجنتيني
 http://181.78.79.131:8000/play/a0q9;;https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
 
-#EXTINF:-1 tvg-id="TyCSportsAR.pod" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Conmebol",TyC Sports HD - كأس الأرجنتين
+#EXTINF:-1 tvg-id="TyCSportsAR.pod" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Conmebol",TyC Sports HD - كأس الأرجنتين
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8;;http://45.170.130.224:8000/play/a020/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalShowsportAR.pod" tvg-country="AR" tvg-language="es" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Conmebol",Canal Showsport AR
+#EXTINF:-1 tvg-id="CanalShowsportAR.pod" tvg-language="es" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Conmebol",Canal Showsport AR
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 
-#EXTINF:-1 tvg-id="FIFAPlusAR.pod" tvg-country="AR" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Conmebol",FIFA+ Hispanic America
+#EXTINF:-1 tvg-id="FIFAPlusAR.pod" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Conmebol",FIFA+ Hispanic America
 https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8;;https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 
 # --- القنوات الناقلة للدوري المكسيكي (Liga MX Channels) ---
-#EXTINF:-1 tvg-id="TUDNMX.pod" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Conmebol",TUDN Mexico HD - الدوري المكسيكي
+#EXTINF:-1 tvg-id="TUDNMX.pod" tvg-language="es" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Conmebol",TUDN Mexico HD - الدوري المكسيكي
 https://streaming.alwaysdata.net/tudn.php
 
-#EXTINF:-1 tvg-id="Azteca7MX.pod" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="Conmebol",Azteca 7 HD - الدوري المكسيكي
+#EXTINF:-1 tvg-id="Azteca7MX.pod" tvg-language="es" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="Conmebol",Azteca 7 HD - الدوري المكسيكي
 http://187.245.231.226:8000/play/a0uz/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal5MX.pod" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="Conmebol",Canal 5 Mexico HD - الدوري المكسيكي
+#EXTINF:-1 tvg-id="Canal5MX.pod" tvg-language="es" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="Conmebol",Canal 5 Mexico HD - الدوري المكسيكي
 http://45.5.118.152:8000/play/a03i/index.m3u8
 
-#EXTINF:-1 tvg-id="LasEstrellasMX.pod" tvg-country="MX" tvg-language="es" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="Conmebol",Las Estrellas HD - الدوري المكسيكي
+#EXTINF:-1 tvg-id="LasEstrellasMX.pod" tvg-language="es" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="Conmebol",Las Estrellas HD - الدوري المكسيكي
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 
-#EXTINF:-1 tvg-id="UnivisionUS.pod" tvg-country="US" tvg-language="es" tvg-logo="https://i.imgur.com/Sr3EoK5.png" group-title="Conmebol",Univision HD - الدوري المكسيكي
+#EXTINF:-1 tvg-id="UnivisionUS.pod" tvg-language="es" tvg-logo="https://i.imgur.com/Sr3EoK5.png" group-title="Conmebol",Univision HD - الدوري المكسيكي
 http://168.228.44.241:9997/play/a09d/index.m3u8
 
-#EXTINF:-1 tvg-id="UniMasUS.pod" tvg-country="US" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="Conmebol",UniMás HD - الدوري المكسيكي
+#EXTINF:-1 tvg-id="UniMasUS.pod" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="Conmebol",UniMás HD - الدوري المكسيكي
 https://streaming.onnethn.com/UNIMAS/index.m3u8;;http://168.228.44.241:9997/play/a09e/index.m3u8
 
 # --- القنوات الناقلة للدوري الأمريكي (MLS & US Football Channels) ---
-#EXTINF:-1 tvg-id="FoxSports1US.pod" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Conmebol",FOX Sports 1 (FS1) HD - الدوري الأمريكي
+#EXTINF:-1 tvg-id="FoxSports1US.pod" tvg-language="en" tvg-logo="https://i.imgur.com/O9BapV9.png" group-title="Conmebol",FOX Sports 1 (FS1) HD - الدوري الأمريكي
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8;;http://23.237.104.27:8080/USA_FS1/index.m3u8
 
-#EXTINF:-1 tvg-id="FoxSports2US.pod" tvg-country="US" tvg-language="en" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Conmebol",FOX Sports 2 (FS2) HD - الدوري الأمريكي
+#EXTINF:-1 tvg-id="FoxSports2US.pod" tvg-language="en" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png" group-title="Conmebol",FOX Sports 2 (FS2) HD - الدوري الأمريكي
 http://23.237.104.27:8080/USA_FS1/index.m3u8
 
-#EXTINF:-1 tvg-id="FoxDeportesUS.pod" tvg-country="US" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Conmebol",FOX Deportes HD - الدوري الأمريكي والمكسيكي
+#EXTINF:-1 tvg-id="FoxDeportesUS.pod" tvg-language="es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Conmebol",FOX Deportes HD - الدوري الأمريكي والمكسيكي
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CBSSportsGolazoUS.pod" tvg-country="US" tvg-language="en" tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="Conmebol",CBS Sports Golazo Network - الدوري الأمريكي والمكسيكي
+#EXTINF:-1 tvg-id="CBSSportsGolazoUS.pod" tvg-language="en" tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="Conmebol",CBS Sports Golazo Network - الدوري الأمريكي والمكسيكي
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
