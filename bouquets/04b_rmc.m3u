@@ -48,10 +48,10 @@ https://vavoo.to/live2/play3/2639500260.m3u8
 # ==============================================================================
 # باقي قنوات RMC (الوثائقية والترفيهية والإخبارية) (10 قنوات)
 # ==============================================================================
-#EXTINF:-1 tvg-id="RMCDecouverte.rmc" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/632/w512" group-title="RMC",RMC Découverte FHD
+#EXTINF:-1 tvg-id="RMCDecouverte.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_decouverte.png" group-title="RMC",RMC Découverte FHD
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RMCStory.rmc" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/631/w512" group-title="RMC",RMC Story FHD
+#EXTINF:-1 tvg-id="RMCStory.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_story.png" group-title="RMC",RMC Story FHD
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RMCLife.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_life.jpg" group-title="RMC",RMC Life (Chérie 25) FHD

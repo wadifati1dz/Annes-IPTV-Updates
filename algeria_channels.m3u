@@ -287,8 +287,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5MondeInfo.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/tv5monde.png" group-title="New",TV5Monde Info HD
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
 
-#EXTINF:-1 tvg-id="RMCTalkInfo.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/RMCTalkInfo100x100couleur.png?h=100" group-title="New",RMC Talk Info HD
-https://jmp2.uk/stvp-FR300005WY
 
 #EXTINF:-1 tvg-id="Europe1TV.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/europe-1-fr.png" group-title="New",Europe 1 TV HD
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/europe1tv-clair-hd.m3u8
@@ -470,10 +468,6 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8;;https://vavo
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_life.png" group-title="Lifestyle",RMC Life HD
 https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
-#EXTINF:-1 tvg-id="RMCMecanic.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300003ZB_20241015T042802SQUARE.png" group-title="Sports;Auto",RMC Mecanic HD
-https://jmp2.uk/stvp-FR300003ZB
-#EXTINF:-1 tvg-id="RMCWow.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300001M1_20241015T042812SQUARE.png" group-title="Entertainment",RMC WOW HD
-https://jmp2.uk/stvp-FR300001M1
 #EXTINF:-1 tvg-id="SportEnFrance.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://s1.dmcdn.net/u/8Dz9c1exwxFnyVPBm/60x60" group-title="Sports",Sport en France HD
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/sport-en-france-dm.m3u8
 #EXTINF:-1 tvg-id="Equidia.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-title="Sports",Equidia Courses HD
@@ -831,15 +825,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/13eme_rue.jpg" tvg-id="13emeRue.fr" tvg-country="FR" tvg-language="fr" group-title="France",13ème Rue France HD
 https://vavoo.to/live2/play3/4070446369.m3u8;;https://vavoo.to/live2/play3/422603219.m3u8;;https://vavoo.to/live2/play3/3310959922.m3u8;;https://vavoo.to/live2/play3/1295685361.m3u8
 
-# --- Bouquet RMC (Sport & Documentaires) ---
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_mystere.jpg" tvg-id="RMCMystere.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Mystère HD (Documentaire)
-https://jmp2.uk/stvp-FR300006GF
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_alerte_secours.jpg" tvg-id="RMCAlerteSecours.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Alerte Secours HD (Documentaire)
-https://jmp2.uk/stvp-FR30000271
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_jirai_dormir.png" tvg-id="RMCJiraiDormir.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC J'irai dormir chez vous HD (Documentaire)
-https://jmp2.uk/stvp-FRBD4800001P4
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_grands_reportages.png" tvg-id="RMCTalkSport.fr" tvg-country="FR" tvg-language="fr" group-title="France",RMC Grands Reportages & Sport HD
-https://jmp2.uk/stvp-FR300004J5
+
 
 
 # ==============================================================================
@@ -894,10 +880,10 @@ https://vavoo.to/live2/play3/2639500260.m3u8
 # ==============================================================================
 # باقي قنوات RMC (الوثائقية والترفيهية والإخبارية) (10 قنوات)
 # ==============================================================================
-#EXTINF:-1 tvg-id="RMCDecouverte.rmc" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/632/w512" group-title="RMC",RMC Découverte FHD
+#EXTINF:-1 tvg-id="RMCDecouverte.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_decouverte.png" group-title="RMC",RMC Découverte FHD
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RMCStory.rmc" tvg-language="fr" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/631/w512" group-title="RMC",RMC Story FHD
+#EXTINF:-1 tvg-id="RMCStory.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/rmc_story.png" group-title="RMC",RMC Story FHD
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8;;https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RMCLife.rmc" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_life.jpg" group-title="RMC",RMC Life (Chérie 25) FHD
