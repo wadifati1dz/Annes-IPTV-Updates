@@ -39,6 +39,30 @@ https://vavoo.to/live2/play3/2189627782.m3u8;;https://vavoo.to/live2/play3/12298
 
 #EXTINF:-1 tvg-id="RMCSport4.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport 4 FHD
 https://vavoo.to/live2/play3/3873602639.m3u8;;https://vavoo.to/live2/play3/1133228691.m3u8;;https://vavoo.to/live2/play3/3754741225.m3u8;;https://vavoo.to/live2/play3/3972210648.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportNews.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport News HD
+https://vavoo.to/live2/play3/1958125138.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportLive5.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport Live 5 HD
+https://vavoo.to/live2/play3/2637381575.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportLive6.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport Live 6 HD
+https://vavoo.to/live2/play3/3667084567.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportLive7.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport Live 7 HD
+https://vavoo.to/live2/play3/2414807259.m3u8;;https://vavoo.to/live2/play3/3891489959.m3u8;;https://vavoo.to/live2/play3/748262697.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportLive8.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport Live 8 HD
+https://vavoo.to/live2/play3/1705245558.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportLive10.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport Live 10 HD
+https://vavoo.to/live2/play3/2045698089.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportLive11.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport Live 11 HD
+https://vavoo.to/live2/play3/3041190071.m3u8
+
+#EXTINF:-1 tvg-id="RMCSportLive14.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/fr_rmc_sport.png" group-title="France",RMC Sport Live 14 HD
+https://vavoo.to/live2/play3/2639500260.m3u8
 #EXTINF:-1 tvg-id="DAZN1.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/240px-DAZN_Logo_Master.svg.png" group-title="France",DAZN 1 (Ligue 1) FHD
 https://vavoo.to/live2/play3/2117784948.m3u8;;https://vavoo.to/live2/play3/1224881617.m3u8;;https://vavoo.to/live2/play3/3110706438.m3u8
 
