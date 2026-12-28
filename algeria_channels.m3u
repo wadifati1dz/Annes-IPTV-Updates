@@ -53,10 +53,34 @@ https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8;;https://bein-xtra-bei
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 
 #EXTINF:-1 tvg-id="beINSPORTS1FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS 1 FR HD - بي إن سبورتس الفرنسية 1
-dramalive://live_tv_beinsportfr1?server=0;;dramalive://live_tv_beinsportfr1?server=1;;dramalive://live_tv_beinsportfr1?server=2;;dramalive://live_tv_beinsportfr1?server=3;;dramalive://live_tv_beinsportfr1?server=4
+https://vavoo.to/live2/play3/1759440287.m3u8;;https://vavoo.to/live2/play3/2526338165.m3u8;;https://vavoo.to/live2/play3/1063761523.m3u8;;https://vavoo.to/live2/play3/181449693.m3u8;;dramalive://live_tv_beinsportfr1?server=0;;dramalive://live_tv_beinsportfr1?server=1;;dramalive://live_tv_beinsportfr1?server=2;;dramalive://live_tv_beinsportfr1?server=3;;dramalive://live_tv_beinsportfr1?server=4
 
 #EXTINF:-1 tvg-id="beINSPORTS2FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr2.png" group-title="beIN Sports",beIN SPORTS 2 FR HD - بي إن سبورتس الفرنسية 2
-dramalive://live_tv_beinsportfr2?server=0;;dramalive://live_tv_beinsportfr2?server=1;;dramalive://live_tv_beinsportfr2?server=2;;dramalive://live_tv_beinsportfr2?server=3
+https://vavoo.to/live2/play3/75819853.m3u8;;https://vavoo.to/live2/play3/576693993.m3u8;;https://vavoo.to/live2/play3/796825423.m3u8;;https://vavoo.to/live2/play3/2727132226.m3u8;;dramalive://live_tv_beinsportfr2?server=0;;dramalive://live_tv_beinsportfr2?server=1;;dramalive://live_tv_beinsportfr2?server=2;;dramalive://live_tv_beinsportfr2?server=3
+
+#EXTINF:-1 tvg-id="beINSPORTS3FR.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS 3 FR HD - بي إن سبورتس الفرنسية 3
+https://vavoo.to/live2/play3/335544078.m3u8;;https://vavoo.to/live2/play3/4009076343.m3u8;;https://vavoo.to/live2/play3/304004863.m3u8;;https://vavoo.to/live2/play3/3520000914.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSMax4.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 4 FR HD
+https://vavoo.to/live2/play3/3251642729.m3u8;;https://vavoo.to/live2/play3/470010406.m3u8;;https://vavoo.to/live2/play3/4005135586.m3u8;;https://vavoo.to/live2/play3/1309289660.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSMax5.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 5 FR HD
+https://vavoo.to/live2/play3/3606594985.m3u8;;https://vavoo.to/live2/play3/2212055480.m3u8;;https://vavoo.to/live2/play3/3554258258.m3u8;;https://vavoo.to/live2/play3/2191535138.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSMax6.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 6 FR HD
+https://vavoo.to/live2/play3/4018202857.m3u8;;https://vavoo.to/live2/play3/4173843291.m3u8;;https://vavoo.to/live2/play3/2274827227.m3u8;;https://vavoo.to/live2/play3/2491012994.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSMax7.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 7 FR HD
+https://vavoo.to/live2/play3/4171795497.m3u8;;https://vavoo.to/live2/play3/1729972421.m3u8;;https://vavoo.to/live2/play3/3136762475.m3u8;;https://vavoo.to/live2/play3/2837052978.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSMax8.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 8 FR HD
+https://vavoo.to/live2/play3/607294569.m3u8;;https://vavoo.to/live2/play3/950511034.m3u8;;https://vavoo.to/live2/play3/726231523.m3u8;;https://vavoo.to/live2/play3/430258675.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSMax9.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 9 FR HD
+https://vavoo.to/live2/play3/857403561.m3u8;;https://vavoo.to/live2/play3/3033678965.m3u8;;https://vavoo.to/live2/play3/96963594.m3u8;;https://vavoo.to/live2/play3/371802195.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSMax10.fr" tvg-country="FR" tvg-language="fr" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_fr1.png" group-title="beIN Sports",beIN SPORTS MAX 10 FR HD
+https://vavoo.to/live2/play3/2158150250.m3u8;;https://vavoo.to/live2/play3/3123667785.m3u8;;https://vavoo.to/live2/play3/2473905459.m3u8;;https://vavoo.to/live2/play3/116006831.m3u8
 
 #EXTINF:-1 tvg-id="beINSPORTS1EN.qa" tvg-country="QA" tvg-language="en" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bein_sports_en1.png" group-title="beIN Sports",beIN SPORTS 1 EN HD - بي إن سبورتس الإنجليزية 1
 dramalive://live_tv_beinsport11?server=0;;dramalive://live_tv_beinsport11?server=1;;dramalive://live_tv_beinsport11?server=2
