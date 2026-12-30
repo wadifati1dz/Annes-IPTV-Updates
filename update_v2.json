@@ -1,10 +1,10 @@
 {
-  "versionCode": 118,
-  "versionName": "2.6.9",
-  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-v2.apk",
+  "versionCode": 120,
+  "versionName": "2.7.1",
+  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.7.1.apk",
   "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
   "downloaderCode": "2478729",
-  "sha256": "610be12df46c25c7f99ff7aa67db9043bc0e09152096ac200b7695f35c29d5ae",
+  "sha256": "a2ad9914f14b30f2a4dec4695df94ffd22eb4b5055847c6a89ac900d8dc6d0b4",
   "mandatory": false,
   "announcement": {
     "id": "notice-v265-20261222",
@@ -13,11 +13,11 @@
     "type": "info"
   },
   "notes": {
-    "ar": "تحديث 2.6.5:\n• تحديث تلقائي صامت لقائمة القنوات عند كل فتح للتطبيق بدون الحاجة لمسح الكاش.\n• حفظ السيرفر المفضّل الذي يختاره المستخدم لكل قناة بشكل دائم عبر التحديثات ومسح الكاش.\n• عرض قائمة القنوات الرياضية الناقلة لكل مباراة (مثل كوورة) قابلة للنقر المباشر، مع وضع زر التذكير بجوارها + عرض بطاقتين متجاورتين على التلفاز والأجهزة اللوحية + تمرير شريط البطولات مع المباريات.\n• تحسين شريط معلومات القناة في المشغّل: لا يختفي أثناء فتح الإعدادات أو قائمة السيرفرات.\n• تحسين شاشة التوقف: شعار التطبيق فوق اسم المدينة وتكبير اسم المدينة بنسبة 50% على الأجهزة اللوحية.\n• إصلاح قنوات روتانا (روتانا خليجية)، ART، مصر، المغرب (العيون)، الكأس 1–8، وشاهد الرياضية 1–5.",
-    "fr": "Mise à jour 2.6.5 :\n• Mise à jour automatique et silencieuse des chaînes à chaque ouverture de l'application.\n• Sauvegarde permanente du serveur choisi par l'utilisateur pour chaque chaîne (même après mise à jour ou vidage du cache).\n• Affichage de la liste des chaînes sportives diffusant chaque match (cliquables) à côté du bouton Rappel + grille à 2 colonnes sur TV et tablettes + défilement de la barre des ligues.\n• Barre du lecteur : reste visible tant qu'un menu (serveurs, paramètres, minuterie) est ouvert.\n• Écran de veille : logo de l'app au-dessus du nom de la ville et police +50% sur tablettes.\n• Réparation des bouquets Rotana, ART, Égypte, Maroc, Al Kass 1–8 et Shahid Sports 1–5."
+    "ar": "تحديث 2.7.1:\n• تحديث تلقائي فوري للقنوات والباقات بمجرد فتح التطبيق في كل مرة.\n• إصلاح مشكلة اختفاء باقة المصارعة والباقات الجديدة بعد إغلاق التطبيق وإعادة فتحه.\n• إصلاح سيرفرات قناة Canal Algérie (الجزائرية الثانية) بسيرفرات مباشرة شغالة.",
+    "fr": "Mise à jour 2.7.1 :\n• Mise à jour automatique et immédiate des chaînes et bouquets à chaque ouverture de l'application.\n• Correction de la disparition du bouquet Catch/Combat et des nouveaux bouquets après redémarrage.\n• Réparation des serveurs de Canal Algérie (TV2) avec des flux directs vérifiés."
   },
-  "apkSize": 46367056,
-  "releaseDate": "2026-12-22",
-  "releaseNotes": "• توسيع قسم الدوريات ليشمل جميع البلدان العربية (16 دولة ببيانات حية) مع حد أقصى 10 بلدان في التخصيص\n• إصلاح التنقل بالريموت كنترول داخل قسم الجولات والنتائج\n• تكبير الخطوط داخل بطاقة مواقيت الصلاة لتكون واضحة على جميع الأجهزة\n• إزالة التكرار تلقائياً في باقات الأطفال والموسيقى والوثائقية والرياضة",
-  "sizeBytes": 46400936
+  "apkSize": 50790260,
+  "releaseDate": "2026-12-30",
+  "releaseNotes": "تحديث 2.7.1:\n• تحديث تلقائي فوري للقنوات والباقات بمجرد فتح التطبيق في كل مرة.\n• إصلاح مشكلة اختفاء باقة المصارعة والباقات الجديدة بعد إغلاق التطبيق وإعادة فتحه.\n• إصلاح سيرفرات قناة Canal Algérie (الجزائرية الثانية) بسيرفرات مباشرة شغالة.",
+  "sizeBytes": 50790260
 }
