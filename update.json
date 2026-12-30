@@ -1,10 +1,10 @@
 {
-  "versionCode": 119,
-  "versionName": "2.7.0",
-  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.7.0.apk",
+  "versionCode": 120,
+  "versionName": "2.7.1",
+  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.7.1.apk",
   "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
   "downloaderCode": "2478729",
-  "sha256": "6f4728eac07b6746a04b16b379622ddf7468d0e7113d3cf134c0103d2f3ad579",
+  "sha256": "a2ad9914f14b30f2a4dec4695df94ffd22eb4b5055847c6a89ac900d8dc6d0b4",
   "mandatory": false,
   "announcement": {
     "id": "notice-v265-20261222",
@@ -13,11 +13,11 @@
     "type": "info"
   },
   "notes": {
-    "ar": "تحديث 2.7.0:\n• تحديث تلقائي فوري للقنوات والباقات بمجرد فتح التطبيق في كل مرة.\n• إصلاح مشكلة اختفاء باقة المصارعة والباقات الجديدة بعد إغلاق التطبيق وإعادة فتحه.\n• إصلاح سيرفرات قناة Canal Algérie (الجزائرية الثانية) بسيرفرات مباشرة شغالة.",
-    "fr": "Mise à jour 2.7.0 :\n• Mise à jour automatique et immédiate des chaînes et bouquets à chaque ouverture de l'application.\n• Correction de la disparition du bouquet Catch/Combat et des nouveaux bouquets après redémarrage.\n• Réparation des serveurs de Canal Algérie (TV2) avec des flux directs vérifiés."
+    "ar": "تحديث 2.7.1:\n• تحديث تلقائي فوري للقنوات والباقات بمجرد فتح التطبيق في كل مرة.\n• إصلاح مشكلة اختفاء باقة المصارعة والباقات الجديدة بعد إغلاق التطبيق وإعادة فتحه.\n• إصلاح سيرفرات قناة Canal Algérie (الجزائرية الثانية) بسيرفرات مباشرة شغالة.",
+    "fr": "Mise à jour 2.7.1 :\n• Mise à jour automatique et immédiate des chaînes et bouquets à chaque ouverture de l'application.\n• Correction de la disparition du bouquet Catch/Combat et des nouveaux bouquets après redémarrage.\n• Réparation des serveurs de Canal Algérie (TV2) avec des flux directs vérifiés."
   },
   "apkSize": 50790260,
   "releaseDate": "2026-12-30",
-  "releaseNotes": "تحديث 2.7.0:\n• تحديث تلقائي فوري للقنوات والباقات بمجرد فتح التطبيق في كل مرة.\n• إصلاح مشكلة اختفاء باقة المصارعة والباقات الجديدة بعد إغلاق التطبيق وإعادة فتحه.\n• إصلاح سيرفرات قناة Canal Algérie (الجزائرية الثانية) بسيرفرات مباشرة شغالة.",
+  "releaseNotes": "تحديث 2.7.1:\n• تحديث تلقائي فوري للقنوات والباقات بمجرد فتح التطبيق في كل مرة.\n• إصلاح مشكلة اختفاء باقة المصارعة والباقات الجديدة بعد إغلاق التطبيق وإعادة فتحه.\n• إصلاح سيرفرات قناة Canal Algérie (الجزائرية الثانية) بسيرفرات مباشرة شغالة.",
   "sizeBytes": 50790260
 }
