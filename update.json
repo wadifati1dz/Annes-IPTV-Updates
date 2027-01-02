@@ -1,10 +1,10 @@
 {
-  "versionCode": 120,
-  "versionName": "2.7.1",
-  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.7.1.apk",
+  "versionCode": 121,
+  "versionName": "2.7.2",
+  "apkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-2.7.2.apk",
   "latestApkUrl": "https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/annes-iptv-latest.apk",
   "downloaderCode": "2478729",
-  "sha256": "a2ad9914f14b30f2a4dec4695df94ffd22eb4b5055847c6a89ac900d8dc6d0b4",
+  "sha256": "aaa22a2c97c5d2d020d4d0a55a8a9fb4d9e144573b30ebe78381adf1403fdcf6",
   "mandatory": false,
   "announcement": {
     "id": "notice-v265-20261222",
@@ -13,11 +13,11 @@
     "type": "info"
   },
   "notes": {
-    "ar": "تحديث 2.7.1:\n• تحديث تلقائي فوري للقنوات والباقات بمجرد فتح التطبيق في كل مرة.\n• إصلاح مشكلة اختفاء باقة المصارعة والباقات الجديدة بعد إغلاق التطبيق وإعادة فتحه.\n• إصلاح سيرفرات قناة Canal Algérie (الجزائرية الثانية) بسيرفرات مباشرة شغالة.",
-    "fr": "Mise à jour 2.7.1 :\n• Mise à jour automatique et immédiate des chaînes et bouquets à chaque ouverture de l'application.\n• Correction de la disparition du bouquet Catch/Combat et des nouveaux bouquets après redémarrage.\n• Réparation des serveurs de Canal Algérie (TV2) avec des flux directs vérifiés."
+    "ar": "تحديث 2.7.2:\n• إضافة دعم البث الرسمي لقنوات السعودية الرياضية KSA Sports 1–4 عبر منصة الأولى (Aloula) مع روابط بديلة.\n• إصلاح وتحديث روابط قنوات الكويت الرياضية بلس، ليبيا الرياضية، و Red Bull TV بروابط مباشرة شغالة.",
+    "fr": "Mise à jour 2.7.2 :\n• Ajout du support des flux officiels KSA Sports 1–4 via Aloula avec sources de secours.\n• Réparation et mise à jour des flux Kuwait Sport Plus, Libya Sports et Red Bull TV."
   },
-  "apkSize": 50790260,
-  "releaseDate": "2026-12-30",
-  "releaseNotes": "تحديث 2.7.1:\n• تحديث تلقائي فوري للقنوات والباقات بمجرد فتح التطبيق في كل مرة.\n• إصلاح مشكلة اختفاء باقة المصارعة والباقات الجديدة بعد إغلاق التطبيق وإعادة فتحه.\n• إصلاح سيرفرات قناة Canal Algérie (الجزائرية الثانية) بسيرفرات مباشرة شغالة.",
-  "sizeBytes": 50790260
+  "apkSize": 50822064,
+  "releaseDate": "2027-01-02",
+  "releaseNotes": "تحديث 2.7.2:\n• إضافة دعم البث الرسمي لقنوات السعودية الرياضية KSA Sports 1–4 عبر منصة الأولى (Aloula) مع روابط بديلة.\n• إصلاح وتحديث روابط قنوات الكويت الرياضية بلس، ليبيا الرياضية، و Red Bull TV بروابط مباشرة شغالة.",
+  "sizeBytes": 50822064
 }
