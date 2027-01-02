@@ -4,16 +4,16 @@
 # باقة القنوات الرياضية العربية (Arab Sports) (37 قناة)
 # ==============================================================================
 #EXTINF:-1 tvg-id="KSASports1.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ksa_sport_1.jpg" group-title="Sports",KSA Sports 1 - السعودية الرياضية 1
-https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport
+https://aloula.faulio.com/api/v1.1/channels/9/player;;dramalive://live_tv_sasport?server=0;;dramalive://live_tv_sasport?server=1;;https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport
 
 #EXTINF:-1 tvg-id="KSASports2.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ksa_sport_2.jpg" group-title="Sports",KSA Sports 2 - السعودية الرياضية 2
-https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport2
+https://aloula.faulio.com/api/v1.1/channels/10/player;;dramalive://live_tv_sasport2?server=0;;https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport2
 
 #EXTINF:-1 tvg-id="KSASports3.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ksa_sport_3.jpg" group-title="Sports",KSA Sports 3 - السعودية الرياضية 3
-https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport3
+https://aloula.faulio.com/api/v1.1/channels/16/player;;dramalive://live_tv_sasport3?server=0;;https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport3
 
 #EXTINF:-1 tvg-id="KSASports4.sa" tvg-country="SA" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ksa_sport_4.jpg" group-title="Sports",KSA Sports 4 - السعودية الرياضية 4
-https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport4
+https://aloula.faulio.com/api/v1.1/channels/17/player;;dramalive://live_tv_new_auto_9296bfd9c530b7a90569c018ef1851b7?server=0;;https://www.elahmad.ru/tv/watchtv.php?id=saudi_sport4
 
 #EXTINF:-1 tvg-id="OnTimeSports1.eg" tvg-country="EG" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/ontime_sports1.jpg" group-title="Sports",ON Time Sports 1 - أون تايم سبورت 1
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=on_time_sports1
@@ -40,7 +40,7 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=sharjah_sport;;dramalive://live_
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=aliraqya_sport
 
 #EXTINF:-1 tvg-id="KuwaitSportPlus.kw" tvg-country="KW" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/kuwait_sport_plus.jpg" group-title="Sports",Kuwait Sport Plus - الكويت الرياضية بلس
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=kw_sport_plus1
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8;;https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8;;dramalive://live_tv_kwsportplus?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=kw_sport_plus1
 
 #EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-country="BH" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/bahrain_sport_1.jpg" group-title="Sports",Bahrain Sports 1 - البحرين الرياضية 1
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=bahrain_sport
@@ -55,7 +55,7 @@ https://www.elahmad.ru/tv/mobiletv/glarb.php?id=jordan_sport1
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=palestine_sport
 
 #EXTINF:-1 tvg-id="LibyaSports.ly" tvg-country="LY" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/libya_sport.jpg" group-title="Sports",Libya Sports - ليبيا الرياضية
-https://www.elahmad.ru/tv/mobiletv/glarb.php?id=libya_sport
+dramalive://live_tv_panel_fa6bb49ad0c64b807bdd5cf579f37c8d?server=0;;dramalive://live_tv_panel_6451581726e7837a9181f164e311e315?server=0;;https://www.elahmad.ru/tv/mobiletv/glarb.php?id=libya_sport
 
 #EXTINF:-1 tvg-id="MauritaniaSport.mr" tvg-country="MR" tvg-language="ar" tvg-logo="https://raw.githubusercontent.com/wadifati1dz/Annes-IPTV-Updates/main/logos/mauritania_sport.jpg" group-title="Sports",Mauritania Sport - الموريتانية الرياضية
 https://www.elahmad.ru/tv/mobiletv/glarb.php?id=mauritanie_sport
@@ -173,7 +173,7 @@ https://fighthls.persiana.live/hls/stream.m3u8
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RedBullTV.int" tvg-country="US" tvg-language="en" group-title="Sports",Red Bull TV HD
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8;;https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MotoGP.int" tvg-country="US" tvg-language="en" group-title="Sports",MotoGP Channel HD
 https://d1kqz1q7knpsue.cloudfront.net/MotoGP.m3u8
